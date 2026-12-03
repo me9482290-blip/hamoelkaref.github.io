@@ -6,69 +6,66 @@
 <title>HAMO ELKAREF 🔥</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif}
-body{background:#fff7ed;color:#222;padding-bottom:90px}
-.top{background:linear-gradient(135deg,#ff0055,#ff9900);color:#fff;text-align:center;padding:30px 15px 22px;border-radius:0 0 35px 35px}
+body{background:#fff7ed;color:#222;padding-bottom:100px}
+.top{background:linear-gradient(135deg,#ff0055,#ff9900);color:#fff;text-align:center;padding:28px 15px 22px;border-radius:0 0 35px 35px}
 .top h1{font-size:38px;line-height:1.1}
-.top p{margin-top:10px;font-size:16px}
-.top .pill{background:#fff;color:#ff0055;padding:8px 16px;border-radius:50px;display:inline-block;margin-top:12px;font-weight:900}
-.music{margin:15px;background:#111;color:#fff;border-radius:22px;padding:15px;text-align:center}
-.music h3{color:#FFD700;font-size:20px}
-.music iframe{width:100%;height:210px;border-radius:15px;border:0;margin-top:10px}
-.btn{display:block;text-align:center;padding:14px;border-radius:50px;font-weight:900;margin:8px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer}
-.btn-pink{background:#ff0055;color:#fff}
-.btn-green{background:#25D366;color:#fff}
-.btn-yellow{background:#FFD700;color:#000}
-.btn-black{background:#111;color:#fff}
-.btn-white{background:#fff;color:#111;border:2px solid #eee}
-.card{background:#fff;margin:15px;border-radius:24px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08)}
-.card img{width:100%;height:170px;object-fit:cover}
+.top p{margin-top:10px;font-size:16px;line-height:1.6}
+.pill{background:#fff;color:#ff0055;padding:8px 16px;border-radius:50px;display:inline-block;margin-top:12px;font-weight:900}
+.card{background:#fff;margin:13px;border-radius:24px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08)}
+.card img{width:100%;height:165px;object-fit:cover}
 .card-body{padding:16px}
 .card-body h3{font-size:20px;margin-bottom:6px}
-.card-body p{color:#666;line-height:1.7;font-size:14px}
+.card-body p{color:#666;line-height:1.8;font-size:14px}
+.btn{display:block;text-align:center;padding:14px;border-radius:50px;font-weight:900;margin:8px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer}
+.btn-pink{background:#ff0055;color:#fff}.btn-green{background:#25D366;color:#fff}.btn-yellow{background:#FFD700;color:#000}.btn-black{background:#111;color:#fff}.btn-white{background:#fff;color:#111;border:2px solid #eee}.btn-blue{background:#0095ff;color:#fff}
 iframe{width:100%;border-radius:14px;margin-top:10px;aspect-ratio:16/9;border:0}
-input,select{width:100%;padding:13px;border-radius:14px;border:2px solid #ffe0b2;background:#fff;margin:8px 0;font-size:16px}
+input,select,textarea{width:100%;padding:13px;border-radius:14px;border:2px solid #ffe0b2;background:#fff;margin:8px 0;font-size:16px}
 .ayah{background:#fff9f0;border:1px solid #ffe0b2;padding:12px;border-radius:14px;margin-bottom:8px;line-height:2.1;font-size:19px}
 .ayah b{color:#ff0055}
+.zekr{background:#fff9f0;border:2px solid #ffe0b2;padding:14px;border-radius:16px;margin-bottom:10px;line-height:2.1}
+.zekr b{color:#ff0055;display:block;margin-bottom:4px}
+.zekr span{font-size:12px;background:#FFD700;padding:3px 9px;border-radius:20px}
+.prayer-row{display:flex;justify-content:space-between;background:#fff9f0;border:1px solid #ffe0b2;padding:13px 15px;border-radius:14px;margin-bottom:8px;font-weight:900}
+.prayer-row span:last-child{color:#ff0055}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:10px}
 .item{background:#fff7ed;border:2px solid #ffe0b2;border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer}
-.item b{display:block;color:#ff0055}
-.item span{font-size:11px;color:#888}
-.item:active{background:#ff0055}
-.item:active b,.item:active span{color:#fff}
-.nav{position:fixed;bottom:10px;left:10px;right:10px;background:#111;display:flex;gap:6px;padding:8px;border-radius:50px;z-index:999}
-.nav button{flex:1;padding:12px 4px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:13px;cursor:pointer}
+.item b{display:block;color:#ff0055}.item span{font-size:11px;color:#888}
+.nav{position:fixed;bottom:10px;left:8px;right:8px;background:#111;display:flex;gap:4px;padding:7px;border-radius:50px;z-index:999;overflow-x:auto}
+.nav button{flex:1;min-width:55px;padding:10px 2px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:11px;cursor:pointer;white-space:nowrap}
 .nav button.active{background:#FFD700;color:#000}
-.bot{background:linear-gradient(135deg,#FFD700,#ff0055);color:#fff;border-radius:24px;padding:20px;margin:15px;text-align:center}
-.bot h2{font-size:24px}
+.bot{background:linear-gradient(135deg,#FFD700,#ff0055);color:#fff;border-radius:24px;padding:20px;margin:13px;text-align:center}
+.download-box{background:#111;color:#fff;border-radius:22px;padding:18px;margin:13px;text-align:center}
+.download-box h3{color:#FFD700}
+.counter{display:inline-block;background:#FFD700;color:#000;padding:5px 12px;border-radius:20px;font-weight:900;margin:4px}
 </style>
 </head>
 <body>
 
 <div class="top">
 <h1>🔥 HAMO<br>ELKAREF 🔥</h1>
-<p>برمجة 💻 • قرآن 📖 • بوتات 🤖<br>هنا هتبقى وحش المجال 😎</p>
+<p>برمجة 💻 • قرآن 📖 • أذكار 🕌<br>صلاة ⏰ • تنزيل فيديوهات 📥 • بوتات 🤖</p>
 <span class="pill">✨ الولا حمو راح الولا حمو جه ✨</span>
 </div>
 
-<!-- المزيكا -->
-<div class="music">
-<h3>🎧 اسمع أغنيتك يا حمو 🎤🔥</h3>
-<p style="font-size:13px;color:#ccc;margin-top:5px">الولا حمو راح الولا حمو جه 🎶</p>
-<!-- فيديو الأغنية الأصلي -->
-<iframe src="https://www.youtube.com/embed/kzvbWpO55q0?rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-<button class="btn btn-yellow" onclick="document.querySelector('.music iframe').src='https://www.youtube.com/embed/kzvbWpO55q0?autoplay=1'">▶️ شغل الأغنية 🎶</button>
-</div>
+<!-- اغنيتك -->
+<div class="card"><div class="card-body" style="text-align:center">
+<h3>🎧 أغنيتك يا حمو 🎤🔥</h3>
+<p>الولا حمو راح الولا حمو جه - داخل بسكيت عارف عيبها والاعيبها 😎</p>
+<a class="btn btn-yellow" href="https://www.youtube.com/results?search_query=الولا+حمو+راح+الولا+حمو+جه+حمو+المرشدي">▶️ شغل الولا حمو جه 🎶🔥</a>
+<a class="btn btn-pink" href="https://www.youtube.com/results?search_query=طب+دا+كلام+يا+طيري+حمو+المرشدي">▶️ طب دا كلام يا طيري 😂</a>
+<a class="btn btn-black" href="https://www.youtube.com/results?search_query=حمو+المرشدي">🎵 كل أغاني حمو المرشدي</a>
+</div></div>
 
 <!-- ازرار سريعة -->
-<div style="padding:0 15px">
-<a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو عايز استفسر">💬 واتساب 01096275050</a>
+<div style="padding:0 13px">
+<a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو">💬 واتساب 01096275050</a>
 <a class="btn btn-black" href="tel:01096275050">📞 اتصل بيا 01096275050</a>
 </div>
 
 <!-- برمجة -->
 <div id="code">
-<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍 بايثون من الصفر 😍</h3><p>هتتعلم تعمل ألعاب وبوتات وذكاء اصطناعي، شرح سهل وبالعامية.</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس بايثون">احجز بايثون 💖</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛 جافا سكريبت - اعمل موقع زي ده 😎</h3><p>هتعمل موقعك بنفسك بعد الكورس ده.</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احجز كورس جافا سكريبت">احجز JS ✨</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍 بايثون من الصفر 😍</h3><p>ألعاب وبوتات وذكاء اصطناعي، شرح سهل بالعامية.</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس بايثون">احجز بايثون 💖</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛 جافا سكريبت - اعمل موقع زي ده 😎</h3><p>هتعمل موقعك بنفسك بعد الكورس ده.</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احجز كورس جافا">احجز JS ✨</a></div></div>
 <div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80"><div class="card-body"><h3>🤖 ذكاء اصطناعي 🔥</h3><p>اعمل صور وبوتات بالذكاء الاصطناعي.</p><iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe></div></div>
 </div>
 
@@ -81,23 +78,57 @@ input,select{width:100%;padding:13px;border-radius:14px;border:2px solid #ffe0b2
 <button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('تبارك')">تبارك ✨</button>
 <button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('all')">الكل 📖</button>
 </div>
-<select id="sheikhSelect">
-<option value="ar.alafasy">مشاري العفاسي 🎧</option>
-<option value="ar.ahmedajamy">أحمد العجمي 🎧</option>
-<option value="ar.azizalili">عبد الباسط 🎧</option>
-<option value="ar.husary">الحصري 🎧</option>
-<option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option>
-<option value="ar.minshawi">المنشاوي 🎧</option>
-</select>
+<select id="sheikhSelect"><option value="ar.alafasy">مشاري العفاسي 🎧</option><option value="ar.ahmedajamy">أحمد العجمي 🎧</option><option value="ar.azizalili">عبد الباسط 🎧</option><option value="ar.husary">الحصري 🎧</option><option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option><option value="ar.minshawi">المنشاوي 🎧</option></select>
 </div></div>
 <div class="card"><div class="card-body"><h3 id="surahTitle">دوس على أي سورة من تحت 👇😍</h3><audio id="player" controls style="width:100%"></audio><div id="ayahs"></div></div></div>
 <div class="card"><div class="card-body"><h3>📚 كل السور - دوس على أي واحدة</h3></div><div class="grid" id="surahGrid"></div></div>
 </div>
 
+<!-- اذكار -->
+<div id="azkar" style="display:none">
+<div class="card"><div class="card-body" style="text-align:center"><h3>🌅 أذكار الصباح والمساء 🕌✨</h3><p>اختار ودوس، وعد معانا</p>
+<button class="btn btn-yellow" onclick="showAzkar('sabah')">🌅 أذكار الصباح</button>
+<button class="btn btn-black" onclick="showAzkar('masaa')">🌙 أذكار المساء</button>
+<button class="btn btn-pink" onclick="showAzkar('nom')">😴 أذكار النوم</button>
+</div></div>
+<div class="card"><div class="card-body"><h3 id="azkarTitle">اختار فوق 👆</h3><div id="azkarList"></div><p style="text-align:center;margin-top:10px">العداد: <span class="counter" id="tasbehCount">0</span></p><button class="btn btn-green" onclick="tasbeh()">📿 سبحان الله - دوس للتسبيح</button><button class="btn btn-white" onclick="resetTasbeh()">تصفير العداد 🔄</button></div></div>
+</div>
+
+<!-- صلاة -->
+<div id="salah" style="display:none">
+<div class="card"><div class="card-body"><h3>🕌 مواعيد الصلاة - طنطا 📍</h3><p id="dateNow">جاري التحميل...</p><div id="prayerTimes"></div>
+<button class="btn btn-blue" onclick="loadPrayer()">🔄 حدث المواعيد</button>
+<a class="btn btn-green" href="https://wa.me/201096275050?text=عايز اعرف مواعيد الصلاة">اسأل حمو على المواعيد 💬</a>
+</div></div>
+<div class="card"><div class="card-body"><h3>⏰ تذكير الصلاة</h3><p>صلاتك أهم حاجة يا نجم، لو سمعت الأذان سيب اللي في ايدك وصلي 🕌❤️<br><br>الفجر 🌅 | الظهر ☀️ | العصر 🌤️ | المغرب 🌇 | العشاء 🌙</p></div></div>
+</div>
+
+<!-- تنزيل -->
+<div id="download" style="display:none">
+<div class="download-box"><h3>📥 تنزيل فيديوهات وأغاني 🔥</h3><p style="margin-top:8px;line-height:1.7">تيك توك بدون علامة مائية 💧❌<br>يوتيوب MP3 و MP4 🎵🎬</p></div>
+<div class="card"><div class="card-body"><h3>🔗 الصق اللينك هنا 👇</h3><p>انسخ لينك الفيديو من تيك توك أو يوتيوب والصقه هنا</p>
+<input id="dlLink" placeholder="الصق لينك التيك توك أو اليوتيوب هنا...">
+<button class="btn btn-black" onclick="openDownloader('tiktok')">📱 تنزيل تيك توك بدون علامة مائية</button>
+<button class="btn btn-pink" onclick="openDownloader('youtube')">▶️ تنزيل يوتيوب MP4</button>
+<button class="btn btn-yellow" onclick="openDownloader('mp3')">🎵 تنزيل أغنية MP3</button>
+<p style="font-size:12px;color:#888;margin-top:8px">هيفتحلك موقع التنزيل، الصق اللينك هناك ودوس Download وهينزل من غير علامة مائية.</p>
+</div></div>
+<div class="card"><div class="card-body"><h3>⚡ مواقع تنزيل سريعة</h3>
+<a class="btn btn-blue" href="https://ssstik.io/en" target="_blank">TikTok بدون علامة - SSSTik 📱</a>
+<a class="btn btn-black" href="https://www.tiktokio.com/" target="_blank">TikTok Downloader 2 📱</a>
+<a class="btn btn-pink" href="https://ytmp3.nu/" target="_blank">YouTube MP3 🎵</a>
+<a class="btn btn-yellow" href="https://savefrom.net/" target="_blank">YouTube MP4 🎬</a>
+</div></div>
+<div class="card"><div class="card-body"><h3>🎶 تنزيل أغنية حمو بسرعة</h3>
+<a class="btn btn-green" href="https://www.youtube.com/results?search_query=الولا+حمو+راح+الولا+حمو+جه+حمو+المرشدي">نزل الولا حمو جه 🎤</a>
+<a class="btn btn-white" href="https://www.youtube.com/results?search_query=طب+دا+كلام+يا+طيري">نزل طب دا كلام يا طيري 😂</a>
+</div></div>
+</div>
+
 <!-- بوت -->
 <div id="bot" style="display:none">
 <div class="bot"><h2>🤖 بوت حمو ELKAREF 🔥</h2><p style="margin-top:8px;line-height:1.7">بيرد تلقائي 💬<br>بيبعت قرآن 📖<br>بيعلم برمجة 💻<br>شغال 24 ساعة ⏰</p></div>
-<div class="card"><div class="card-body"><h3>⚡ عايز تنصب البوت؟ 😎</h3><p>دوس على الزرار، هيفتح واتساب، ابعت "عايز البوت" وحمو هيبعتلك التنصيب في 5 دقايق.</p>
+<div class="card"><div class="card-body"><h3>⚡ عايز تنصب البوت؟ 😎</h3><p>دوس على الزرار، هيفتح واتساب، ابعت "عايز البوت"</p>
 <a class="btn btn-green" href="https://wa.me/201096275050?text=عايز انصب بوت حمو ELKAREF 🔥">📥 نصب البوت من هنا 💬</a>
 <a class="btn btn-black" href="tel:01096275050">📞 اتصل للتنصيب 01096275050</a>
 </div></div>
@@ -116,19 +147,36 @@ input,select{width:100%;padding:13px;border-radius:14px;border:2px solid #ffe0b2
 <div class="nav">
 <button class="active" onclick="showTab('code',this)">💻<br>برمجة</button>
 <button onclick="showTab('quran',this)">📖<br>قرآن</button>
+<button onclick="showTab('azkar',this)">🕌<br>أذكار</button>
+<button onclick="showTab('salah',this)">⏰<br>صلاة</button>
+<button onclick="showTab('download',this)">📥<br>تنزيل</button>
 <button onclick="showTab('bot',this)">🤖<br>البوت</button>
 <button onclick="showTab('contact',this)">📞<br>كلمني</button>
 </div>
 
 <script>
-function showTab(id,btn){['code','quran','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
-let allSurahs=[];
-fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{allSurahs=d.data;renderSurahs(allSurahs);});
+function showTab(id,btn){['code','quran','azkar','salah','download','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id=='salah')loadPrayer();}
+// قرآن
+let allSurahs=[];fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{allSurahs=d.data;renderSurahs(allSurahs);});
 function renderSurahs(list){let g=document.getElementById('surahGrid');g.innerHTML='';list.forEach(s=>{let div=document.createElement('div');div.className='item';div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية</span>';div.onclick=()=>loadSurahByNum(s.number);g.appendChild(div);});}
 function filterSurahs(){let q=document.getElementById('searchInput').value;renderSurahs(allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())));}
 function showJuz(t){if(t=='all')renderSurahs(allSurahs);if(t=='عم')renderSurahs(allSurahs.filter(s=>s.number>=78));if(t=='تبارك')renderSurahs(allSurahs.filter(s=>s.number>=67&&s.number<=77));}
 let audios=[];let cur=0;
 async function loadSurahByNum(num){let sh=document.getElementById('sheikhSelect').value;let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sh}`);let d=await res.json();let s=d.data;document.getElementById('surahTitle').textContent=s.name+' - '+s.numberOfAyahs+' آية';let box=document.getElementById('ayahs');box.innerHTML='';audios=s.ayahs.map(a=>a.audio);cur=0;s.ayahs.forEach(a=>{let div=document.createElement('div');div.className='ayah';div.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;box.appendChild(div);});let p=document.getElementById('player');p.src=audios[0];p.play();p.onended=()=>{cur++;if(cur<audios.length){p.src=audios[cur];p.play();}};window.scrollTo({top:0,behavior:'smooth'});}
+// أذكار
+let azkarData={
+sabah:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["الفاتحة","بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ","1"],["الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],["المعوذتين","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],["أصبحنا وأصبح الملك لله","أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ","1"],["سيد الاستغفار","اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ","1"],["سبحان الله وبحمده","سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","100"],["لا إله إلا الله وحده","لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ","100"]],
+masaa:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],["المعوذتين","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],["أمسينا وأمسى الملك لله","أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ","1"],["أعوذ بكلمات الله التامات","أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ","3"],["سبحان الله وبحمده","سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","100"]],
+nom:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["باسمك اللهم أموت وأحيا","بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا","1"],["اللهم قني عذابك","اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ","3"],["سبحان الله","سُبْحَانَ اللَّهِ","33"],["الحمد لله","الْحَمْدُ لِلَّهِ","33"],["الله أكبر","اللَّهُ أَكْبَرُ","34"]]
+};
+function showAzkar(type){let titles={sabah:'🌅 أذكار الصباح',masaa:'🌙 أذكار المساء',nom:'😴 أذكار النوم'};document.getElementById('azkarTitle').textContent=titles[type];let box=document.getElementById('azkarList');box.innerHTML='';azkarData[type].forEach(z=>{box.innerHTML+=`<div class="zekr"><b>${z[0]} <span>× ${z[2]}</span></b>${z[1]}</div>`});}
+let tasbehCount=0;function tasbeh(){tasbehCount++;document.getElementById('tasbehCount').textContent=tasbehCount;if(tasbehCount%33==0)alert('ما شاء الله وصلت '+tasbehCount+' ❤️');}
+function resetTasbeh(){tasbehCount=0;document.getElementById('tasbehCount').textContent=0;}
+// صلاة - طنطا
+async function loadPrayer(){try{let res=await fetch('https://api.aladhan.com/v1/timingsByCity?city=Tanta&country=Egypt&method=5');let d=await res.json();let t=d.data.timings;document.getElementById('dateNow').textContent='📅 '+d.data.date.readable+' - '+d.data.date.hijri.day+' '+d.data.date.hijri.month.ar+' '+d.data.date.hijri.year+' هجري';let map={Fajr:'🌅 الفجر',Sunrise:'☀️ الشروق',Dhuhr:'☀️ الظهر',Asr:'🌤️ العصر',Maghrib:'🌇 المغرب',Isha:'🌙 العشاء'};let html='';for(let k in map){html+=`<div class="prayer-row"><span>${map[k]}</span><span>${t[k].slice(0,5)}</span></div>`;}document.getElementById('prayerTimes').innerHTML=html;}catch(e){document.getElementById('prayerTimes').innerHTML='مش راضي يحمل، دوس تحديث تاني';}}
+// تنزيل
+function openDownloader(type){let link=document.getElementById('dlLink').value;if(!link){alert('الصق اللينك الأول يا نجم 😅');return;}navigator.clipboard.writeText(link);if(type=='tiktok')window.open('https://ssstik.io/en','_blank');if(type=='youtube')window.open('https://savefrom.net/','_blank');if(type=='mp3')window.open('https://ytmp3.nu/','_blank');alert('تم نسخ اللينك ✅ الصقه في موقع التنزيل ودوس Download');}
+loadPrayer();
 </script>
 </body>
 </html>
