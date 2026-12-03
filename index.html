@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𝑯𝑨𝑴𝑶 𝑬𝑳𝑲𝑨𝑹𝑬𝑭 | برمجة • قرآن • بوتات</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden}
+a{color:#FFD700;text-decoration:none}
+.hero{min-height:100vh;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.hero h1{font-size:52px;background:linear-gradient(45deg,#FFD700,#fff,#FFD700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:2px;line-height:1.2}
+.hero p{margin:15px 0;font-size:18px;color:#ddd;line-height:1.8}
+.btn{padding:15px 28px;border-radius:50px;border:0;font-weight:900;cursor:pointer;font-size:16px;margin:6px}
+.btn-gold{background:linear-gradient(45deg,#FFD700,#ffaa00);color:#000}
+.btn-dark{background:#fff;color:#000}
+.btn-green{background:#25D366;color:#fff}
+.btn-outline{background:transparent;border:2px solid #FFD700;color:#FFD700}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:20px;padding:0 10px;position:sticky;top:0;z-index:99;background:#0a0a0a;padding:12px}
+.tab{padding:11px 18px;border-radius:30px;border:1px solid #333;background:#111;color:#fff;cursor:pointer;font-weight:bold}
+.tab.active{background:#FFD700;color:#000;border-color:#FFD700}
+.section{padding:10px 15px 30px}
+.card{background:#161616;border:1px solid #2a2a2a;border-radius:24px;overflow:hidden;margin-bottom:18px}
+.card img{width:100%;height:190px;object-fit:cover}
+.card-body{padding:18px}
+.card-body h3{color:#FFD700;margin-bottom:8px;font-size:21px}
+.card-body p{color:#bbb;line-height:1.8;font-size:14px}
+iframe{width:100%;border-radius:14px;margin-top:12px;aspect-ratio:16/9;border:0}
+input,select{width:100%;padding:13px;border-radius:14px;border:1px solid #333;background:#111;color:#fff;margin:8px 0;font-size:16px}
+.ayah{background:#1a1a1a;border:1px solid #333;padding:13px;border-radius:14px;margin-bottom:9px;line-height:2.1;font-size:19px}
+.ayah b{color:#FFD700}
+audio{width:100%;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px}
+.item{background:#111;border:1px solid #2a2a2a;border-radius:16px;padding:13px 5px;text-align:center;cursor:pointer}
+.item b{color:#FFD700;display:block}
+.item span{font-size:11px;color:#888}
+.item:hover{background:#FFD700}
+.item:hover b,.item:hover span{color:#000}
+.bot-box{background:linear-gradient(135deg,#FFD700,#ff6b00);color:#000;border-radius:24px;padding:22px;margin:15px;text-align:center}
+.bot-box h2{font-size:26px;margin-bottom:8px}
+.bot-box p{font-weight:bold;line-height:1.7}
+.music-bar{position:fixed;bottom:12px;left:12px;right:12px;background:rgba(0,0,0,.9);border:1px solid #FFD700;border-radius:50px;padding:10px 14px;display:flex;align-items:center;gap:10px;z-index:999;backdrop-filter:blur(10px)}
+.music-bar span{font-size:13px;font-weight:bold}
+.footer{text-align:center;padding:25px;color:#888;font-size:13px;line-height:1.8}
+.wa-float{position:fixed;bottom:80px;right:15px;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:999;box-shadow:0 5px 20px rgba(0,0,0,.5)}
+#enterScreen{position:fixed;inset:0;background:#000;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+#enterScreen h1{font-size:42px;color:#FFD700}
+</style>
+</head>
+<body>
+
+<!-- شاشة الدخول - عشان المزيكا تشتغل -->
+<div id="enterScreen">
+<h1>𝑯𝑨𝑴𝑶 𝑬𝑳𝑲𝑨𝑹𝑬𝑭</h1>
+<p style="margin:15px 0;color:#ccc">برمجة • قرآن • بوتات • شغل فخم 🔥</p>
+<button class="btn btn-gold" onclick="enterSite()">🔥 ادخل الموقع وشغل المزيكا 🎧</button>
+<p style="font-size:12px;color:#777;margin-top:12px">اضغط دخول عشان المزيكا تشتغل - المتصفح بيمنع التشغيل التلقائي</p>
+</div>
+
+<a class="wa-float" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو عايز استفسر">💬</a>
+
+<div class="hero">
+<h1>𝑯𝑨𝑴𝑶<br>𝑬𝑳𝑲𝑨𝑹𝑬𝑭</h1>
+<p>مش مجرد موقع... دي مدرسة 🔥<br>هتتعلم برمجة من الصفر لحد ما تبقى وحش، وتحفظ قرآن، وتاخد البوت بتاعك</p>
+<button class="btn btn-gold" onclick="showTab('code',document.querySelectorAll('.tab')[0])">💻 ابدأ البرمجة</button>
+<button class="btn btn-dark" onclick="showTab('quran',document.querySelectorAll('.tab')[1])">📖 افتح القرآن</button>
+<br>
+<a href="https://wa.me/201096275050?text=عايز احجز مع حمو" class="btn btn-green" style="display:inline-block;margin-top:10px">واتساب 01096275050 📲</a>
+<a href="tel:01096275050" class="btn btn-outline" style="display:inline-block;margin-top:10px">📞 اتصل 01096275050</a>
+</div>
+
+<div class="tabs">
+<button class="tab active" onclick="showTab('code',this)">💻 برمجة</button>
+<button class="tab" onclick="showTab('quran',this)">📖 قرآن 114 سورة</button>
+<button class="tab" onclick="showTab('bot',this)">🤖 البوت بتاعي</button>
+<button class="tab" onclick="showTab('contact',this)">📞 تواصل</button>
+</div>
+
+<!-- برمجة -->
+<div id="code" class="section">
+<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍 بايثون - من الصفر للوحش</h3><p>هتتعلم تعمل ألعاب، بوتات واتساب، وذكاء اصطناعي. شرح بالعامية مش معقد.</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><iframe src="https://www.youtube.com/embed/8Dg0sYl9v6E" allowfullscreen></iframe></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛 جافا سكريبت - اعمل مواقع زي دي</h3><p>اللغة اللي بتعمل كل المواقع الفخمة. هتعمل موقعك بنفسك بعد الكورس ده.</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><iframe src="https://www.youtube.com/embed/W6NZfCO5SIk" allowfullscreen></iframe></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80"><div class="card-body"><h3>🤖 ذكاء اصطناعي - ChatGPT و بوتات</h3><p>ازاي تعمل صور بالذكاء الاصطناعي، وتعمل بوت يرد على الناس لوحده.</p><iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80"><div class="card-body"><h3>🌐 HTML & CSS - شكل المواقع</h3><p>هتتعلم تعمل موقع فخم أسود ودهبي زي موقع حمو ده بالظبط.</p><iframe src="https://www.youtube.com/embed/qz0aGYrrlhU" allowfullscreen></iframe></div></div>
+</div>
+
+<!-- قرآن -->
+<div id="quran" class="section" style="display:none">
+<div class="card"><div class="card-body"><h3>📖 القرآن الكريم - 114 سورة كاملة</h3><p>دور على أي سورة ودوس عليها هتفتح كاملة صوت وصورة 👇</p>
+<input id="searchInput" placeholder="🔍 دور... الفاتحة، يس، الكهف" oninput="filterSurahs()">
+<div style="text-align:center">
+<button class="btn tab" onclick="showJuz('عم')">جزء عم</button>
+<button class="btn tab" onclick="showJuz('تبارك')">جزء تبارك</button>
+<button class="btn tab" onclick="showJuz('قد سمع')">جزء قد سمع</button>
+<button class="btn tab" onclick="showJuz('all')">الكل</button>
+</div>
+<select id="sheikhSelect">
+<option value="ar.alafasy">مشاري العفاسي</option>
+<option value="ar.ahmedajamy">أحمد بن علي العجمي</option>
+<option value="ar.azizalili">عبد الباسط عبد الصمد</option>
+<option value="ar.husary">الحصري</option>
+<option value="ar.mahermuaiqly">ماهر المعيقلي</option>
+<option value="ar.minshawi">المنشاوي</option>
+<option value="ar.abdulrahmanalsudais">عبد الرحمن السديس</option>
+</select>
+</div></div>
+<div class="card"><div class="card-body"><h3 id="surahTitle">دوس على أي سورة من تحت 👇</h3><audio id="player" controls></audio><div id="ayahs"></div></div></div>
+<div class="card"><div class="card-body"><h3>📚 كل السور - 114</h3></div><div class="grid" id="surahGrid"></div></div>
+</div>
+
+<!-- البوت -->
+<div id="bot" class="section" style="display:none">
+<div class="bot-box">
+<h2>🤖 بوت 𝑯𝑨𝑴𝑶 𝑬𝑳𝑲𝑨𝑹𝑬𝑭</h2>
+<p>بوت واتساب بيرد تلقائي، بيبعت قرآن، بيشرح برمجة، وبيعمل كل حاجة</p>
+<br>
+<a href="https://wa.me/201096275050?text=عايز انصب بوت حمو ELKAREF" class="btn" style="background:#000;color:#FFD700;display:block">📥 اطلب تنصيب البوت من هنا</a>
+</div>
+<div class="card"><div class="card-body"><h3>⚡ ازاي تنصب البوت؟</h3><p>1- دوس على زرار تنصيب البوت<br>2- هيفتحلك واتساب، ابعت رسالة "عايز البوت"<br>3- حمو هيبعتلك ملف التنصيب والشرح<br>4- هتشغله في 5 دقايق وهيشتغل معاك</p>
+<a href="https://wa.me/201096275050?text=عايز انصب بوت حمو ELKAREF" class="btn btn-green" style="display:block;text-align:center">ابعت رسالة التنصيب 📲</a>
+<a href="tel:01096275050" class="btn btn-outline" style="display:block;text-align:center">اتصل للتنصيب 📞 01096275050</a>
+</div></div>
+<div class="card"><div class="card-body"><h3>🔥 مميزات البوت</h3><p>✅ بيرد على أي حد تلقائي<br>✅ بيبعت قرآن وأذكار<br>✅ بيعلم برمجة<br>✅ بيشتغل 24 ساعة<br>✅ سهل التنصيب</p></div></div>
+</div>
+
+<!-- تواصل -->
+<div id="contact" class="section" style="display:none">
+<div class="card"><div class="card-body" style="text-align:center"><h3>📞 تواصل مع 𝑯𝑨𝑴𝑶</h3><p>لو عايز تحجز كورس، تنصب البوت، أو أي سؤال</p>
+<a href="https://wa.me/201096275050" class="btn btn-green" style="display:block">واتساب: 01096275050 💬</a>
+<a href="tel:01096275050" class="btn btn-gold" style="display:block">اتصال: 01096275050 📞</a>
+<a href="https://wa.me/201096275050?text=عايز احجز كورس برمجة مع حمو" class="btn btn-dark" style="display:block">احجز كورس برمجة 💻</a>
+<a href="https://wa.me/201096275050?text=عايز احفظ قرآن" class="btn btn-outline" style="display:block">احجز تحفيظ قرآن 📖</a>
+</div></div>
+</div>
+
+<div class="music-bar">
+<span>🎧 𝑯𝑨𝑴𝑶 𝑬𝑳𝑲𝑨𝑹𝑬𝑭</span>
+<audio id="bgMusic" loop controls style="flex:1;height:35px"></audio>
+<button class="btn btn-gold" style="padding:8px 14px;font-size:13px" onclick="toggleMusic()">⏸️ / ▶️</button>
+</div>
+
+<div class="footer">© 2026 𝑯𝑨𝑴𝑶 𝑬𝑳𝑲𝑨𝑹𝑬𝑭 - كل الحقوق محفوظة 🔥<br>واتساب: 01096275050 | فون: 01096275050</div>
+
+<audio id="bgMusicSrc" preload="auto"></audio>
+
+<script>
+function showTab(id,btn){['code','quran','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo({top:300,behavior:'smooth'});}
+let allSurahs=[];
+fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{allSurahs=d.data;renderSurahs(allSurahs);});
+function renderSurahs(list){let g=document.getElementById('surahGrid');g.innerHTML='';list.forEach(s=>{let div=document.createElement('div');div.className='item';div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية</span>';div.onclick=()=>loadSurahByNum(s.number);g.appendChild(div);});}
+function filterSurahs(){let q=document.getElementById('searchInput').value;renderSurahs(allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())));}
+function showJuz(t){if(t=='all')renderSurahs(allSurahs);if(t=='عم')renderSurahs(allSurahs.filter(s=>s.number>=78));if(t=='تبارك')renderSurahs(allSurahs.filter(s=>s.number>=67&&s.number<=77));if(t=='قد سمع')renderSurahs(allSurahs.filter(s=>s.number>=58&&s.number<=66));}
+let audios=[];let current=0;
+async function loadSurahByNum(num){let sheikh=document.getElementById('sheikhSelect').value;let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sheikh}`);let data=await res.json();let surah=data.data;document.getElementById('surahTitle').textContent=surah.name+' - '+surah.numberOfAyahs+' آية';let box=document.getElementById('ayahs');box.innerHTML='';audios=surah.ayahs.map(a=>a.audio);current=0;surah.ayahs.forEach(a=>{let d=document.createElement('div');d.className='ayah';d.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;box.appendChild(d);});let p=document.getElementById('player');p.src=audios[0];p.play();p.onended=()=>{current++;if(current<audios.length){p.src=audios[current];p.play();}};window.scrollTo({top:0,behavior:'smooth'});}
+
+// المزيكا الفخمة
+let music=document.getElementById('bgMusic');
+music.src="https://cdn.pixabay.com/audio/2023/09/11/audio_1b7c1d9f8a.mp3";
+let entered=false;
+function enterSite(){document.getElementById('enterScreen').style.display='none';music.play();entered=true;}
+function toggleMusic(){if(music.paused)music.play();else music.pause();}
+</script>
+</body>
+</html>
