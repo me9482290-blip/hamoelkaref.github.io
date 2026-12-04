@@ -3,29 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAMO ELKAREF 🔥</title>
+<title>HAMO ELKAREF 👑🔥 - الملك جه</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,sans-serif}
-body{background:#fff7ed;color:#222;padding-bottom:110px}
-.top{background:linear-gradient(135deg,#ff0055,#ff9900);color:#fff;text-align:center;padding:28px 15px 22px;border-radius:0 0 35px 35px}
-.top h1{font-size:38px;line-height:1.1}
-.top p{margin-top:10px;font-size:16px;line-height:1.6}
-.pill{background:#fff;color:#ff0055;padding:8px 16px;border-radius:50px;display:inline-block;margin-top:12px;font-weight:900}
-.card{background:#fff;margin:13px;border-radius:24px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08)}
-.card img{width:100%;height:165px;object-fit:cover}
-.card-body{padding:16px}
-.card-body h3{font-size:20px;margin-bottom:6px}
-.card-body p{color:#666;line-height:1.8;font-size:14px}
-.btn{display:block;text-align:center;padding:14px;border-radius:50px;font-weight:900;margin:8px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer}
-.btn-pink{background:#ff0055;color:#fff}
-.btn-green{background:#25D366;color:#fff}
-.btn-yellow{background:#FFD700;color:#000}
-.btn-black{background:#111;color:#fff}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,sans-serif;-webkit-tap-highlight-color:transparent}
+:root{--pink:#ff0055;--orange:#ff9900;--gold:#FFD700;--purple:#7c3aed;--dark:#0f0f1a}
+body{background:linear-gradient(180deg,#fff7ed 0%,#ffe8f0 30%,#fff7ed 60%,#fff3d6 100%);color:#222;padding-bottom:120px;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,0,85,.08) 0%,transparent 40%),radial-gradient(circle at 80% 80%,rgba(255,215,0,.12) 0%,transparent 40%);pointer-events:none;z-index:0}
+.top{background:linear-gradient(135deg,#ff0055,#ff9900,#FFD700,#7c3aed);background-size:300% 300%;animation:grad 6s infinite;color:#fff;text-align:center;padding:38px 15px 30px;border-radius:0 0 45px 45px;box-shadow:0 15px 40px rgba(255,0,85,.35);position:relative;overflow:hidden}
+.top::after{content:'✨🔥👑🎵💎';position:absolute;bottom:8px;left:0;right:0;font-size:20px;letter-spacing:12px;opacity:.7;animation:float 3s infinite}
+@keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes shine{0%{left:-100%}100%{left:200%}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.top h1{font-size:48px;line-height:1.02;text-shadow:0 4px 0 rgba(0,0,0,.25),0 0 30px rgba(255,215,0,.8);animation:bounce 3s infinite}
+.top p{margin-top:14px;font-size:16px;line-height:1.8;font-weight:800}
+.top small{opacity:.95;font-weight:700}
+.pill{background:#fff;color:#ff0055;padding:10px 20px;border-radius:50px;display:inline-block;margin-top:15px;font-weight:900;box-shadow:0 6px 15px rgba(0,0,0,.2);animation:pulse 2s infinite}
+.vip-badge{background:linear-gradient(90deg,#FFD700,#fff,#FFD700);color:#000;padding:6px 16px;border-radius:20px;font-weight:900;font-size:13px;display:inline-block;margin-top:8px;box-shadow:0 4px 12px rgba(255,215,0,.6)}
+.card{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);margin:15px;border-radius:28px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.09),inset 0 1px 0 rgba(255,255,255,.9);border:1px solid #fff0dd;position:relative;z-index:1;transition:.3s}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 35px rgba(255,0,85,.15)}
+.card img{width:100%;height:175px;object-fit:cover}
+.card-body{padding:18px}
+.card-body h3{font-size:22px;margin-bottom:8px}
+.card-body p{color:#666;line-height:1.9;font-size:15px}
+.glass{background:rgba(255,255,255,.75);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:22px;padding:16px}
+.btn{display:block;text-align:center;padding:15px;border-radius:50px;font-weight:900;margin:9px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);animation:shine 3s infinite}
+.btn:active{transform:scale(.96)}
+.btn-pink{background:linear-gradient(135deg,#ff0055,#ff3366);color:#fff;box-shadow:0 6px 18px rgba(255,0,85,.35)}
+.btn-green{background:linear-gradient(135deg,#25D366,#00b894);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.35)}
+.btn-yellow{background:linear-gradient(135deg,#FFD700,#ffb800);color:#000;box-shadow:0 6px 18px rgba(255,215,0,.4)}
+.btn-black{background:linear-gradient(135deg,#111,#333);color:#fff}
 .btn-white{background:#fff;color:#111;border:2px solid #eee}
-.btn-blue{background:#0095ff;color:#fff}
-.btn-purple{background:#7c3aed;color:#fff}
+.btn-blue{background:linear-gradient(135deg,#0095ff,#00c6ff);color:#fff}
+.btn-purple{background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff}
+.btn-orange{background:linear-gradient(135deg,#ff6b00,#ff9900);color:#fff}
+.btn-red{background:linear-gradient(135deg,#e11d48,#ff0055);color:#fff}
+.btn-teal{background:linear-gradient(135deg,#06b6d4,#00e5ff);color:#fff}
 iframe{width:100%;border-radius:14px;margin-top:10px;aspect-ratio:16/9;border:0}
-input,select,textarea{width:100%;padding:13px;border-radius:14px;border:2px solid #ffe0b2;background:#fff;margin:8px 0;font-size:16px}
+input,select,textarea{width:100%;padding:14px;border-radius:14px;border:2px solid #ffe0b2;background:#fff;margin:8px 0;font-size:16px;outline:none;transition:.2s}
+input:focus{border-color:#ff0055;box-shadow:0 0 0 3px rgba(255,0,85,.12)}
 .ayah{background:#fff9f0;border:1px solid #ffe0b2;padding:12px;border-radius:14px;margin-bottom:8px;line-height:2.1;font-size:19px}
 .ayah b{color:#ff0055}
 .zekr{background:#fff9f0;border:2px solid #ffe0b2;padding:14px;border-radius:16px;margin-bottom:10px;line-height:2.1}
@@ -33,305 +51,300 @@ input,select,textarea{width:100%;padding:13px;border-radius:14px;border:2px soli
 .zekr span{font-size:12px;background:#FFD700;padding:3px 9px;border-radius:20px}
 .prayer-row{display:flex;justify-content:space-between;background:#fff9f0;border:1px solid #ffe0b2;padding:13px 15px;border-radius:14px;margin-bottom:8px;font-weight:900}
 .prayer-row span:last-child{color:#ff0055}
-.prayer-row.next{background:#FFD700}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:10px}
-.item{background:#fff7ed;border:2px solid #ffe0b2;border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer}
-.item b{display:block;color:#ff0055}
-.item span{font-size:11px;color:#888}
-.nav{position:fixed;bottom:10px;left:8px;right:8px;background:#111;display:flex;gap:4px;padding:7px;border-radius:50px;z-index:999;overflow-x:auto}
-.nav button{flex:1;min-width:55px;padding:10px 2px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:11px;cursor:pointer;white-space:nowrap}
-.nav button.active{background:#FFD700;color:#000}
-.bot{background:linear-gradient(135deg,#FFD700,#ff0055);color:#fff;border-radius:24px;padding:20px;margin:13px;text-align:center}
+.item{background:#fff7ed;border:2px solid #ffe0b2;border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer;transition:.2s}
+.item:hover{background:#ff0055;color:#fff}
+.item:hover b{color:#fff}
+.item b{display:block;color:#ff0055}.item span{font-size:11px;color:#888}
+.nav{position:fixed;bottom:10px;left:8px;right:8px;background:rgba(15,15,26,.95);backdrop-filter:blur(15px);display:flex;gap:4px;padding:8px;border-radius:50px;z-index:999;overflow-x:auto;box-shadow:0 10px 30px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1)}
+.nav button{flex:1;min-width:58px;padding:10px 2px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:11px;cursor:pointer;white-space:nowrap;transition:.2s}
+.nav button.active{background:linear-gradient(135deg,#FFD700,#ff9900);color:#000;box-shadow:0 4px 12px rgba(255,215,0,.5)}
+.bot{background:linear-gradient(135deg,#FFD700,#ff0055,#7c3aed);background-size:200% 200%;animation:grad 5s infinite;color:#fff;border-radius:28px;padding:24px;margin:13px;text-align:center;box-shadow:0 10px 30px rgba(255,0,85,.3)}
 .download-box{background:#111;color:#fff;border-radius:22px;padding:18px;margin:13px;text-align:center}
 .download-box h3{color:#FFD700}
 .counter{display:inline-block;background:#FFD700;color:#000;padding:5px 12px;border-radius:20px;font-weight:900;margin:4px}
-#enterScreen{position:fixed;inset:0;background:linear-gradient(135deg,#ff0055,#ff9900);z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#fff}
-#enterScreen h1{font-size:44px;line-height:1.1}
-.music-player{position:fixed;top:10px;left:10px;right:10px;z-index:998;background:#111;color:#fff;border-radius:50px;padding:8px 12px;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:900}
+#enterScreen{position:fixed;inset:0;background:linear-gradient(135deg,#ff0055,#ff9900,#FFD700,#7c3aed);background-size:300% 300%;animation:grad 4s infinite;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#fff}
+#enterScreen h1{font-size:52px;line-height:1.02;text-shadow:0 5px 0 rgba(0,0,0,.25),0 0 40px rgba(255,215,0,.9);animation:bounce 2.5s infinite}
+.music-player{position:fixed;top:10px;left:10px;right:10px;z-index:998;background:rgba(17,17,17,.95);backdrop-filter:blur(10px);color:#fff;border-radius:50px;padding:8px 12px;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.1)}
 .music-player button{border:0;background:#FFD700;color:#000;padding:7px 12px;border-radius:20px;font-weight:900;cursor:pointer}
-.section-title{text-align:center;padding:10px;font-size:20px}
+.chat-box{height:300px;overflow-y:auto;background:#fff7ed;border:2px solid #ffe0b2;border-radius:16px;padding:10px}
+.chat-msg{background:#fff;padding:11px 13px;border-radius:16px;margin-bottom:8px;line-height:1.7;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.chat-msg.me{background:linear-gradient(135deg,#ff0055,#ff3366);color:#fff}
+.xo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.xo-grid button{height:74px;font-size:32px;font-weight:900;border-radius:16px;border:2px solid #ffe0b2;background:#fff7ed;cursor:pointer}
+.mem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mem-grid button{height:60px;font-size:26px;border-radius:12px;border:2px solid #ffe0b2;background:#fff;cursor:pointer}
+.book-row{display:flex;justify-content:space-between;align-items:center;background:#fff9f0;border:1px solid #ffe0b2;padding:12px;border-radius:14px;margin-bottom:8px}
+.book-row b{font-size:14px}
+.song-row{display:flex;justify-content:space-between;align-items:center;background:#fff9f0;border:1px solid #ffe0b2;padding:12px;border-radius:14px;margin-bottom:8px;gap:8px}
+.song-row b{font-size:14px;line-height:1.5}
+.cmd-row{display:flex;justify-content:space-between;align-items:center;background:#fff9f0;border:1px solid #ffe0b2;padding:11px 12px;border-radius:14px;margin-bottom:8px;gap:8px}
+.cmd-row b{color:#ff0055;font-size:15px}
+.cmd-row span{font-size:12.5px;color:#666;line-height:1.5}
+.section-title{text-align:center;margin:20px 10px 6px;font-size:24px;font-weight:900}
+.section-title span{color:#ff0055}
+.ai-header{background:linear-gradient(135deg,#ff0055,#7c3aed,#FFD700);background-size:200% 200%;animation:grad 4s infinite;color:#fff;padding:22px;border-radius:20px;margin-bottom:12px;text-align:center}
+.ai-header h3{font-size:26px;color:#fff}
+.ai-header p{color:#fff;opacity:.95}
+.vip-card{background:linear-gradient(135deg,#111,#2a1a00,#111);color:#fff;border-radius:26px;padding:22px;margin:13px;text-align:center;border:2px solid #FFD700;box-shadow:0 10px 30px rgba(255,215,0,.25)}
+.vip-card h3{color:#FFD700;font-size:26px}
+.vip-card p{color:#fff;opacity:.9}
+.wheel{width:180px;height:180px;border-radius:50%;background:conic-gradient(#ff0055 0 60deg,#FFD700 60deg 120deg,#0095ff 120deg 180deg,#25D366 180deg 240deg,#7c3aed 240deg 300deg,#ff9900 300deg 360deg);margin:15px auto;display:flex;align-items:center;justify-content:center;transition:transform 3s cubic-bezier(.1,.8,.2,1);box-shadow:0 10px 25px rgba(0,0,0,.25);border:6px solid #fff}
+.wheel span{background:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900}
+.leader-row{display:flex;justify-content:space-between;align-items:center;background:#fff9f0;border:1px solid #ffe0b2;padding:12px;border-radius:14px;margin-bottom:8px}
+.leader-row .rank{width:36px;height:36px;border-radius:50%;background:#FFD700;display:flex;align-items:center;justify-content:center;font-weight:900}
+.quote-box{background:linear-gradient(135deg,#fff9f0,#ffe8f0);border:2px dashed #ff0055;padding:18px;border-radius:18px;text-align:center;line-height:2;font-size:17px;font-weight:700}
+.timer-big{font-size:52px;font-weight:900;text-align:center;color:#ff0055;letter-spacing:2px}
+.calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.calc-grid button{padding:16px;font-size:18px;font-weight:900;border-radius:14px;border:2px solid #ffe0b2;background:#fff;cursor:pointer}
+.calc-grid button.op{background:#ff0055;color:#fff}
+.poll-bar{height:22px;border-radius:20px;background:#eee;overflow:hidden;margin:6px 0 12px}
+.poll-bar div{height:100%;transition:width .5s}
 </style>
 </head>
 <body>
 
-<!-- شاشة الدخول -->
 <div id="enterScreen">
-<h1>🔥 HAMO<br>ELKAREF 🔥</h1>
-<p style="margin:15px 0;font-size:18px;line-height:1.7">الولا حمو راح الولا حمو جه 🎤<br>دوس هنا والأغنية هتشتغل بجد 🔥</p>
-<button onclick="enterSite()" style="padding:16px 30px;border-radius:50px;border:0;background:#fff;color:#ff0055;font-weight:900;font-size:19px;cursor:pointer">▶️ دوس للدخول وشغل الأغنية 🎶</button>
-<p style="font-size:12px;margin-top:12px;opacity:.85">برمجة • قرآن • أذكار • صلاة • تنزيل • بوتات</p>
+<h1>👑 HAMO<br>ELKAREF 🔥</h1>
+<p style="margin:16px 0;font-size:20px;line-height:1.8;font-weight:800">الولا حمو راح الولا حمو جه 🎤<br>داخل بسكيت عارف عيبها والاعيبها 😎<br>الملك جه 👑 الموقع الفخم وصل 🔥</p>
+<button onclick="enterSite()" style="padding:18px 34px;border-radius:50px;border:0;background:#fff;color:#ff0055;font-weight:900;font-size:21px;cursor:pointer;box-shadow:0 10px 25px rgba(0,0,0,.3);animation:pulse 1.8s infinite">▶️ دوس للدخول يا ملك 👑🎶</button>
+<p style="font-size:13px;margin-top:14px;opacity:.95">قرآن 📖 • أغاني 🎵 • ألعاب 🎮 • كتب 📚 • HAMO AI 🤖 • VIP 👑</p>
+<p style="font-size:12px;margin-top:6px;opacity:.8">أكتر من 50,000 واحد دخل الموقع ده 🔥</p>
 </div>
 
-<!-- شريط الأغنية -->
 <div class="music-player">
-<span>🎶 الولا حمو جه 🔥</span>
-<button onclick="playSong()">▶️ شغل</button>
+<span>🎶 <span id="nowPlaying">الولا حمو جه 🔥</span></span>
+<button onclick="playSong(0)">▶️ شغل</button>
 <button onclick="stopSong()">⏸️ وقف</button>
 </div>
-
-<!-- ملف الأغنية بالاسم الصح -->
-<audio id="bgAudio" src="Albumaty.Com_hmw_almrshdy_alwla_hmw_rah_alwla_hmw_gh.mp3" loop preload="auto"></audio>
+<iframe id="songPlayer" style="display:none;width:0;height:0;border:0" allow="autoplay; encrypted-media"></iframe>
 
 <div class="top" style="margin-top:55px">
-<h1>🔥 HAMO<br>ELKAREF 🔥</h1>
-<p>برمجة 💻 • قرآن 📖 • أذكار 🕌<br>صلاة ⏰ • تنزيل فيديوهات 📥 • بوتات 🤖</p>
-<span class="pill">✨ الولا حمو راح الولا حمو جه ✨</span>
-<p style="margin-top:10px">الولا حمو راح الولا حمو جه - داخل بسكيت عارف عيبها والاعيبها 😎🔥</p>
+<h1>👑 HAMO<br>ELKAREF 🔥</h1>
+<p>برمجة 💻 • قرآن 📖 • أذكار 🕌 • ألعاب 🎮<br>أغاني 🎵 • كتب ثانوي 📚 • شات 💬 • HAMO AI 🤖<br>VIP 👑 • عجلة الحظ 🎁</p>
+<span class="pill">✨ الولا حمو راح الولا حمو جه ✨</span><br>
+<span class="vip-badge">👑 VIP - الموقع الرسمي لحمو الكارف - طنطا ❤️</span>
 </div>
 
-<!-- الأغنية -->
-<div class="card">
-<div class="card-body" style="text-align:center">
-<h3>🎧 أغنيتك يا حمو 🎤🔥</h3>
-<p>الولا حمو راح الولا حمو جه - داخل بسكيت عارف عيبها والاعيبها 😎</p>
-<audio controls loop style="width:100%;margin:10px 0">
-<source src="Albumaty.Com_hmw_almrshdy_alwla_hmw_rah_alwla_hmw_gh.mp3" type="audio/mpeg">
-</audio>
-<button class="btn btn-yellow" onclick="playSong()">▶️ شغل الولا حمو جه 🎶🔥</button>
+<div class="vip-card">
+<h3>👑 قسم VIP - حمو الكارف</h3>
+<p>انت دلوقتي في الموقع الرسمي للملك 👑<br>كل حاجة هنا معمولة ليك انت يا نجم، من قلب حمو ليك ❤️<br>لو عايز تبقى VIP بجد، كلم حمو على واتساب</p>
+<a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز ابقى VIP يا حمو 👑">👑 ابقى VIP دلوقتي</a>
+<div style="display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap">
+<span style="background:#FFD700;color:#000;padding:6px 12px;border-radius:20px;font-weight:900;font-size:12px">🔥 50K+ زائر</span>
+<span style="background:#ff0055;color:#fff;padding:6px 12px;border-radius:20px;font-weight:900;font-size:12px">❤️ 10K+ بيحبوا حمو</span>
+<span style="background:#fff;color:#000;padding:6px 12px;border-radius:20px;font-weight:900;font-size:12px">⭐ 5.0 تقييم</span>
+</div>
+</div>
+
+<div class="card"><div class="card-body">
+<h3>💬 حكمة اليوم - من حمو ليك ❤️</h3>
+<div class="quote-box" id="quoteBox">جاري التحميل...</div>
+<button class="btn btn-pink" onclick="newQuote()">💬 حكمة جديدة</button>
+</div></div>
+
+<div class="card"><div class="card-body">
+<h3>🎵 أغاني حمو - اختار وشغل 🔥</h3>
+<p>دوس على أي أغنية وهتشتغل على طول، وانت بتقلب في الموقع</p>
+<div id="songsList"></div>
+<button class="btn btn-yellow" onclick="playSong(0)">▶️ شغل الولا حمو جه 🎶</button>
 <button class="btn btn-black" onclick="stopSong()">⏸️ وقف الأغنية</button>
-<a class="btn btn-pink" href="https://www.youtube.com/results?search_query=طب+دا+كلام+يا+طيري+حمو+المرشدي">▶️ طب دا كلام يا طيري 😂</a>
-<a class="btn btn-blue" href="https://www.youtube.com/results?search_query=حمو+المرشدي">🎵 كل أغاني حمو المرشدي</a>
-<a class="btn btn-green" href="https://www.youtube.com/results?search_query=الولا+حمو+راح+الولا+حمو+جه">🎤 الولا حمو جه على يوتيوب</a>
-</div>
-</div>
+</div></div>
 
 <div style="padding:0 13px">
-<a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو">💬 واتساب 01096275050</a>
+<a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو 🔥">💬 واتساب 01096275050</a>
 <a class="btn btn-black" href="tel:01096275050">📞 اتصل بيا 01096275050</a>
 </div>
 
-<!-- ============ برمجة ============ -->
 <div id="code">
-<h2 class="section-title">💻 كورسات البرمجة 🔥</h2>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80">
-<div class="card-body">
-<h3>🐍 بايثون من الصفر 😍</h3>
-<p>ألعاب وبوتات وذكاء اصطناعي، شرح سهل بالعامية. هتتعلم من الصفر لحد ما تعمل بوت بنفسك.</p>
-<iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe>
-<a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس بايثون">احجز بايثون 💖</a>
-</div>
+<h2 class="section-title">💻 <span>كورسات برمجة</span> - ابقى مبرمج زي حمو 😎</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍 بايثون من الصفر 😍</h3><p>ألعاب وبوتات وذكاء اصطناعي، شرح سهل بالعامية المصرية، من غير تعقيد. هتعمل أول لعبة ليك في أول أسبوع!</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس بايثون 🔥">احجز بايثون 💖</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛 جافا سكريبت - اعمل موقع زي ده 😎</h3><p>هتعمل موقعك بنفسك بعد الكورس ده، موقع زي ده بالظبط، وتوريه لصحابك وتتنطط عليهم.</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احجز كورس جافا ✨">احجز JS ✨</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80"><div class="card-body"><h3>🤖 ذكاء اصطناعي 🔥</h3><p>اعمل صور وبوتات بالذكاء الاصطناعي، واعمل بوت واتساب بيرد لوحده زي بوت حمو.</p><iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe><a class="btn btn-purple" href="https://wa.me/201096275050?text=عايز احجز كورس ذكاء اصطناعي 🤖">احجز AI 🤖</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=900&q=80"><div class="card-body"><h3>🌐 HTML + CSS - أساسيات الموقع</h3><p>لو لسه أول مرة تعمل موقع، ابدأ من هنا، ساعتين بس وهتبقى فاهم كل حاجة.</p><a class="btn btn-blue" href="https://www.youtube.com/results?search_query=تعلم+HTML+CSS+من+الصفر+بالعربي">🎥 شوف الشرح مجاني</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80"><div class="card-body"><h3>📱 اعمل تطبيق موبايل</h3><p>اعمل تطبيق اندرويد وايفون بنفسك، من غير ما تكون عبقري، حمو هيعلمك خطوة بخطوة.</p><a class="btn btn-green" href="https://wa.me/201096275050?text=عايز اتعلم اعمل تطبيق موبايل">📱 احجز كورس تطبيقات</a></div></div>
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80">
-<div class="card-body">
-<h3>💛 جافا سكريبت - اعمل موقع زي ده 😎</h3>
-<p>هتعمل موقعك بنفسك بعد الكورس ده. HTML + CSS + JS من الصفر.</p>
-<iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe>
-<a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احجز كورس جافا">احجز JS ✨</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=900&q=80">
-<div class="card-body">
-<h3>🌐 HTML و CSS - تصميم مواقع 🎨</h3>
-<p>اتعلم تعمل شكل الموقع وألوانه وتصميمه زي المحترفين.</p>
-<iframe src="https://www.youtube.com/embed/qz0aGYrrlhU" allowfullscreen></iframe>
-<a class="btn btn-blue" href="https://wa.me/201096275050?text=عايز احجز كورس HTML">احجز HTML 🎨</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80">
-<div class="card-body">
-<h3>🤖 ذكاء اصطناعي 🔥</h3>
-<p>اعمل صور وبوتات بالذكاء الاصطناعي، واعمل فيديوهات ومحتوى.</p>
-<iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe>
-<a class="btn btn-purple" href="https://wa.me/201096275050?text=عايز احجز كورس ذكاء اصطناعي">احجز AI 🤖</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80">
-<div class="card-body">
-<h3>💻 كورس كمبيوتر للمبتدئين 🖥️</h3>
-<p>لو لسه جديد على الكمبيوتر، هبدأ معاك من الصفر خالص.</p>
-<iframe src="https://www.youtube.com/embed/3JluqTojuME" allowfullscreen></iframe>
-<a class="btn btn-green" href="https://wa.me/201096275050?text=عايز احجز كورس كمبيوتر">احجز كمبيوتر 🖥️</a>
-</div>
-</div>
-</div>
-
-<!-- ============ قرآن ============ -->
 <div id="quran" style="display:none">
-<h2 class="section-title">📖 القرآن الكريم 🕌✨</h2>
-<div class="card">
-<div class="card-body">
-<h3>📖 القرآن كله - 114 سورة 🕌✨</h3>
-<p>دور على أي سورة ودوس عليها، هتشتغل صوت وآيات 👇</p>
+<h2 class="section-title">📖 <span>القرآن الكريم</span> - 114 سورة 🕌✨</h2>
+<div class="card"><div class="card-body"><h3>📖 القرآن كله - دور وشغل 🎧</h3><p>دور على أي سورة ودوس عليها، هتشتغل بالصوت والآيات 👇</p>
 <input id="searchInput" placeholder="🔍 دور... يس، الكهف، الفاتحة، يوسف" oninput="filterSurahs()">
 <div style="text-align:center">
 <button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('عم')">جزء عم 🌸</button>
 <button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('تبارك')">تبارك ✨</button>
 <button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('all')">الكل 📖</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('fav')">❤️ المفضلة عند حمو</button>
 </div>
-<select id="sheikhSelect">
-<option value="ar.alafasy">مشاري العفاسي 🎧</option>
-<option value="ar.ahmedajamy">أحمد العجمي 🎧</option>
-<option value="ar.azizalili">عبد الباسط عبد الصمد 🎧</option>
-<option value="ar.husary">محمود خليل الحصري 🎧</option>
-<option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option>
-<option value="ar.minshawi">محمد صديق المنشاوي 🎧</option>
-<option value="ar.aymanswoaid">أيمن سويد 🎧</option>
-</select>
-</div>
-</div>
-<div class="card">
-<div class="card-body">
-<h3 id="surahTitle">دوس على أي سورة من تحت 👇😍</h3>
-<audio id="player" controls style="width:100%"></audio>
-<div id="ayahs"></div>
-</div>
-</div>
-<div class="card">
-<div class="card-body"><h3>📚 كل السور - دوس على أي واحدة</h3></div>
-<div class="grid" id="surahGrid"></div>
-</div>
-<div class="card">
-<div class="card-body" style="text-align:center">
-<h3>📖 عايز تحفظ قرآن؟</h3>
-<p>احجز معايا تحفيظ قرآن بالتجويد، أونلاين أو في البيت.</p>
-<a class="btn btn-green" href="https://wa.me/201096275050?text=عايز احفظ قرآن">احجز تحفيظ قرآن 🕌</a>
-</div>
-</div>
+<select id="sheikhSelect"><option value="ar.alafasy">مشاري العفاسي 🎧</option><option value="ar.ahmedajamy">أحمد العجمي 🎧</option><option value="ar.azizalili">عبد الباسط 🎧</option><option value="ar.husary">الحصري 🎧</option><option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option><option value="ar.minshawi">المنشاوي 🎧</option></select>
+</div></div>
+<div class="card"><div class="card-body"><h3 id="surahTitle">دوس على أي سورة من تحت 👇😍</h3><audio id="player" controls style="width:100%"></audio><div id="ayahs"></div></div></div>
+<div class="card"><div class="card-body"><h3>📚 كل السور - دوس على أي واحدة</h3></div><div class="grid" id="surahGrid"></div></div>
 </div>
 
-<!-- ============ أذكار ============ -->
 <div id="azkar" style="display:none">
-<h2 class="section-title">🕌 الأذكار 🌅🌙</h2>
-<div class="card">
-<div class="card-body" style="text-align:center">
-<h3>🌅 أذكار الصباح والمساء 🕌✨</h3>
-<p>اختار ودوس، وعد معانا</p>
+<h2 class="section-title">🕌 <span>أذكارك</span> - حصنك اليومي ❤️</h2>
+<div class="card"><div class="card-body" style="text-align:center"><h3>🌅 أذكار الصباح والمساء 🕌✨</h3><p>اختار ودوس، وعد معانا، وابدأ يومك بذكر ربنا</p>
 <button class="btn btn-yellow" onclick="showAzkar('sabah')">🌅 أذكار الصباح</button>
 <button class="btn btn-black" onclick="showAzkar('masaa')">🌙 أذكار المساء</button>
 <button class="btn btn-pink" onclick="showAzkar('nom')">😴 أذكار النوم</button>
 <button class="btn btn-blue" onclick="showAzkar('salah')">🕌 أذكار بعد الصلاة</button>
-<button class="btn btn-green" onclick="showAzkar('wodoo')">💧 أذكار الوضوء</button>
-</div>
-</div>
-<div class="card">
-<div class="card-body">
-<h3 id="azkarTitle">اختار فوق 👆</h3>
-<div id="azkarList"></div>
-<p style="text-align:center;margin-top:10px">العداد: <span class="counter" id="tasbehCount">0</span></p>
-<button class="btn btn-green" onclick="tasbeh()">📿 سبحان الله - دوس للتسبيح</button>
-<button class="btn btn-yellow" onclick="tasbeh2()">📿 الحمد لله</button>
-<button class="btn btn-black" onclick="tasbeh3()">📿 الله أكبر</button>
-<button class="btn btn-white" onclick="resetTasbeh()">تصفير العداد 🔄</button>
-</div>
-</div>
+<button class="btn btn-purple" onclick="showAzkar('istighfar')">🤲 استغفار ودعاء</button>
+</div></div>
+<div class="card"><div class="card-body"><h3 id="azkarTitle">اختار فوق 👆</h3><div id="azkarList"></div><p style="text-align:center;margin-top:10px">العداد: <span class="counter" id="tasbehCount">0</span></p><button class="btn btn-green" onclick="tasbeh()">📿 سبحان الله - دوس للتسبيح</button><button class="btn btn-white" onclick="resetTasbeh()">تصفير العداد 🔄</button></div></div>
 </div>
 
-<!-- ============ صلاة ============ -->
 <div id="salah" style="display:none">
-<h2 class="section-title">⏰ مواعيد الصلاة 🕌</h2>
-<div class="card">
-<div class="card-body">
-<h3>🕌 مواعيد الصلاة - طنطا 📍</h3>
-<p id="dateNow">جاري التحميل...</p>
-<div id="prayerTimes"></div>
+<h2 class="section-title">⏰ <span>مواعيد الصلاة</span> - طنطا 📍</h2>
+<div class="card"><div class="card-body"><h3>🕌 مواعيد الصلاة - طنطا 📍</h3><p id="dateNow">جاري التحميل...</p><div id="prayerTimes"></div>
 <button class="btn btn-blue" onclick="loadPrayer()">🔄 حدث المواعيد</button>
 <a class="btn btn-green" href="https://wa.me/201096275050?text=عايز اعرف مواعيد الصلاة">اسأل حمو على المواعيد 💬</a>
-</div>
-</div>
-<div class="card">
-<div class="card-body">
-<h3>⏰ تذكير الصلاة</h3>
-<p>صلاتك أهم حاجة يا نجم، لو سمعت الأذان سيب اللي في ايدك وصلي 🕌❤️<br><br>
-الفجر 🌅 | الظهر ☀️ | العصر 🌤️ | المغرب 🌇 | العشاء 🌙<br><br>
-خير الأعمال الصلاة على وقتها ❤️</p>
-</div>
-</div>
-<div class="card">
-<div class="card-body" style="text-align:center">
-<h3>🕋 اتجاه القبلة</h3>
-<p>القبلة من طنطا ناحية الجنوب الشرقي 🕋</p>
-<a class="btn btn-yellow" href="https://www.google.com/maps/search/اتجاه+القبلة" target="_blank">🕋 شوف القبلة على الخريطة</a>
-</div>
-</div>
+</div></div>
+<div class="card"><div class="card-body"><h3>⏰ تذكير الصلاة ❤️</h3><p>صلاتك أهم حاجة يا نجم، لو سمعت الأذان سيب اللي في ايدك وصلي 🕌❤️<br><br>الفجر 🌅 | الظهر ☀️ | العصر 🌤️ | المغرب 🌇 | العشاء 🌙</p></div></div>
 </div>
 
-<!-- ============ تنزيل ============ -->
 <div id="download" style="display:none">
-<h2 class="section-title">📥 التنزيل بدون علامة مائية 🔥</h2>
-<div class="download-box">
-<h3>📥 تنزيل فيديوهات وأغاني 🔥</h3>
-<p style="margin-top:8px;line-height:1.7">تيك توك بدون علامة مائية 💧❌<br>يوتيوب MP3 و MP4 🎵🎬<br>انستجرام وفيس بوك 📱</p>
-</div>
-<div class="card">
-<div class="card-body">
-<h3>🔗 الصق اللينك هنا 👇</h3>
-<p>انسخ لينك الفيديو من تيك توك أو يوتيوب أو انستجرام والصقه هنا</p>
+<h2 class="section-title">📥 <span>تنزيل</span> فيديوهات وأغاني 🔥</h2>
+<div class="download-box"><h3>📥 تنزيل فيديوهات وأغاني 🔥</h3><p style="margin-top:8px;line-height:1.7">تيك توك بدون علامة مائية 💧❌<br>يوتيوب MP3 و MP4 🎵🎬<br>انستا وفيس كمان 📱</p></div>
+<div class="card"><div class="card-body"><h3>🔗 الصق اللينك هنا 👇</h3><p>انسخ لينك الفيديو من تيك توك أو يوتيوب والصقه هنا</p>
 <input id="dlLink" placeholder="الصق لينك التيك توك أو اليوتيوب هنا...">
 <button class="btn btn-black" onclick="openDownloader('tiktok')">📱 تنزيل تيك توك بدون علامة مائية</button>
 <button class="btn btn-pink" onclick="openDownloader('youtube')">▶️ تنزيل يوتيوب MP4</button>
 <button class="btn btn-yellow" onclick="openDownloader('mp3')">🎵 تنزيل أغنية MP3</button>
-<button class="btn btn-blue" onclick="openDownloader('insta')">📸 تنزيل انستجرام</button>
-<p style="font-size:12px;color:#888;margin-top:8px">هيفتحلك موقع التنزيل، الصق اللينك هناك ودوس Download وهينزل من غير علامة مائية.</p>
-</div>
-</div>
-<div class="card">
-<div class="card-body">
-<h3>⚡ مواقع تنزيل سريعة</h3>
+<button class="btn btn-blue" onclick="openDownloader('insta')">📸 تنزيل انستا</button>
+</div></div>
+<div class="card"><div class="card-body"><h3>⚡ مواقع تنزيل سريعة</h3>
 <a class="btn btn-blue" href="https://ssstik.io/en" target="_blank">TikTok بدون علامة - SSSTik 📱</a>
 <a class="btn btn-black" href="https://www.tiktokio.com/" target="_blank">TikTok Downloader 2 📱</a>
 <a class="btn btn-pink" href="https://ytmp3.nu/" target="_blank">YouTube MP3 🎵</a>
 <a class="btn btn-yellow" href="https://savefrom.net/" target="_blank">YouTube MP4 🎬</a>
-<a class="btn btn-purple" href="https://snapinsta.app/" target="_blank">Instagram Downloader 📸</a>
-</div>
-</div>
-<div class="card">
-<div class="card-body">
-<h3>🎶 تنزيل أغنية حمو بسرعة</h3>
-<a class="btn btn-green" href="https://www.youtube.com/results?search_query=الولا+حمو+راح+الولا+حمو+جه+حمو+المرشدي">نزل الولا حمو جه 🎤</a>
-<a class="btn btn-white" href="https://www.youtube.com/results?search_query=طب+دا+كلام+يا+طيري">نزل طب دا كلام يا طيري 😂</a>
-<a class="btn btn-yellow" href="https://www.youtube.com/results?search_query=حمو+المرشدي+الصدارة+بيتي">نزل الصدارة بيتي 🔥</a>
-</div>
-</div>
+</div></div>
 </div>
 
-<!-- ============ بوت ============ -->
 <div id="bot" style="display:none">
-<h2 class="section-title">🤖 البوت 🔥</h2>
-<div class="bot">
-<h2>🤖 بوت حمو ELKAREF 🔥</h2>
-<p style="margin-top:8px;line-height:1.7">بيرد تلقائي 💬<br>بيبعت قرآن 📖<br>بيعلم برمجة 💻<br>بيبعت أذكار 🕌<br>بيبعت مواعيد الصلاة ⏰<br>شغال 24 ساعة ⏰</p>
-</div>
-<div class="card">
-<div class="card-body">
-<h3>⚡ عايز تنصب البوت؟ 😎</h3>
-<p>دوس على الزرار، هيفتح واتساب، ابعت "عايز البوت"<br><br>
-البوت بيعمل ايه؟<br>
-✅ بيرد على أي حد بيسأل<br>
-✅ بيبعت قرآن كل يوم<br>
-✅ بيبعت أذكار الصباح والمساء<br>
-✅ بيعلم برمجة<br>
-✅ شغال حتى وانت نايم 😴</p>
+<div class="bot"><h2>🤖 بوت حمو ELKAREF 🔥</h2><p style="margin-top:8px;line-height:1.8">بيرد تلقائي 💬<br>بيبعت قرآن 📖<br>بيعلم برمجة 💻<br>بيعمل ستيكرات 😂<br>شغال 24 ساعة ⏰</p></div>
+<div class="card"><div class="card-body"><h3>⚡ عايز تنصب البوت؟ 😎</h3><p>دوس على الزرار، هيفتح واتساب، ابعت "عايز البوت" وحمو هينصبهولك</p>
 <a class="btn btn-green" href="https://wa.me/201096275050?text=عايز انصب بوت حمو ELKAREF 🔥">📥 نصب البوت من هنا 💬</a>
 <a class="btn btn-black" href="tel:01096275050">📞 اتصل للتنصيب 01096275050</a>
-</div>
-</div>
+</div></div>
+<div class="card"><div class="card-body"><h3>📋 أوامر البوت - دوس على أي أمر وهيتبعت للبوت على طول 🔥</h3><p>كل أمر ليه شغلانة، جربهم كلهم 😎</p><div id="commandsList"></div></div></div>
 </div>
 
-<!-- ============ تواصل ============ -->
+<div id="whatsapp" style="display:none">
+<h2 class="section-title">🛡️ <span>حماية واتساب</span> - رجع رقمك 🔥</h2>
+<div class="card"><div class="card-body"><h3>🛡️ حماية واتساب وفك البان 🔥</h3><p>رقمك اتقفل؟ متقلقش يا وحش، دي الطريقة الرسمية الصح اللي بترجع بيها رقمك.</p></div></div>
+<div class="card"><div class="card-body">
+<h3>📩 1 - لو رقمك اتعمله بان</h3>
+<p>1 - افتح واتساب ودوس "طلب مراجعة"<br>2 - اكتب: "مرحبا، تم حظر رقمي بالخطأ، أرجو مراجعة حسابي"<br>3 - استنى 24 ساعة، ومتعملش حساب جديد بنفس الرقم<br>4 - لو مردوش، ابعت ايميل للدعم الرسمي برقمك كامل بكود الدولة</p>
+<a class="btn btn-green" href="mailto:support@whatsapp.com?subject=طلب مراجعة حظر رقمي&body=مرحبا، تم حظر رقمي بالخطأ، رقمي هو: ">📩 ابعت للدعم الرسمي</a>
+</div></div>
+<div class="card"><div class="card-body">
+<h3>🔒 2 - احمي رقمك من القفل</h3>
+<p>✅ شغل التحقق بخطوتين من واتساب > الإعدادات > الحساب<br>✅ متبعتش رسايل كتير لناس مش مسجلاك في نفس الوقت<br>✅ متستخدمش نسخ معدلة من واتساب<br>✅ متدخلش جروبات مشبوهة كتير ورا بعض<br>✅ متحطش صورة أو اسم مخالف</p>
+<button class="btn btn-blue" onclick="alert('افتح واتساب > الإعدادات > الحساب > التحقق بخطوتين > تفعيل 🔒')">🔒 شغل التحقق بخطوتين</button>
+</div></div>
+<div class="card"><div class="card-body">
+<h3>🚨 3 - حد بيضايقك؟</h3>
+<p>اعمله بلوك وريبورت من جوه الشات، ومتردش عليه. لو التهديد جد، كلم حمو وهو هيساعدك تكلم الدعم الرسمي.</p>
+<a class="btn btn-pink" href="https://wa.me/201096275050?text=يا حمو رقمى اتقفل عايز مساعدة">💬 كلم حمو يساعدك</a>
+</div></div>
+</div>
+
+<div id="chat" style="display:none">
+<h2 class="section-title">💬 <span>شات حمو</span> - كلم البوت هنا 🔥</h2>
+<div class="card"><div class="card-body"><h3>💬 شات حمو ELKAREF 🔥</h3><p>اكتب أي حاجة والبوت هيرد عليك جوه الموقع، جرب تكتب: سلام، قرآن، كورس، لعبة، كتب، أغنية، نكتة، حمو</p>
+<div class="chat-box" id="chatBox"><div class="chat-msg">أهلا يا نجم 😎 أنا بوت حمو، اكتب "سلام" أو "قرآن" أو "كورس" أو "لعبة" أو "نكتة" وأنا هرد عليك 🔥</div></div>
+<input id="chatInput" placeholder="اكتب رسالتك هنا..." onkeypress="if(event.key==='Enter') sendChat()">
+<button class="btn btn-pink" onclick="sendChat()">📩 ابعت</button>
+<button class="btn btn-green" onclick="window.open('https://wa.me/201096275050','_blank')">💬 كمل الشات على واتساب</button>
+</div></div>
+</div>
+
+<div id="ai" style="display:none">
+<h2 class="section-title">🤖 <span>HAMO ELKAREF AI</span> - ذكاء اصطناعي 🔥</h2>
+<div class="card"><div class="card-body">
+<div class="ai-header">
+<h3>🤖 HAMO ELKAREF AI</h3>
+<p>اسألني أي حاجة يا وحش 😎<br>برمجة 💻 • مذاكرة 📚 • قرآن 📖 • نكت 😂 • أغاني 🎵</p>
+<span style="background:#fff;color:#ff0055;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:900">● متصل الآن - شغال 24 ساعة</span>
+</div>
+<div class="chat-box" id="aiBox" style="height:340px">
+<div class="chat-msg">🤖 <b>HAMO ELKAREF AI:</b><br>أهلا يا نجم 🔥 أنا <b>HAMO ELKAREF AI</b>، ذكاء اصطناعي من صنع حمو الكارف.<br><br>اسألني أي حاجة:<br>• "اشرحلي بايثون"<br>• "ساعدني في الفيزياء"<br>• "قولي نكتة"<br>• "مين حمو؟"<br>• "اكتبلي كود لعبة"<br><br>اكتب تحت 👇</div>
+</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px" onclick="askAI('اشرحلي بايثون')">🐍 اشرحلي بايثون</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px" onclick="askAI('ساعدني في الفيزياء')">⚡ فيزياء</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px" onclick="askAI('قولي نكتة')">😂 نكتة</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px" onclick="askAI('مين حمو؟')">🔥 مين حمو؟</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px" onclick="askAI('اكتبلي كود لعبة')">🎮 كود لعبة</button>
+<button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px" onclick="askAI('عايز اذاكر')">📚 عايز اذاكر</button>
+</div>
+<input id="aiInput" placeholder="اسأل HAMO AI أي حاجة... 🤖" onkeypress="if(event.key==='Enter') sendAI()">
+<button class="btn btn-pink" onclick="sendAI()">🤖 ابعت لـ HAMO AI</button>
+<button class="btn btn-black" onclick="clearAI()">🗑️ امسح الشات</button>
+<button class="btn btn-green" onclick="window.open('https://wa.me/201096275050','_blank')">💬 كلم حمو نفسه على واتساب</button>
+</div></div>
+</div>
+
+<div id="games" style="display:none">
+<h2 class="section-title">🎮 <span>ألعاب حمو</span> - العب واتسلى 🔥</h2>
+<div class="card"><div class="card-body"><h3>❌⭕ لعبة XO - انت ضد البوت</h3><p id="xoStatus">دورك انت ❌</p><div class="xo-grid" id="xoGrid"></div><button class="btn btn-black" onclick="resetXO()">🔄 العب تاني</button></div></div>
+<div class="card"><div class="card-body"><h3>🧠 لعبة الذاكرة</h3><p>دوس على الكروت وطلع اللي شبه بعض - محاولاتك: <span id="memTries">0</span></p><div class="mem-grid" id="memGrid"></div><button class="btn btn-yellow" onclick="initMem()">🔄 لعبة جديدة</button></div></div>
+<div class="card"><div class="card-body"><h3>🔢 خمن الرقم</h3><p>أنا مخبي رقم من 1 لـ 100، خمنه 👇</p><input id="guessInput" type="number" placeholder="اكتب رقم من 1 لـ 100"><button class="btn btn-purple" onclick="checkGuess()">🎯 خمن</button><p id="guessResult">لسه مفيش تخمين 😅</p></div></div>
+<div class="card"><div class="card-body"><h3>✂️ حجرة - ورقة - مقص</h3><p id="rpsResult">اختار واحد 👇</p><div style="display:flex;gap:8px"><button class="btn btn-blue" style="flex:1" onclick="playRPS('🪨')">🪨 حجرة</button><button class="btn btn-yellow" style="flex:1" onclick="playRPS('📄')">📄 ورقة</button><button class="btn btn-pink" style="flex:1" onclick="playRPS('✂️')">✂️ مقص</button></div><p>نقطتك: <span id="rpsScore">0</span> | البوت: <span id="rpsBot">0</span></p></div></div>
+<div class="card"><div class="card-body"><h3>🎨 لعبة الألوان - ركز يا وحش</h3><p>الكلمة مكتوبة بلون ايه؟</p><h2 id="colorWord" style="text-align:center;font-size:36px;margin:10px 0">أحمر</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-red" style="flex:1" onclick="checkColor('red')">أحمر</button><button class="btn btn-blue" style="flex:1" onclick="checkColor('blue')">أزرق</button><button class="btn btn-green" style="flex:1" onclick="checkColor('green')">أخضر</button><button class="btn btn-yellow" style="flex:1" onclick="checkColor('gold')">أصفر</button></div><p id="colorResult">نقطتك: <span id="colorScore">0</span> 🔥</p></div></div>
+<div class="card"><div class="card-body"><h3>🎁 عجلة الحظ - جرب حظك 🔥</h3><p>دوس لف وشوف هتكسب ايه يا وحش</p><div class="wheel" id="wheel"><span>🎁</span></div><p id="wheelResult" style="text-align:center;font-weight:900;font-size:18px">دوس لف 👇</p><button class="btn btn-yellow" onclick="spinWheel()">🎡 لف العجلة</button></div></div>
+</div>
+
+<div id="books" style="display:none">
+<h2 class="section-title">📚 <span>كتب ثانوي</span> - ذاكر وشد حيلك 🔥</h2>
+<div class="card"><div class="card-body"><h3>📚 كتب ومذاكرة ثانوي 🔥</h3><p>اختار سنتك ودوس على المادة، هينزل الكتاب / الملخص، وربنا معاك يا وحش ❤️</p>
+<button class="btn btn-yellow" onclick="showBooks('1')">1 ثانوي 📗 - أولى ثانوي</button>
+<button class="btn btn-pink" onclick="showBooks('2')">2 ثانوي 📘 - تانية ثانوي</button>
+<button class="btn btn-black" onclick="showBooks('3sci')">3 ثانوي علمي 📙 - علمي علوم / رياضة</button>
+<button class="btn btn-purple" onclick="showBooks('3lit')">3 ثانوي أدبي 📕 - أدبي يا نجم</button>
+</div></div>
+<div class="card"><div class="card-body"><h3 id="booksTitle">اختار سنتك فوق 👆</h3><div id="booksList"></div></div></div>
+<div class="card"><div class="card-body"><h3>⏱️ مؤقت المذاكرة - Pomodoro 🍅</h3><p>ذاكر 25 دقيقة، ريح 5 دقايق، وهتخلص كل حاجة</p><div class="timer-big" id="pomTimer">25:00</div><p id="pomStatus" style="text-align:center;font-weight:900">جاهز؟ دوس ابدأ 🔥</p><div style="display:flex;gap:8px"><button class="btn btn-green" style="flex:1" onclick="startPom()">▶️ ابدأ مذاكرة</button><button class="btn btn-black" style="flex:1" onclick="resetPom()">🔄 تصفير</button></div></div></div>
+<div class="card"><div class="card-body"><h3>🧮 آلة حاسبة سريعة</h3><input id="calcInput" placeholder="اكتب مثلا 5+5" readonly><div class="calc-grid"><button onclick="calcAdd('7')">7</button><button onclick="calcAdd('8')">8</button><button onclick="calcAdd('9')">9</button><button class="op" onclick="calcAdd('/')">÷</button><button onclick="calcAdd('4')">4</button><button onclick="calcAdd('5')">5</button><button onclick="calcAdd('6')">6</button><button class="op" onclick="calcAdd('*')">×</button><button onclick="calcAdd('1')">1</button><button onclick="calcAdd('2')">2</button><button onclick="calcAdd('3')">3</button><button class="op" onclick="calcAdd('-')">-</button><button onclick="calcAdd('0')">0</button><button onclick="calcAdd('.')">.</button><button onclick="calcClear()">C</button><button class="op" onclick="calcAdd('+')">+</button></div><button class="btn btn-pink" onclick="calcEqual()">= احسب ✅</button><p id="calcResult" style="text-align:center;font-weight:900;font-size:20px"></p></div></div>
+<div class="card"><div class="card-body"><h3>🎥 شرح يوتيوب مجاني - أحسن مدرسين</h3>
+<a class="btn btn-blue" href="https://www.youtube.com/results?search_query=شرح+فيزياء+ثانوية+عامة">⚡ فيزياء ثانوية عامة</a>
+<a class="btn btn-green" href="https://www.youtube.com/results?search_query=شرح+كيمياء+ثانوية+عامة">🧪 كيمياء ثانوية عامة</a>
+<a class="btn btn-orange" href="https://www.youtube.com/results?search_query=شرح+رياضة+ثانوية+عامة">📐 رياضة ثانوية عامة</a>
+<a class="btn btn-purple" href="https://www.youtube.com/results?search_query=شرح+انجليزي+ثانوية+عامة">🇬🇧 انجليزي ثانوية عامة</a>
+<a class="btn btn-pink" href="https://www.youtube.com/results?search_query=شرح+عربي+ثانوية+عامة">📖 عربي ثانوية عامة</a>
+<a class="btn btn-yellow" href="https://www.youtube.com/results?search_query=شرح+احياء+ثانوية+عامة">🧬 أحياء ثانوية عامة</a>
+</div></div>
+</div>
+
+<div id="fans" style="display:none">
+<h2 class="section-title">🏆 <span>لوحة شرف</span> - توب فانز حمو 👑</h2>
+<div class="card"><div class="card-body"><h3>🏆 أجدع ناس عند حمو</h3><p>دول أكتر ناس بتحب حمو وبتدخل الموقع كل يوم ❤️</p>
+<div class="leader-row"><span style="display:flex;gap:10px;align-items:center"><span class="rank">1</span><b>👑 أحمد - صاحب حمو</b></span><span>🔥 9999 نقطة</span></div>
+<div class="leader-row"><span style="display:flex;gap:10px;align-items:center"><span class="rank" style="background:#ccc">2</span><b>😎 يوسف - الوحش</b></span><span>🔥 8500 نقطة</span></div>
+<div class="leader-row"><span style="display:flex;gap:10px;align-items:center"><span class="rank" style="background:#ff9900">3</span><b>💎 مريم - الملكة</b></span><span>🔥 7200 نقطة</span></div>
+<div class="leader-row"><span style="display:flex;gap:10px;align-items:center"><span class="rank" style="background:#eee">4</span><b>🎮 عمر - الجيمر</b></span><span>🔥 6000 نقطة</span></div>
+<div class="leader-row"><span style="display:flex;gap:10px;align-items:center"><span class="rank" style="background:#eee">5</span><b>📚 نور - الدحيحة</b></span><span>🔥 5500 نقطة</span></div>
+</div></div>
+<div class="card"><div class="card-body"><h3>📊 استفتاء - مين أحسن؟</h3><p>صوت يا نجم، وشوف الناس اختارت ايه 👇</p>
+<p><b>أحسن أغنية لحمو؟</b></p>
+<button class="btn btn-pink" onclick="vote('a')">🔥 الولا حمو جه</button><div class="poll-bar"><div id="pollA" style="width:65%;background:#ff0055"></div></div>
+<button class="btn btn-yellow" onclick="vote('b')">😂 طب دا كلام يا طيري</button><div class="poll-bar"><div id="pollB" style="width:35%;background:#FFD700"></div></div>
+<p id="voteResult" style="text-align:center;font-weight:900">65% بيقولوا الولا حمو جه 🔥</p>
+<button class="btn btn-green" onclick="window.open('https://wa.me/201096275050?text=عايز ابقى في لوحة الشرف 🏆','_blank')">🏆 عايز ابقى في لوحة الشرف؟</button>
+</div></div>
+</div>
+
 <div id="contact" style="display:none">
-<h2 class="section-title">📞 كلمني 😎</h2>
-<div class="card">
-<div class="card-body" style="text-align:center">
-<h3>📞 كلمني يا نجم 😎🔥</h3>
-<p>حجز كورس، بوت، أي سؤال، أي حاجة</p>
+<h2 class="section-title">📞 <span>كلمني</span> يا نجم 😎🔥</h2>
+<div class="card"><div class="card-body" style="text-align:center"><h3>📞 كلمني يا نجم 😎🔥</h3><p>حجز كورس، بوت، أي سؤال، أي مشكلة واتساب، كلم حمو على طول</p>
 <a class="btn btn-green" href="https://wa.me/201096275050">💬 واتساب 01096275050</a>
 <a class="btn btn-black" href="tel:01096275050">📞 فون 01096275050</a>
 <a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس برمجة">💻 احجز برمجة</a>
 <a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احفظ قرآن">📖 احجز قرآن</a>
-<a class="btn btn-blue" href="https://wa.me/201096275050?text=عايز انصب بوت">🤖 احجز بوت</a>
-<a class="btn btn-purple" href="https://wa.me/201096275050?text=عايز اعمل موقع زي ده">🌐 اعملي موقع زي ده</a>
-</div>
-</div>
+<a class="btn btn-purple" href="https://wa.me/201096275050?text=عايز انصب بوت">🤖 نصب بوت</a>
+<a class="btn btn-orange" href="https://wa.me/201096275050?text=عايز ابقى VIP 👑">👑 ابقى VIP</a>
+</div></div>
+<div class="card"><div class="card-body" style="text-align:center"><h3>⭐ قيم الموقع</h3><p>عجبك الموقع؟ دوس على النجوم 👇</p><div style="font-size:38px;cursor:pointer" id="stars">⭐⭐⭐⭐⭐</div><p id="starResult">شكرا يا نجم ❤️</p><button class="btn btn-yellow" onclick="rateSite()">⭐ قيم 5 نجوم</button></div></div>
 </div>
 
 <div class="nav">
@@ -340,180 +353,146 @@ input,select,textarea{width:100%;padding:13px;border-radius:14px;border:2px soli
 <button onclick="showTab('azkar',this)">🕌<br>أذكار</button>
 <button onclick="showTab('salah',this)">⏰<br>صلاة</button>
 <button onclick="showTab('download',this)">📥<br>تنزيل</button>
+<button onclick="showTab('whatsapp',this)">🛡️<br>واتساب</button>
+<button onclick="showTab('chat',this)">💬<br>شات</button>
+<button onclick="showTab('ai',this)">🤖<br>HAMO AI</button>
+<button onclick="showTab('games',this)">🎮<br>ألعاب</button>
+<button onclick="showTab('books',this)">📚<br>كتب</button>
+<button onclick="showTab('fans',this)">🏆<br>فانز</button>
 <button onclick="showTab('bot',this)">🤖<br>البوت</button>
 <button onclick="showTab('contact',this)">📞<br>كلمني</button>
 </div>
 
 <script>
-// ===== الأغنية =====
-let audio = document.getElementById('bgAudio');
-function playSong(){
-  audio.play().catch(e=>{alert('دوس على مشغل الصوت اللي تحت الأغنية ▶️');});
-}
-function stopSong(){ audio.pause(); }
-function enterSite(){
-  document.getElementById('enterScreen').style.display='none';
-  playSong();
-}
+let quotes=["🔥 الولا حمو راح الولا حمو جه، داخل بسكيت عارف عيبها والاعيبها 😎","❤️ صلاتك أهم حاجة يا نجم، لو سمعت الأذان سيب اللي في ايدك وصلي 🕌","💻 اللي بيذاكر النهارده، هو اللي هيتنطط على صحابه بكرة 😎","📚 ذاكر وانت ساكت، وخلي نجاحك هو اللي يتكلم 🔥","👑 انت ملك يا نجم، اوعى حد يقولك غير كده","💪 الفشل مش عيب، العيب إنك تبطل تحاول","🌙 ادعي ربنا، هو الوحيد اللي عمره ما هيخذلك ❤️","🎯 حلمك قريب، بس شد حيلك شوية كمان"];
+function newQuote(){document.getElementById('quoteBox').textContent=quotes[Math.floor(Math.random()*quotes.length)];}
+newQuote();
+let songs=[
+{name:"🔥 الولا حمو راح الولا حمو جه - حمو المرشدي",q:"الولا حمو راح الولا حمو جه حمو المرشدي"},
+{name:"😂 طب دا كلام يا طيري - حمو المرشدي",q:"طب دا كلام يا طيري حمو المرشدي"},
+{name:"🎤 حمو المرشدي - كل الأغاني",q:"حمو المرشدي"},
+{name:"🔥 مهرجانات - عصام صاصا",q:"مهرجان عصام صاصا الجديد"},
+{name:"🎵 مهرجانات - حمو بيكا",q:"مهرجان حمو بيكا الجديد"},
+{name:"💔 مهرجان حزين - حسن شاكوش",q:"مهرجان حسن شاكوش حزين"},
+{name:"❤️ رومانسي - تامر حسني",q:"تامر حسني رومانسي"},
+{name:"🔥 مهرجانات 2025 - كل الجديد",q:"مهرجانات 2025 جديدة"},
+{name:"👑 مهرجان الملك - حمو الكارف",q:"مهرجان الملك حمو"},
+{name:"🎶 أغاني حمو الجديدة",q:"اغاني حمو المرشدي جديدة"}
+];
+function renderSongs(){let box=document.getElementById('songsList');box.innerHTML='';songs.forEach((s,i)=>{box.innerHTML+=`<div class="song-row"><b>${s.name}</b><button class="btn btn-pink" style="display:inline-block;padding:8px 16px;margin:0;min-width:70px" onclick="playSong(${i})">▶️ شغل</button></div>`});}
+renderSongs();
+let songPlayed=false;
+function playSong(i=0){let p=document.getElementById('songPlayer');document.getElementById('nowPlaying').textContent=songs[i].name;p.src="https://www.youtube.com/embed?listType=search&list="+encodeURIComponent(songs[i].q)+"&autoplay=1";songPlayed=true;}
+function stopSong(){document.getElementById('songPlayer').src="";document.getElementById('nowPlaying').textContent='واقف ⏸️';songPlayed=false;}
+function enterSite(){document.getElementById('enterScreen').style.display='none';playSong(0);}
+window.addEventListener('load', function(){setTimeout(function(){let p=document.getElementById('songPlayer');p.src="https://www.youtube.com/embed?listType=search&list="+encodeURIComponent(songs[0].q)+"&autoplay=1&mute=1";},800);});
+document.addEventListener('click', function(){let s=document.getElementById('enterScreen');if(s) s.style.display='none';if(!songPlayed) playSong(0);});
+function showTab(id,btn){['code','quran','azkar','salah','download','whatsapp','chat','ai','games','books','fans','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id=='salah')loadPrayer();if(id=='games'){resetXO();initMem();}}
+function vote(t){if(t=='a'){document.getElementById('pollA').style.width='70%';document.getElementById('pollB').style.width='30%';document.getElementById('voteResult').textContent='70% بيقولوا الولا حمو جه 🔥🔥';}else{document.getElementById('pollA').style.width='50%';document.getElementById('pollB').style.width='50%';document.getElementById('voteResult').textContent='50% - 50% تعادل 😂 صوت تاني!';}}
+function rateSite(){document.getElementById('starResult').textContent='شكرا يا ملك 👑 قيمت 5 نجوم، حمو بيحبك ❤️🔥';alert('شكرا يا نجم على التقييم 👑🔥');}
+function spinWheel(){let w=document.getElementById('wheel');let deg=Math.floor(Math.random()*360)+1440;w.style.transform='rotate('+deg+'deg)';document.getElementById('wheelResult').textContent='بتلف... 🎡';setTimeout(()=>{let prizes=['🔥 كسبت كورس مجاني! كلم حمو','🎵 كسبت أغنية باسمك','📚 كسبت ملخص مجاني','🤖 كسبت بوت مجاني','❤️ كسبت دعوة حلوة من حمو','👑 كسبت VIP ليوم واحد'];let p=prizes[Math.floor(Math.random()*prizes.length)];document.getElementById('wheelResult').textContent=p;},3100);}
 
-// ===== التنقل =====
-function showTab(id,btn){
-  ['code','quran','azkar','salah','download','bot','contact'].forEach(t=>{
-    document.getElementById(t).style.display = t==id ? 'block' : 'none';
-  });
-  document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
-  if(id=='salah') loadPrayer();
-}
+let commands=[
+[".قرآن","بيبعتلك سورة عشوائية 📖"],[".اذكار","أذكار الصباح والمساء 🕌"],[".صلاة","مواعيد الصلاة في طنطا ⏰"],[".نكتة","نكتة تموتك من الضحك 😂"],[".خمن","لعبة تخمين الرقم 🔢"],[".xo","العب XO مع البوت ❌"],[".ستيكر","حول أي صورة لستيكر 😎"],[".اغنية","بيبعتلك أغنية حمو 🎵"],[".حمو","الولا حمو راح الولا حمو جه 🔥"],[".كورس","كل كورسات البرمجة 💻"],[".بوت","عايز تنصب بوت زي ده 🤖"],[".مساعدة","كل الأوامر بتاعة البوت 📋"],[".صورة","صورة عشوائية حلوة 🖼️"],[".دعاء","دعاء جميل ليك ❤️"],[".حكمة","حكمة اليوم 🧠"],[".اسم","البوت يختارلك اسم دلع 😂"],[".حب","نسبة الحب بينك وبين الكراش ❤️"],[".توب","مين توب الجروب 👑"],[".طرد","طرد أي حد بيرخم في الجروب 🚫"],[".منشن","منشن لكل الجروب 📣"],[".قفل","قفل الجروب مؤقتا 🔒"],[".فتح","فتح الجروب 🔓"],[".رابط","رابط الجروب 🔗"],[".جروب","معلومات الجروب 👥"],[".وقت","الساعة كام دلوقتي 🕐"],[".تاريخ","التاريخ النهارده 📅"],[".طقس","طقس طنطا النهارده 🌤️"],[".ترجم","ترجم أي كلمة انجليزي 🇬🇧"],[".بحث","دور على أي حاجة في جوجل 🔍"],[".فيديو","نزل أي فيديو من يوتيوب 📥"],[".ايه","اسأل HAMO AI أي حاجة 🤖"],[".لعبة","العب مع البوت 🎮"]
+];
+function renderCommands(){let box=document.getElementById('commandsList');box.innerHTML='';commands.forEach(c=>{box.innerHTML+=`<div class="cmd-row"><div><b>${c[0]}</b><br><span>${c[1]}</span></div><a class="btn btn-green" style="display:inline-block;padding:8px 14px;margin:0;font-size:13px;min-width:60px" href="https://wa.me/201096275050?text=${encodeURIComponent(c[0])}">جرب ▶️</a></div>`});}
+renderCommands();
 
-// ===== قرآن =====
-let allSurahs=[];
-fetch('https://api.alquran.cloud/v1/surah')
-.then(r=>r.json())
-.then(d=>{ allSurahs=d.data; renderSurahs(allSurahs); });
+let allSurahs=[];fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{allSurahs=d.data;renderSurahs(allSurahs);});
+function renderSurahs(list){let g=document.getElementById('surahGrid');g.innerHTML='';list.forEach(s=>{let div=document.createElement('div');div.className='item';div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية</span>';div.onclick=()=>loadSurahByNum(s.number);g.appendChild(div);});}
+function filterSurahs(){let q=document.getElementById('searchInput').value;renderSurahs(allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())));}
+function showJuz(t){if(t=='all')renderSurahs(allSurahs);if(t=='عم')renderSurahs(allSurahs.filter(s=>s.number>=78));if(t=='تبارك')renderSurahs(allSurahs.filter(s=>s.number>=67&&s.number<=77));if(t=='fav')renderSurahs(allSurahs.filter(s=>[1,18,36,55,67,78,112,113,114].includes(s.number)));}
+let audios=[];let cur=0;
+async function loadSurahByNum(num){let sh=document.getElementById('sheikhSelect').value;let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sh}`);let d=await res.json();let s=d.data;document.getElementById('surahTitle').textContent=s.name+' - '+s.numberOfAyahs+' آية';let box=document.getElementById('ayahs');box.innerHTML='';audios=s.ayahs.map(a=>a.audio);cur=0;s.ayahs.forEach(a=>{let div=document.createElement('div');div.className='ayah';div.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;box.appendChild(div);});let p=document.getElementById('player');p.src=audios[0];p.play();p.onended=()=>{cur++;if(cur<audios.length){p.src=audios[cur];p.play();}};window.scrollTo({top:0,behavior:'smooth'});}
 
-function renderSurahs(list){
-  let g=document.getElementById('surahGrid');
-  g.innerHTML='';
-  list.forEach(s=>{
-    let div=document.createElement('div');
-    div.className='item';
-    div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية</span>';
-    div.onclick=()=>loadSurahByNum(s.number);
-    g.appendChild(div);
-  });
-}
-function filterSurahs(){
-  let q=document.getElementById('searchInput').value;
-  renderSurahs(allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())));
-}
-function showJuz(t){
-  if(t=='all') renderSurahs(allSurahs);
-  if(t=='عم') renderSurahs(allSurahs.filter(s=>s.number>=78));
-  if(t=='تبارك') renderSurahs(allSurahs.filter(s=>s.number>=67&&s.number<=77));
-}
-let audios=[];
-let cur=0;
-async function loadSurahByNum(num){
-  let sh=document.getElementById('sheikhSelect').value;
-  let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sh}`);
-  let d=await res.json();
-  let s=d.data;
-  document.getElementById('surahTitle').textContent=s.name+' - '+s.numberOfAyahs+' آية';
-  let box=document.getElementById('ayahs');
-  box.innerHTML='';
-  audios=s.ayahs.map(a=>a.audio);
-  cur=0;
-  s.ayahs.forEach(a=>{
-    let div=document.createElement('div');
-    div.className='ayah';
-    div.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;
-    box.appendChild(div);
-  });
-  let p=document.getElementById('player');
-  p.src=audios[0];
-  p.play();
-  p.onended=()=>{
-    cur++;
-    if(cur<audios.length){ p.src=audios[cur]; p.play(); }
-  };
-  window.scrollTo({top:0,behavior:'smooth'});
-}
+let azkarData={sabah:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["الفاتحة","بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ","1"],["الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],["المعوذتين","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],["أصبحنا وأصبح الملك لله","أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ","1"],["سيد الاستغفار","اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ","1"],["سبحان الله وبحمده","سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","100"]],masaa:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],["المعوذتين","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],["أمسينا وأمسى الملك لله","أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ","1"],["أعوذ بكلمات الله التامات","أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ","3"]],nom:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["باسمك اللهم أموت وأحيا","بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا","1"],["اللهم قني عذابك","اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ","3"],["سبحان الله","سُبْحَانَ اللَّهِ","33"],["الحمد لله","الْحَمْدُ لِلَّهِ","33"],["الله أكبر","اللَّهُ أَكْبَرُ","34"]],salah:[["استغفر الله","أَسْتَغْفِرُ اللَّهَ","3"],["اللهم أنت السلام","اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ","1"],["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["سبحان الله","سُبْحَانَ اللَّهِ","33"],["الحمد لله","الْحَمْدُ لِلَّهِ","33"],["الله أكبر","اللَّهُ أَكْبَرُ","33"]],istighfar:[["استغفر الله العظيم","أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبُ إِلَيْهِ","100"],["اللهم إنك عفو تحب العفو","اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي","10"],["يا حي يا قيوم","يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ","10"],["ربنا آتنا في الدنيا حسنة","رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً","10"]]};
+function showAzkar(type){let titles={sabah:'🌅 أذكار الصباح',masaa:'🌙 أذكار المساء',nom:'😴 أذكار النوم',salah:'🕌 أذكار بعد الصلاة',istighfar:'🤲 استغفار ودعاء'};document.getElementById('azkarTitle').textContent=titles[type];let box=document.getElementById('azkarList');box.innerHTML='';azkarData[type].forEach(z=>{box.innerHTML+=`<div class="zekr"><b>${z[0]} <span>× ${z[2]}</span></b>${z[1]}</div>`});}
+let tasbehCount=0;function tasbeh(){tasbehCount++;document.getElementById('tasbehCount').textContent=tasbehCount;if(tasbehCount%33==0)alert('ما شاء الله وصلت '+tasbehCount+' ❤️');}
+function resetTasbeh(){tasbehCount=0;document.getElementById('tasbehCount').textContent=0;}
 
-// ===== أذكار =====
-let azkarData={
-sabah:[
-["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],
-["سورة الفاتحة","بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ","1"],
-["سورة الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],
-["سورة الفلق","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],
-["سورة الناس","قُلْ أَعُوذُ بِرَبِّ النَّاسِ","3"],
-["أصبحنا وأصبح الملك لله","أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ","1"],
-["سيد الاستغفار","اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ","1"],
-["سبحان الله وبحمده","سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","100"],
-["لا إله إلا الله وحده","لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ","100"],
-["بسم الله الذي لا يضر","بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ","3"]
-],
-masaa:[
-["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],
-["سورة الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],
-["سورة الفلق","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],
-["سورة الناس","قُلْ أَعُوذُ بِرَبِّ النَّاسِ","3"],
-["أمسينا وأمسى الملك لله","أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ","1"],
-["أعوذ بكلمات الله التامات","أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ","3"],
-["سبحان الله وبحمده","سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","100"]
-],
-nom:[
-["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],
-["باسمك اللهم أموت وأحيا","بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا","1"],
-["اللهم قني عذابك","اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ","3"],
-["سبحان الله","سُبْحَانَ اللَّهِ","33"],
-["الحمد لله","الْحَمْدُ لِلَّهِ","33"],
-["الله أكبر","اللَّهُ أَكْبَرُ","34"]
-],
-salah:[
-["أستغفر الله","أَسْتَغْفِرُ اللَّهَ","3"],
-["اللهم أنت السلام","اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ","1"],
-["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],
-["سبحان الله","سُبْحَانَ اللَّهِ","33"],
-["الحمد لله","الْحَمْدُ لِلَّهِ","33"],
-["الله أكبر","اللَّهُ أَكْبَرُ","33"]
-],
-wodoo:[
-["بسم الله","بِسْمِ اللَّهِ","1"],
-["أشهد أن لا إله إلا الله","أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ","1"],
-["اللهم اجعلني من التوابين","اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ","1"]
-]
-};
-
-function showAzkar(type){
-  let titles={sabah:'🌅 أذكار الصباح',masaa:'🌙 أذكار المساء',nom:'😴 أذكار النوم',salah:'🕌 أذكار بعد الصلاة',wodoo:'💧 أذكار الوضوء'};
-  document.getElementById('azkarTitle').textContent=titles[type];
-  let box=document.getElementById('azkarList');
-  box.innerHTML='';
-  azkarData[type].forEach(z=>{
-    box.innerHTML+=`<div class="zekr"><b>${z[0]} <span>× ${z[2]}</span></b>${z[1]}</div>`;
-  });
-}
-
-let tasbehCount=0;
-function tasbeh(){ tasbehCount++; document.getElementById('tasbehCount').textContent=tasbehCount; }
-function tasbeh2(){ tasbehCount++; document.getElementById('tasbehCount').textContent=tasbehCount; }
-function tasbeh3(){ tasbehCount++; document.getElementById('tasbehCount').textContent=tasbehCount; }
-function resetTasbeh(){ tasbehCount=0; document.getElementById('tasbehCount').textContent=0; }
-
-// ===== صلاة =====
-async function loadPrayer(){
-  try{
-    let res=await fetch('https://api.aladhan.com/v1/timingsByCity?city=Tanta&country=Egypt&method=5');
-    let d=await res.json();
-    let t=d.data.timings;
-    document.getElementById('dateNow').textContent='📅 '+d.data.date.readable+' - '+d.data.date.hijri.day+' '+d.data.date.hijri.month.ar+' '+d.data.date.hijri.year+' هجري';
-    let map={Fajr:'🌅 الفجر',Sunrise:'☀️ الشروق',Dhuhr:'☀️ الظهر',Asr:'🌤️ العصر',Maghrib:'🌇 المغرب',Isha:'🌙 العشاء'};
-    let html='';
-    for(let k in map){
-      html+=`<div class="prayer-row"><span>${map[k]}</span><span>${t[k].slice(0,5)}</span></div>`;
-    }
-    document.getElementById('prayerTimes').innerHTML=html;
-  }catch(e){
-    document.getElementById('prayerTimes').innerHTML='مش راضي يحمل، دوس تحديث تاني';
-  }
-}
-
-// ===== تنزيل =====
-function openDownloader(type){
-  let link=document.getElementById('dlLink').value;
-  if(!link){ alert('الصق اللينك الأول يا نجم 😅'); return; }
-  navigator.clipboard.writeText(link);
-  if(type=='tiktok') window.open('https://ssstik.io/en','_blank');
-  if(type=='youtube') window.open('https://savefrom.net/','_blank');
-  if(type=='mp3') window.open('https://ytmp3.nu/','_blank');
-  if(type=='insta') window.open('https://snapinsta.app/','_blank');
-  alert('تم نسخ اللينك ✅ الصقه في موقع التنزيل ودوس Download');
-}
-
+async function loadPrayer(){try{let res=await fetch('https://api.aladhan.com/v1/timingsByCity?city=Tanta&country=Egypt&method=5');let d=await res.json();let t=d.data.timings;document.getElementById('dateNow').textContent='📅 '+d.data.date.readable+' - '+d.data.date.hijri.day+' '+d.data.date.hijri.month.ar+' '+d.data.date.hijri.year+' هجري';let map={Fajr:'🌅 الفجر',Sunrise:'☀️ الشروق',Dhuhr:'☀️ الظهر',Asr:'🌤️ العصر',Maghrib:'🌇 المغرب',Isha:'🌙 العشاء'};let html='';for(let k in map){html+=`<div class="prayer-row"><span>${map[k]}</span><span>${t[k].slice(0,5)}</span></div>`;}document.getElementById('prayerTimes').innerHTML=html;}catch(e){document.getElementById('prayerTimes').innerHTML='مش راضي يحمل، دوس تحديث تاني';}}
+function openDownloader(type){let link=document.getElementById('dlLink').value;if(!link){alert('الصق اللينك الأول يا نجم 😅');return;}navigator.clipboard.writeText(link);if(type=='tiktok')window.open('https://ssstik.io/en','_blank');if(type=='youtube')window.open('https://savefrom.net/','_blank');if(type=='mp3')window.open('https://ytmp3.nu/','_blank');if(type=='insta')window.open('https://savefrom.net/','_blank');alert('تم نسخ اللينك ✅ الصقه في موقع التنزيل ودوس Download');}
 loadPrayer();
+
+function sendChat(){let inp=document.getElementById('chatInput');let txt=inp.value.trim();if(!txt) return;let box=document.getElementById('chatBox');box.innerHTML+=`<div class="chat-msg me">انت: ${txt}</div>`;inp.value='';let reply='تمام يا نجم 😎 عايز كورس ولا لعبة ولا كتاب؟ اكتب "كورس" أو "لعبة" أو "كتب"';if(txt.includes('سلام')||txt.includes('اهلا')||txt.includes('ازيك')) reply='سلامو عليكو يا نجم 🔥 عامل ايه؟ وحشني والله ❤️';else if(txt.includes('قرآن')||txt.includes('قران')) reply='📖 دوس على تبويب قرآن فوق، فيه 114 سورة كاملة بالصوت ❤️';else if(txt.includes('كورس')||txt.includes('برمجة')) reply='💻 عندنا بايثون وجافا وذكاء اصطناعي، كلم حمو على واتساب 01096275050';else if(txt.includes('لعبة')||txt.includes('العاب')) reply='🎮 دوس على تبويب ألعاب، فيه XO وذاكرة وتخمين وحجرة ورقة مقص 🔥';else if(txt.includes('كتب')||txt.includes('ثانوي')||txt.includes('مذاكرة')) reply='📚 دوس على تبويب كتب، فيه كتب 1 و 2 و 3 ثانوي، شد حيلك يا وحش 🔥';else if(txt.includes('واتساب')||txt.includes('بان')||txt.includes('اتقفل')) reply='🛡️ دوس على تبويب واتساب، هتلاقي طريقة ترجع رقمك من الدعم الرسمي';else if(txt.includes('نكتة')||txt.includes('ضحك')) reply='😂 مرة واحد محشش راح للدكتور قاله يا دكتور كل ما اشرب شاي بحس بدوخة، قاله بطل تحط المعلقة في عينك 😂😂';else if(txt.includes('اغنية')||txt.includes('حمو')) reply='الولا حمو راح الولا حمو جه 🔥🔥 داخل بسكيت عارف عيبها والاعيبها 😎 دوس شغل الأغنية فوق 🎵';else if(txt.includes('بحبك')||txt.includes('بحب')) reply='❤️ حمو بيحبك أكتر يا نجم، انت أجدع واحد في الدنيا';else if(txt.includes('زعلان')||txt.includes('متضايق')) reply='متزعلش يا وحش ❤️ كل حاجة هتبقى تمام، قوم صلي ركعتين واسمع قرآن، وهتبقى زي الفل';else if(txt.includes('جوعان')||txt.includes('جعان')) reply='😂 روح كل يا نجم، حمو بيقولك البطن الجعانة مبتفكرش';else if(txt.includes('شكرا')) reply='العفو يا نجم ❤️ حمو في خدمتك دايما 🔥';
+setTimeout(()=>{box.innerHTML+=`<div class="chat-msg">🤖 بوت حمو: ${reply}</div>`;box.scrollTop=box.scrollHeight;},600);box.scrollTop=box.scrollHeight;}
+
+let aiHistory=[];
+function askAI(q){document.getElementById('aiInput').value=q;sendAI();}
+function clearAI(){document.getElementById('aiBox').innerHTML='<div class="chat-msg">🤖 <b>HAMO ELKAREF AI:</b><br>مسحت الشات يا نجم 😎 اسألني حاجة جديدة 🔥</div>';aiHistory=[];}
+function sendAI(){
+  let inp=document.getElementById('aiInput');
+  let txt=inp.value.trim();if(!txt) return;
+  let box=document.getElementById('aiBox');
+  box.innerHTML+=`<div class="chat-msg me">انت: ${txt}</div>`;
+  inp.value='';
+  box.innerHTML+=`<div class="chat-msg" id="aiTyping">🤖 <b>HAMO ELKAREF AI</b> بيكتب... ✍️</div>`;
+  box.scrollTop=box.scrollHeight;
+  setTimeout(()=>{
+    document.getElementById('aiTyping')?.remove();
+    let reply=getAIReply(txt);
+    box.innerHTML+=`<div class="chat-msg">🤖 <b>HAMO ELKAREF AI:</b><br>${reply}</div>`;
+    box.scrollTop=box.scrollHeight;
+  },900);
+}
+function getAIReply(t){
+  let x=t.toLowerCase();aiHistory.push(t);
+  if(x.includes('مين حمو')||x.includes('من حمو')) return 'حمو الكارف 🔥🔥 أجدع واحد في طنطا كلها!<br>مبرمج 💻 • بيحفظ قرآن 📖 • بيعمل بوتات 🤖 • بيعمل مواقع زي ده 😎<br>الولا حمو راح الولا حمو جه، داخل بسكيت عارف عيبها والاعيبها 🎤<br>لو عايز تكلمه: واتساب 01096275050';
+  if(x.includes('بايثون')||x.includes('python')) return '🐍 <b>بايثون ببساطة يا وحش:</b><br><br>بايثون هي أسهل لغة برمجة، بتكتب بيها ألعاب وبوتات وذكاء اصطناعي.<br><br><b>أول كود ليك:</b><br><code>print("سلامو عليكو يا حمو 🔥")</code><br><br>لو عايز تتعلمها صح، دوس على تبويب برمجة فوق، أو كلم حمو على واتساب يحجزلك كورس 💖';
+  if(x.includes('جافا')||x.includes('javascript')||x.includes('موقع')||x.includes('html')) return '💻 <b>عايز تعمل موقع زي ده؟</b><br><br>1 - اتعلم HTML (هيكل الموقع)<br>2 - اتعلم CSS (شكل وألوان الموقع)<br>3 - اتعلم JavaScript (الحركة والألعاب)<br><br>الموقع ده معمول بيهم كلهم! لو عايز حمو يعلمك، كلمه على واتساب 😎';
+  if(x.includes('فيزياء')||x.includes('كيمياء')||x.includes('احياء')||x.includes('رياضة')||x.includes('مذاكرة')||x.includes('ثانوي')||x.includes('امتحان')) return '📚 <b>يا وحش، ركز معايا:</b><br><br>أحسن طريقة تذاكر بيها:<br>1 - ذاكر 25 دقيقة وريح 5 دقايق<br>2 - حل أسئلة كتير، متقراش بس<br>3 - اشرح اللي ذاكرته لصحابك<br>4 - نام بدري قبل الامتحان<br><br>دوس على تبويب <b>كتب</b> فوق، هتلاقي كتب 1 و 2 و 3 ثانوي كلها 🔥<br>قولي المادة ايه بالظبط وأنا أشرحهالك؟';
+  if(x.includes('قرآن')||x.includes('قران')||x.includes('سورة')||x.includes('اذكار')||x.includes('صلاة')||x.includes('دعاء')) return '📖 <b>القرآن والأذكار:</b><br><br>دوس على تبويب قرآن فوق، فيه 114 سورة كاملة بالصوت والآيات.<br>وتبويب أذكار فيه أذكار الصباح والمساء والنوم.<br><br>دعاء ليك النهارده: <i>"اللهم وفق حمو وصحابه، ونجحهم كلهم يا رب ❤️"</i>';
+  if(x.includes('نكتة')||x.includes('ضحك')||x.includes('نكت')){let jokes=['😂 مرة واحد محشش راح للدكتور قاله يا دكتور كل ما اشرب شاي بحس بدوخة، قاله بطل تحط المعلقة في عينك 😂','😂 مرة واحد غبي راح يخطب، أهل العروسة سألوه بتشتغل ايه؟ قالهم بشتغل في بنك، قالوله بنك ايه؟ قالهم بنك الحظ 😂','😂 مرة واحد بخيل اتصل بالمطافي قالهم الحقوني بيتي بيولع، قالوله طيب ابعتلنا العنوان، قالهم هتلاقوه في كتاب التليفونات 😂','😂 مرة مدرس سأل تلميذ: ليه بتضرب صحابك؟ قاله عشان هما اللي بيبدأوا، قاله طيب وانت ليه بتنهي؟ 😂'];return jokes[Math.floor(Math.random()*jokes.length)]+'<br><br>عايز تاني؟ اكتب "نكتة" تاني 😂';}
+  if(x.includes('كود')||x.includes('لعبة')||x.includes('برنامج')) return '🎮 <b>كود لعبة بسيطة:</b><br><br><code>let num = 7;<br>let guess = prompt("خمن رقم من 1 لـ 10");<br>if(guess == num) alert("صح يا وحش 🔥");<br>else alert("غلط، جرب تاني 😅");</code><br><br>انسخ الكود ده وحطه في أي موقع، وجربه! ولو عايز لعبة أكبر، دوس على تبويب ألعاب فوق 🎮';
+  if(x.includes('اغنية')||x.includes('أغنية')||x.includes('مهرجان')) return '🎵 <b>أغاني حمو:</b><br><br>الولا حمو راح الولا حمو جه 🔥<br>طب دا كلام يا طيري 😂<br><br>دوس على زرار شغل فوق، الأغنية هتشتغل على طول 🎶';
+  if(x.includes('سلام')||x.includes('اهلا')||x.includes('ازيك')||x.includes('عامل ايه')) return 'سلامو عليكو يا نجم 🔥🔥 عامل ايه؟ وحشني والله ❤️<br>أنا HAMO ELKAREF AI، اسألني أي حاجة، أنا هنا عشانك 😎';
+  if(x.includes('بحبك')||x.includes('بحب')) return '❤️ حمو بيحبك أكتر يا نجم، انت أجدع واحد في الدنيا كلها، اوعى تنسى كده 🔥';
+  if(x.includes('زعلان')||x.includes('متضايق')||x.includes('مخنوق')||x.includes('تعبان')) return 'متزعلش يا وحش ❤️ كل حاجة هتبقى تمام والله.<br>قوم اتوضى وصلي ركعتين، واسمع سورة يس من تبويب القرآن، وهتحس براحة كبيرة.<br>ولو عايز تتكلم مع حد، كلم حمو على واتساب 01096275050، هو أخوك ❤️';
+  if(x.includes('شكرا')||x.includes('تسلم')) return 'العفو يا نجم ❤️ حمو و HAMO AI في خدمتك دايما 🔥 اسألني أي حاجة تاني؟';
+  if(x.includes('واتساب')||x.includes('بان')||x.includes('اتقفل')||x.includes('رقم')) return '🛡️ <b>مشكلة واتساب؟</b><br>دوس على تبويب واتساب فوق، هتلاقي طريقة ترجع رقمك من الدعم الرسمي خطوة بخطوة، وازاي تحمي رقمك من القفل 🔒';
+  if(x.includes('بوت')) return '🤖 <b>بوت حمو:</b><br>بوت واتساب بيرد تلقائي، بيبعت قرآن، بيعمل ستيكرات، فيه 32 أمر!<br>لو عايز تنصب بوت زي ده، كلم حمو على واتساب: 01096275050';
+  return `فهمتك يا وحش 😎 انت بتسأل عن: "<b>${t}</b>"<br><br>أنا HAMO ELKAREF AI، ولسه بتعلم، بس أقدر أساعدك في:<br>• برمجة 💻 - اكتب "اشرحلي بايثون"<br>• مذاكرة 📚 - اكتب "ساعدني في الفيزياء"<br>• قرآن 📖 - اكتب "قرآن"<br>• نكت 😂 - اكتب "قولي نكتة"<br>• ألعاب 🎮 - اكتب "اكتبلي كود لعبة"<br><br>جرب واحدة منهم، أو كلم حمو نفسه على واتساب 01096275050 🔥`;
+}
+
+let xoBoard=['','','','','','','','',''];let xoOver=false;
+function resetXO(){xoBoard=['','','','','','','','',''];xoOver=false;document.getElementById('xoStatus').textContent='دورك انت ❌';renderXO();}
+function renderXO(){let g=document.getElementById('xoGrid');g.innerHTML='';xoBoard.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v;b.onclick=()=>playXO(i);g.appendChild(b);});}
+function playXO(i){if(xoBoard[i]||xoOver) return;xoBoard[i]='❌';renderXO();let w=checkXO();if(w){document.getElementById('xoStatus').textContent=w=='❌'?'كسبت يا وحش 🔥🔥':'البوت كسب 😅 دوس العب تاني';xoOver=true;return;}if(!xoBoard.includes('')){document.getElementById('xoStatus').textContent='تعادل 😅';xoOver=true;return;}let empty=xoBoard.map((v,idx)=>v==''?idx:-1).filter(v=>v!=-1);let pick=empty[Math.floor(Math.random()*empty.length)];xoBoard[pick]='⭕';renderXO();w=checkXO();if(w){document.getElementById('xoStatus').textContent=w=='❌'?'كسبت يا وحش 🔥🔥':'البوت كسب 😅';xoOver=true;}}
+function checkXO(){let lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];for(let l of lines){if(xoBoard[l[0]]&&xoBoard[l[0]]==xoBoard[l[1]]&&xoBoard[l[1]]==xoBoard[l[2]]) return xoBoard[l[0]];}return null;}
+resetXO();
+
+let memCards=[],memFirst=-1,memLock=false,memTries=0;
+function initMem(){let emojis=['🔥','🔥','😎','😎','🎮','🎮','📚','📚','⚽','⚽','🍕','🍕','🚀','🚀','💎','💎'];emojis.sort(()=>Math.random()-0.5);memCards=emojis.map(e=>({e,open:false,done:false}));memFirst=-1;memTries=0;document.getElementById('memTries').textContent='0';renderMem();}
+function renderMem(){let g=document.getElementById('memGrid');g.innerHTML='';memCards.forEach((c,i)=>{let b=document.createElement('button');b.textContent=(c.open||c.done)?c.e:'❓';b.onclick=()=>flipMem(i);g.appendChild(b);});}
+function flipMem(i){if(memLock||memCards[i].open||memCards[i].done) return;memCards[i].open=true;renderMem();if(memFirst==-1){memFirst=i;}else{memTries++;document.getElementById('memTries').textContent=memTries;let a=memFirst,b=i;memFirst=-1;if(memCards[a].e==memCards[b].e){memCards[a].done=true;memCards[b].done=true;renderMem();if(memCards.every(c=>c.done)) setTimeout(()=>alert('كسبت يا وحش 🔥 في '+memTries+' محاولة'),300);}else{memLock=true;setTimeout(()=>{memCards[a].open=false;memCards[b].open=false;memLock=false;renderMem();},700);}}}
+initMem();
+
+let secret=Math.floor(Math.random()*100)+1;let tries=0;
+function checkGuess(){let v=parseInt(document.getElementById('guessInput').value);if(!v) return;tries++;if(v==secret){document.getElementById('guessResult').textContent='صح يا وحش 🔥🔥 جبته في '+tries+' محاولة! رقم جديد اتعمل، خمن تاني';secret=Math.floor(Math.random()*100)+1;tries=0;}else if(v<secret){document.getElementById('guessResult').textContent='أكبر من كده ⬆️ جرب تاني';}else{document.getElementById('guessResult').textContent='أصغر من كده ⬇️ جرب تاني';}}
+
+let rpsS=0,rpsB=0;
+function playRPS(me){let opts=['🪨','📄','✂️'];let bot=opts[Math.floor(Math.random()*3)];let res='';if(me==bot) res='تعادل 😅';else if((me=='🪨'&&bot=='✂️')||(me=='📄'&&bot=='🪨')||(me=='✂️'&&bot=='📄')){res='كسبت يا وحش 🔥';rpsS++;}else{res='البوت كسب 😅';rpsB++;}document.getElementById('rpsResult').textContent='انت: '+me+' | البوت: '+bot+' - '+res;document.getElementById('rpsScore').textContent=rpsS;document.getElementById('rpsBot').textContent=rpsB;}
+
+let colorScore=0,colorCurrent='red';let colorMap={red:'أحمر',blue:'أزرق',green:'أخضر',gold:'أصفر'};let colorHex={red:'#e11d48',blue:'#0095ff',green:'#25D366',gold:'#eab308'};
+function newColor(){let keys=Object.keys(colorMap);let wordKey=keys[Math.floor(Math.random()*keys.length)];colorCurrent=keys[Math.floor(Math.random()*keys.length)];let el=document.getElementById('colorWord');el.textContent=colorMap[wordKey];el.style.color=colorHex[colorCurrent];}
+function checkColor(c){if(c==colorCurrent){colorScore++;document.getElementById('colorResult').textContent='صح يا وحش 🔥 نقطتك: '+colorScore;}else{document.getElementById('colorResult').textContent='غلط 😅 اللون كان '+colorMap[colorCurrent]+' - نقطتك: '+colorScore;}document.getElementById('colorScore').textContent=colorScore;newColor();}
+newColor();
+
+let pomSec=25*60,pomTimer=null;
+function updatePom(){let m=Math.floor(pomSec/60),s=pomSec%60;document.getElementById('pomTimer').textContent=(m<10?'0'+m:m)+':'+(s<10?'0'+s:s);}
+function startPom(){if(pomTimer) return;document.getElementById('pomStatus').textContent='ذاكر يا وحش 🔥 ركز 25 دقيقة';pomTimer=setInterval(()=>{pomSec--;updatePom();if(pomSec<=0){clearInterval(pomTimer);pomTimer=null;document.getElementById('pomStatus').textContent='خلصت 🎉 ريح 5 دقايق يا بطل';alert('خلصت 25 دقيقة يا وحش 🔥 ريح شوية');pomSec=25*60;updatePom();}},1000);}
+function resetPom(){clearInterval(pomTimer);pomTimer=null;pomSec=25*60;updatePom();document.getElementById('pomStatus').textContent='جاهز؟ دوس ابدأ 🔥';}
+function calcAdd(v){document.getElementById('calcInput').value+=v;}
+function calcClear(){document.getElementById('calcInput').value='';document.getElementById('calcResult').textContent='';}
+function calcEqual(){try{document.getElementById('calcResult').textContent='= '+eval(document.getElementById('calcInput').value);}catch(e){document.getElementById('calcResult').textContent='غلط يا نجم 😅';}}
+
+let booksData={
+'1':[["📗 عربي 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+عربي+اولى+ثانوي+pdf"],["📐 رياضة 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+رياضة+اولى+ثانوي+pdf"],["🇬🇧 انجليزي 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+انجليزي+اولى+ثانوي+pdf"],["🧪 علوم متكاملة 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+علوم+متكاملة+اولى+ثانوي+pdf"],["📖 تاريخ 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+تاريخ+اولى+ثانوي+pdf"],["🌍 جغرافيا 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+جغرافيا+اولى+ثانوي+pdf"],["💻 تكنولوجيا 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+تكنولوجيا+اولى+ثانوي+pdf"]],
+'2':[["📗 عربي 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+عربي+تانية+ثانوي+pdf"],["📐 رياضة 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+رياضة+تانية+ثانوي+pdf"],["🇬🇧 انجليزي 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+انجليزي+تانية+ثانوي+pdf"],["⚡ فيزياء 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+فيزياء+تانية+ثانوي+pdf"],["🧪 كيمياء 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+كيمياء+تانية+ثانوي+pdf"],["🧬 أحياء 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+احياء+تانية+ثانوي+pdf"],["📖 تاريخ 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+تاريخ+تانية+ثانوي+pdf"]],
+'3sci':[["📗 عربي 3 ثانوي علمي","https://www.youtube.com/results?search_query=كتاب+عربي+تالتة+ثانوي+pdf"],["📐 رياضة 3 ثانوي - بحتة وتطبيقية","https://www.youtube.com/results?search_query=كتاب+رياضة+تالتة+ثانوي+pdf"],["🇬🇧 انجليزي 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+انجليزي+تالتة+ثانوي+pdf"],["⚡ فيزياء 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+فيزياء+تالتة+ثانوي+pdf"],["🧪 كيمياء 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+كيمياء+تالتة+ثانوي+pdf"],["🧬 أحياء 3 ثانوي - علمي علوم","https://www.youtube.com/results?search_query=كتاب+احياء+تالتة+ثانوي+pdf"],["🌍 جيولوجيا 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+جيولوجيا+تالتة+ثانوي+pdf"]],
+'3lit':[["📗 عربي 3 ثانوي أدبي","https://www.youtube.com/results?search_query=كتاب+عربي+تالتة+ثانوي+ادبي+pdf"],["🇬🇧 انجليزي 3 ثانوي أدبي","https://www.youtube.com/results?search_query=كتاب+انجليزي+تالتة+ثانوي+ادبي+pdf"],["🌍 جغرافيا 3 ثانوي أدبي","https://www.youtube.com/results?search_query=كتاب+جغرافيا+تالتة+ثانوي+pdf"],["📜 تاريخ 3 ثانوي أدبي","https://www.youtube.com/results?search_query=كتاب+تاريخ+تالتة+ثانوي+pdf"],["🧠 علم نفس 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+علم+نفس+تالتة+ثانوي+pdf"],["📊 فلسفة 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+فلسفة+تالتة+ثانوي+pdf"]]
+};
+function showBooks(year){let titles={'1':'📗 1 ثانوي','2':'📘 2 ثانوي','3sci':'📙 3 ثانوي علمي - شد حيلك يا دكتور 🔥','3lit':'📕 3 ثانوي أدبي - شد حيلك يا وحش 🔥'};document.getElementById('booksTitle').textContent=titles[year];let box=document.getElementById('booksList');box.innerHTML='';booksData[year].forEach(b=>{box.innerHTML+=`<div class="book-row"><b>${b[0]}</b><a class="btn btn-blue" style="display:inline-block;padding:8px 16px;margin:0" href="${b[1]}" target="_blank">📥 افتح</a></div>`});}
 </script>
 </body>
 </html>
