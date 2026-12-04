@@ -46,30 +46,16 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 .timer-big{font-size:48px;font-weight:900;text-align:center;color:#FFD700}
 .calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.calc-grid button{padding:15px;font-size:18px;font-weight:900;border-radius:14px;border:1px solid #333;background:#1a1a26;color:#fff;cursor:pointer}.calc-grid button.op{background:#ff0055}
 .poll-bar{height:20px;border-radius:20px;background:#222;overflow:hidden;margin:6px 0 10px}.poll-bar div{height:100%}
-#enterScreen{position:fixed;inset:0;background:#000;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;overflow:hidden}
-#enterScreen::before{content:'✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';position:absolute;top:16px;left:0;right:0;font-size:18px;letter-spacing:12px;color:#FFD700}
-#enterScreen::after{content:'✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';position:absolute;bottom:16px;left:0;right:0;font-size:18px;letter-spacing:12px;color:#FFD700}
-.enter-frame{border:2px solid #fff;padding:28px 18px;border-radius:28px;position:relative;background:radial-gradient(circle at center,rgba(255,215,0,.14) 0%,transparent 65%);max-width:420px;width:100%;box-shadow:0 0 0 4px #000,0 0 0 6px #FFD700,0 0 40px rgba(255,215,0,.35)}
-.enter-frame::before{content:'◆';position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#000;padding:0 10px;color:#FFD700;font-size:22px}
-.enter-frame::after{content:'◆';position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);background:#000;padding:0 10px;color:#FFD700;font-size:22px}
-.enter-frame h1{font-size:54px;line-height:1.02}.enter-frame h1 span{color:#FFD700}
-.enter-line{width:80px;height:3px;background:#fff;margin:14px auto;position:relative}.enter-line::after{content:'';position:absolute;left:50%;top:50%;width:12px;height:12px;background:#FFD700;transform:translate(-50%,-50%) rotate(45deg)}
-.enter-btn{background:#fff;color:#000;border:0;padding:16px 28px;border-radius:50px;font-weight:900;font-size:19px;cursor:pointer;margin-top:16px;width:100%;box-shadow:0 0 25px rgba(255,255,255,.5)}
+.music-bar{position:fixed;top:0;left:0;right:0;background:#111;border-bottom:2px solid #FFD700;padding:8px 12px;display:flex;align-items:center;gap:8px;z-index:9999;font-size:13px;font-weight:900}
+.music-bar button{border:0;padding:8px 14px;border-radius:50px;font-weight:900;cursor:pointer;background:#FFD700}
 </style>
 </head>
 <body>
 
-<div id="enterScreen">
-<div class="enter-frame">
-<p style="font-size:13px;letter-spacing:6px;color:#FFD700">✦ ✨ WELCOME ✨ ✦</p>
-<h1>HAMO<br><span>ELKAREF</span> 👑💥</h1>
-<div class="enter-line"></div>
-<p style="font-size:19px;line-height:1.9;font-weight:900">❤️ على بالي لو عدت علينا سنين 🎶<br>😎 يا واحشني طولت في غيابك فين 💥<br><b style="color:#FFD700">📍 الشهداء - المنوفية</b> ❤️🇪🇬</p>
-<p style="font-size:12px;color:#aaa;margin-top:10px">📖 قرآن • 🎵 أغاني • 🎮 ألعاب • 🤖 HAMO AI • 👑 VIP • 🎁 عجلة حظ</p>
-<button class="enter-btn" onclick="enterSite()">▶️ 🎧 ادخل الموقع يا ملك 👑💥</button>
-</div>
-<p style="margin-top:16px;font-size:12px;color:#777">HAMO ELKAREF • EST. 2026 • EL SHOHADA ❤️</p>
-</div>
+<!-- ===== على بالي بتشتغل لوحدها - بالاسم ده بالظبط ===== -->
+<audio id="bgMusic" src="Albumaty.Com_ramy_sbri_aly_baly.mp3" autoplay loop preload="auto"></audio>
+<div class="music-bar"><span>🎶 ❤️ على بالي - رامي صبري شغالة لوحدها</span><button onclick="toggleMusic()" id="musicBtn">⏸️ وقف</button></div>
+<div style="height:44px"></div>
 
 <div class="top">
 <h1>👑 HAMO<br>ELKAREF 🔥💥</h1>
@@ -82,19 +68,18 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 <div class="card"><div class="card-body"><h3>💬✨ حكمة اليوم - من حمو ليك ❤️</h3><div class="quote-box" id="quoteBox">جاري التحميل... ✨</div><button class="btn btn-pink" onclick="newQuote()">💬✨ حكمة جديدة 🔥</button></div></div>
 
 <div class="card"><div class="card-body">
-<h3>🎵🔥 أغاني حمو - بنفس الشكل السهل ❤️🎧</h3>
-<p>دوس على أي أغنية وهتفتح وتشتغل على طول، من غير "غير متوفر".</p>
-<button class="btn btn-yellow" onclick="openSong('رامي صبري على بالي')">▶️ ❤️ شغل على بالي - رامي صبري 🎶</button>
+<h3>🎵🔥 أغنية الموقع - على بالي ❤️🎧</h3>
+<p>الأغنية شغالة لوحدها فوق، لو وقفت دوس شغل، من غير يوتيوب ومن غير أي دوسة.</p>
+<div style="background:#111;border:2px solid #FFD700;border-radius:16px;padding:16px;text-align:center">
+<h3 style="font-size:20px">❤️ على بالي لو عدت علينا سنين 🎶</h3>
+<p style="color:#FFD700">يا واحشني طولت في غيابك فين 😎💥</p>
+<button class="btn btn-yellow" onclick="playMusic()">▶️ ❤️ شغل على بالي</button>
+<button class="btn btn-black" onclick="pauseMusic()">⏸️ وقف الأغنية</button>
+</div>
 <button class="btn btn-pink" onclick="openSong('الولا حمو راح الولا حمو جه حمو المرشدي')">▶️ 🔥 شغل الولا حمو جه 🎶</button>
 <button class="btn btn-purple" onclick="openSong('طب دا كلام يا طيري حمو المرشدي')">▶️ 😂 شغل طب دا كلام يا طيري 🐦</button>
 <button class="btn btn-blue" onclick="openSong('مروان بابلو غابة')">▶️ 🌲 شغل غابة - مروان بابلو 🔥</button>
 <button class="btn btn-green" onclick="openSong('مروان بابلو الجميزة')">▶️ 💥 شغل الجميزة - مروان بابلو 🎶</button>
-<button class="btn btn-black" onclick="openSong('مروان بابلو سندباد')">▶️ ⚓ شغل سندباد - مروان بابلو 🎤</button>
-<button class="btn btn-orange" onclick="openSong('تامر حسني رومانسي')">▶️ ❤️ شغل رومانسي - تامر حسني 💕</button>
-<div style="background:#111;border:2px solid #FFD700;border-radius:16px;padding:14px;text-align:center;margin-top:10px">
-<h3 style="font-size:18px">❤️ على بالي لو عدت علينا سنين 🎶</h3>
-<p style="color:#FFD700">يا واحشني طولت في غيابك فين 😎💥</p>
-</div>
 </div></div>
 
 <div style="padding:0 13px"><a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو 🔥">💬📱 واتساب 01096275050 ✨</a><a class="btn btn-black" href="tel:01096275050">📞 اتصل بيا 01096275050 🔥</a></div>
@@ -202,7 +187,14 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 let quotes=["❤️ على بالي لو عدت علينا سنين 🎶","❤️ صلاتك أهم حاجة يا نجم 🕌✨","💻 اللي بيذاكر النهارده هيتنطط بكرة 😎🔥","📚 ذاكر وانت ساكت وخلي نجاحك يتكلم 🔥","👑 انت ملك يا نجم - الشهداء كلها معاك ❤️","💪 الفشل مش عيب، العيب تبطل تحاول 🔥"];
 function newQuote(){document.getElementById('quoteBox').textContent=quotes[Math.floor(Math.random()*quotes.length)];}
 newQuote();
-function enterSite(){document.getElementById('enterScreen').style.display='none';}
+let bgMusic=document.getElementById('bgMusic');
+function playMusic(){bgMusic.play();}
+function pauseMusic(){bgMusic.pause();document.getElementById('musicBtn').textContent='▶️ شغل';}
+function toggleMusic(){if(bgMusic.paused){bgMusic.play();document.getElementById('musicBtn').textContent='⏸️ وقف';}else{bgMusic.pause();document.getElementById('musicBtn').textContent='▶️ شغل';}}
+window.addEventListener('load',()=>{bgMusic.play().catch(()=>{});});
+document.addEventListener('touchstart',()=>{if(bgMusic.paused) bgMusic.play();},{once:true});
+document.addEventListener('click',()=>{if(bgMusic.paused) bgMusic.play();},{once:true});
+setInterval(()=>{if(bgMusic.paused && !document.hidden){bgMusic.play().catch(()=>{});}},2000);
 function openSong(q){window.open("https://www.youtube.com/results?search_query="+encodeURIComponent(q),'_blank');}
 function showTab(id,btn){['code','quran','azkar','salah','download','whatsapp','chat','ai','games','books','fans','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id=='salah')loadPrayer();if(id=='games'){resetXO();initMem();}}
 function vote(t){if(t=='a'){document.getElementById('pollA').style.width='70%';document.getElementById('pollB').style.width='30%';document.getElementById('voteResult').textContent='70% على بالي ❤️';}else{document.getElementById('pollA').style.width='50%';document.getElementById('pollB').style.width='50%';document.getElementById('voteResult').textContent='50% - 50% تعادل 😂';}}
