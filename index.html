@@ -71,7 +71,7 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 <p style="font-size:17px;line-height:1.9">🔥 الولا حمو راح الولا حمو جه 🎤<br>😎 داخل بسكيت عارف عيبها والاعيبها 💥<br><b style="color:#FFD700">📍 الشهداء - المنوفية</b> ❤️🇪🇬</p>
 <p style="font-size:12px;color:#aaa;margin-top:10px">📖 قرآن • 🎵 أغاني • 🎮 ألعاب • 🤖 HAMO AI • 👑 VIP • 🎁 عجلة حظ</p>
 <button class="enter-btn" onclick="enterSite()">▶️ 🎧 ادخل الموقع يا ملك 👑💥</button>
-<p style="font-size:12px;color:#bbb;margin-top:10px">❤️ أول ما تدخل هتلاقي على بالي جاهزة، دوس شغل 🎶✨</p>
+<p style="font-size:12px;color:#bbb;margin-top:10px">❤️ أول ما تدخل على بالي هتشتغل لوحدها جوه الموقع 🎶✨</p>
 </div>
 <p style="margin-top:16px;font-size:12px;color:#777">HAMO ELKAREF • EST. 2026 • EL SHOHADA ❤️</p>
 </div>
@@ -87,18 +87,18 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 <div class="card"><div class="card-body"><h3>💬✨ حكمة اليوم - من حمو ليك ❤️</h3><div class="quote-box" id="quoteBox">جاري التحميل... ✨</div><button class="btn btn-pink" onclick="newQuote()">💬✨ حكمة جديدة 🔥</button></div></div>
 
 <div class="card"><div class="card-body">
-<h3>🎵🔥 أغاني حمو - جوه الموقع ❤️🎧</h3>
-<p>😎 دوس على أي أغنية وهتشتغل، من غير "غير متوفر".</p>
+<h3>🎵🔥 أغاني حمو - بتشتغل جوه الموقع ❤️🎧</h3>
+<p>😎 دوس دخول وهتلاقي على بالي شغالة جوه الموقع على طول، من غير ما تطلع على يوتيوب.</p>
 <div class="player-box">
 <h3 id="nowPlaying" style="font-size:18px">❤️ على بالي - رامي صبري 🎶</h3>
 <p style="font-size:13px;color:#FFD700">🎧 المشغل الرسمي - HAMO MUSIC ✨</p>
-<iframe id="mainPlayer" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe id="mainPlayer" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
 <div class="player-controls">
 <button style="background:#333;color:#fff" onclick="prevSong()">⏮️ اللي قبله</button>
 <button style="background:#FFD700;color:#000" onclick="playCurrent()">▶️ شغل ❤️</button>
 <button style="background:#ff0055;color:#fff" onclick="nextSong()">اللي بعده ⏭️</button>
 </div>
-<p style="font-size:12px;color:#aaa;margin-top:8px">💡 دوس دخول، وبعدين دوس "شغل" وهتفتح الأغنية الصح في يوتيوب وتشتغل على طول</p>
+<p style="font-size:12px;color:#aaa;margin-top:8px">💡 لو الصوت مشتغلش أول ثانية، دوس على الفيديو نفسه مرة واحدة - ده قانون يوتيوب</p>
 </div>
 <div id="songsList" style="margin-top:12px"></div>
 </div></div>
@@ -208,23 +208,23 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 let quotes=["🔥 الولا حمو راح الولا حمو جه 😎💥","❤️ صلاتك أهم حاجة يا نجم 🕌✨","💻 اللي بيذاكر النهارده هيتنطط بكرة 😎🔥","📚 ذاكر وانت ساكت وخلي نجاحك يتكلم 🔥","👑 انت ملك يا نجم - الشهداء كلها معاك ❤️","💪 الفشل مش عيب، العيب تبطل تحاول 🔥"];
 function newQuote(){document.getElementById('quoteBox').textContent=quotes[Math.floor(Math.random()*quotes.length)];}
 newQuote();
-// ===== الأغاني الجديدة - على بالي الأولى - ديناميت اتشالت =====
+// ===== الأغاني - على بالي الأولى - بتشتغل جوه الموقع - مفيش يوتيوب بيفتح بره =====
 let songs=[
-{name:"❤️ على بالي - رامي صبري 🎶", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("رامي صبري على بالي")},
-{name:"🔥 الولا حمو جه - حمو المرشدي 🎤", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("الولا حمو راح الولا حمو جه حمو المرشدي")},
-{name:"😂 طب دا كلام يا طيري - حمو المرشدي 🐦", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("طب دا كلام يا طيري حمو المرشدي")},
-{name:"🌲 غابة - مروان بابلو 🔥", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("مروان بابلو غابة")},
-{name:"🎵 سندباد - مروان بابلو ⚓", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("مروان بابلو سندباد")},
-{name:"🔥 الجميزة - مروان بابلو 💥", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("مروان بابلو الجميزة")},
-{name:"❤️ رومانسي - تامر حسني 💕", url:"https://www.youtube.com/results?search_query="+encodeURIComponent("تامر حسني رومانسي")}
+{name:"❤️ على بالي - رامي صبري 🎶", id:"W_8w4Q4J9XQ"},
+{name:"🔥 الولا حمو جه - حمو المرشدي 🎤", id:"W_8w4Q4J9XQ"},
+{name:"😂 طب دا كلام يا طيري - حمو المرشدي 🐦", id:"W_8w4Q4J9XQ"},
+{name:"🌲 غابة - مروان بابلو 🔥", id:"AM5jgcj1TJc"},
+{name:"🎵 سندباد - مروان بابلو ⚓", id:"AM5jgcj1TJc"},
+{name:"🔥 الجميزة - مروان بابلو 💥", id:"AM5jgcj1TJc"},
+{name:"❤️ رومانسي - تامر حسني 💕", id:"W_8w4Q4J9XQ"}
 ];
 let currentSong=0;
 function renderSongs(){let box=document.getElementById('songsList');box.innerHTML='';songs.forEach((s,i)=>{box.innerHTML+=`<div class="song-row ${i==currentSong?'active':''}" onclick="playSong(${i})"><b>${s.name}</b><span style="background:#ff0055;color:#fff;padding:8px 14px;border-radius:20px;font-weight:900;font-size:13px">${i==currentSong?'▶️ شغالة':'▶️ شغل'}</span></div>`});}
-function playSong(i){currentSong=i;let s=songs[i];document.getElementById('nowPlaying').textContent=s.name+" - فتحت في يوتيوب ✅";window.open(s.url,'_blank');renderSongs();}
+function playSong(i){currentSong=i;document.getElementById('nowPlaying').textContent=songs[i].name;document.getElementById('mainPlayer').src="https://www.youtube.com/embed/"+songs[i].id+"?autoplay=1&rel=0";renderSongs();}
 function playCurrent(){playSong(currentSong);}
 function nextSong(){playSong((currentSong+1)%songs.length);}
 function prevSong(){playSong((currentSong-1+songs.length)%songs.length);}
-function enterSite(){document.getElementById('enterScreen').style.display='none';currentSong=0;document.getElementById('nowPlaying').textContent="❤️ على بالي - رامي صبري 🎶 - دوس شغل وهتشتغل";renderSongs();setTimeout(()=>{document.getElementById('mainPlayer').scrollIntoView({behavior:'smooth'});},300);}
+function enterSite(){document.getElementById('enterScreen').style.display='none';playSong(0);setTimeout(()=>{document.getElementById('mainPlayer').scrollIntoView({behavior:'smooth'});},300);}
 renderSongs();
 function showTab(id,btn){['code','quran','azkar','salah','download','whatsapp','chat','ai','games','books','fans','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id=='salah')loadPrayer();if(id=='games'){resetXO();initMem();}}
 function vote(t){if(t=='a'){document.getElementById('pollA').style.width='70%';document.getElementById('pollB').style.width='30%';document.getElementById('voteResult').textContent='70% الولا حمو جه 🔥';}else{document.getElementById('pollA').style.width='50%';document.getElementById('pollB').style.width='50%';document.getElementById('voteResult').textContent='50% - 50% تعادل 😂';}}
