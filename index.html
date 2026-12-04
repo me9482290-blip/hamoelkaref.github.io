@@ -37,7 +37,7 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 .mem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem-grid button{height:55px;font-size:22px;border-radius:12px;border:1px solid #333;background:#1a1a26;color:#fff;cursor:pointer}
 .book-row,.song-row,.cmd-row{display:flex;justify-content:space-between;align-items:center;background:#1a1a26;border:1px solid #333;padding:11px;border-radius:14px;margin-bottom:8px;gap:8px}
 .book-row b,.song-row b{font-size:14px}.cmd-row b{color:#FFD700}.cmd-row span{font-size:12px;color:#aaa}
-.song-row.active{border:2px solid #FFD700;background:#2a2000;box-shadow:0 0 15px rgba(255,215,0,.4)}
+.song-row.active{border:2px solid #FFD700;background:#2a2000}
 .section-title{text-align:center;margin:18px 10px 4px;font-size:22px;font-weight:900}.section-title span{color:#FFD700}
 .ai-header{background:linear-gradient(135deg,#ff0055,#7c3aed);padding:18px;border-radius:18px;text-align:center;margin-bottom:10px}
 .vip-card{background:#111;border:2px solid #FFD700;border-radius:24px;padding:20px;margin:13px;text-align:center;box-shadow:0 0 25px rgba(255,215,0,.3)}.vip-card h3{color:#FFD700}
@@ -47,11 +47,9 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 .timer-big{font-size:48px;font-weight:900;text-align:center;color:#FFD700}
 .calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.calc-grid button{padding:15px;font-size:18px;font-weight:900;border-radius:14px;border:1px solid #333;background:#1a1a26;color:#fff;cursor:pointer}.calc-grid button.op{background:#ff0055}
 .poll-bar{height:20px;border-radius:20px;background:#222;overflow:hidden;margin:6px 0 10px}.poll-bar div{height:100%}
-/* مشغل الأغاني الجديد - جوه الموقع */
-.player-box{background:linear-gradient(135deg,#1a1a26,#2a0a20);border:2px solid #FFD700;border-radius:22px;padding:14px;margin-bottom:12px;text-align:center;box-shadow:0 0 20px rgba(255,215,0,.25)}
-.player-box h3{font-size:18px!important;margin-bottom:4px}
-.player-controls{display:flex;gap:8px;margin-top:10px}.player-controls button{flex:1;padding:12px;border:0;border-radius:50px;font-weight:900;font-size:15px;cursor:pointer}
-#mainPlayer{width:100%;height:230px;border-radius:16px;border:2px solid #333;background:#000}
+.player-box{background:#111;border:2px solid #FFD700;border-radius:22px;padding:12px;text-align:center}
+.player-controls{display:flex;gap:8px;margin-top:10px}.player-controls button{flex:1;padding:12px;border:0;border-radius:50px;font-weight:900;font-size:14px;cursor:pointer}
+#mainPlayer{width:100%;height:230px;border-radius:14px;border:0;background:#000}
 #enterScreen{position:fixed;inset:0;background:#000;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;overflow:hidden}
 #enterScreen::before{content:'✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';position:absolute;top:16px;left:0;right:0;font-size:18px;letter-spacing:12px;color:#FFD700}
 #enterScreen::after{content:'✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';position:absolute;bottom:16px;left:0;right:0;font-size:18px;letter-spacing:12px;color:#FFD700}
@@ -73,7 +71,7 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 <p style="font-size:17px;line-height:1.9">🔥 الولا حمو راح الولا حمو جه 🎤<br>😎 داخل بسكيت عارف عيبها والاعيبها 💥<br><b style="color:#FFD700">📍 الشهداء - المنوفية</b> ❤️🇪🇬</p>
 <p style="font-size:12px;color:#aaa;margin-top:10px">📖 قرآن • 🎵 أغاني • 🎮 ألعاب • 🤖 HAMO AI • 👑 VIP • 🎁 عجلة حظ</p>
 <button class="enter-btn" onclick="enterSite()">▶️ 🎧 ادخل الموقع يا ملك 👑💥</button>
-<p style="font-size:12px;color:#bbb;margin-top:10px">💥 أول ما تدخل ديناميت هتشتغل لوحدها 🎶🔥</p>
+<p style="font-size:12px;color:#bbb;margin-top:10px">💥 أول ما تدخل هتلاقي ديناميت جاهزة، دوس شغل 🎶🔥</p>
 </div>
 <p style="margin-top:16px;font-size:12px;color:#777">HAMO ELKAREF • EST. 2026 • EL SHOHADA ❤️</p>
 </div>
@@ -88,22 +86,21 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 
 <div class="card"><div class="card-body"><h3>💬✨ حكمة اليوم - من حمو ليك ❤️</h3><div class="quote-box" id="quoteBox">جاري التحميل... ✨</div><button class="btn btn-pink" onclick="newQuote()">💬✨ حكمة جديدة 🔥</button></div></div>
 
-<!-- ===== مشغل الأغاني الجديد - كله جوه الموقع ===== -->
 <div class="card"><div class="card-body">
 <h3>🎵🔥 أغاني حمو - بتشتغل جوه الموقع 💥🎧</h3>
-<p>😎 مفيش يوتيوب بيفتح بره خالص، كله هنا، دوس على أي أغنية وهتشتغل هنا على طول 🎶✨</p>
+<p>😎 مفيش تاب بيفتح بره خالص، كله هنا. دوس على أي أغنية وهتشتغل هنا على طول 🎶✨</p>
 <div class="player-box">
-<h3 id="nowPlaying">💥 ديناميت - مروان بابلو 🎶🔥</h3>
+<h3 id="nowPlaying" style="font-size:18px">💥 ديناميت - مروان بابلو 🔥🎶</h3>
 <p style="font-size:13px;color:#FFD700">🎧 المشغل الرسمي - HAMO MUSIC ✨</p>
-<iframe id="mainPlayer" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe id="mainPlayer" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 <div class="player-controls">
 <button style="background:#333;color:#fff" onclick="prevSong()">⏮️ اللي قبله</button>
-<button style="background:#FFD700;color:#000" onclick="togglePlay()">⏯️ شغل / وقف</button>
+<button style="background:#FFD700;color:#000" onclick="playCurrent()">▶️ شغل 💥</button>
 <button style="background:#ff0055;color:#fff" onclick="nextSong()">اللي بعده ⏭️</button>
 </div>
-<p style="font-size:12px;color:#aaa;margin-top:8px">💡 دوس دخول والموقع هيشغل ديناميت لوحده 💥</p>
+<p style="font-size:12px;color:#aaa;margin-top:8px">💡 دوس دخول، وبعدين دوس "شغل" مرة واحدة، هتشتغل بصوت على طول - ده قانون يوتيوب</p>
 </div>
-<div id="songsList"></div>
+<div id="songsList" style="margin-top:12px"></div>
 </div></div>
 
 <div style="padding:0 13px"><a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو 🔥">💬📱 واتساب 01096275050 ✨</a><a class="btn btn-black" href="tel:01096275050">📞 اتصل بيا 01096275050 🔥</a></div>
@@ -208,41 +205,35 @@ input::placeholder{color:#777}input:focus{border-color:#ff0055}
 </div>
 
 <script>
-let quotes=["🔥 الولا حمو راح الولا حمو جه 😎💥","❤️ صلاتك أهم حاجة يا نجم 🕌✨","💻 اللي بيذاكر النهارده هيتنطط بكرة 😎🔥","📚 ذاكر وانت ساكت وخلي نجاحك يتكلم 🔥","👑 انت ملك يا نجم - الشهداء كلها معاك ❤️","💪 الفشل مش عيب، العيب تبطل تحاول 🔥","🌙 ادعي ربنا، هو الوحيد اللي عمره ما هيخذلك ❤️🤲","🎯 حلمك قريب، بس شد حيلك شوية كمان 💪✨"];
+let quotes=["🔥 الولا حمو راح الولا حمو جه 😎💥","❤️ صلاتك أهم حاجة يا نجم 🕌✨","💻 اللي بيذاكر النهارده هيتنطط بكرة 😎🔥","📚 ذاكر وانت ساكت وخلي نجاحك يتكلم 🔥","👑 انت ملك يا نجم - الشهداء كلها معاك ❤️","💪 الفشل مش عيب، العيب تبطل تحاول 🔥"];
 function newQuote(){document.getElementById('quoteBox').textContent=quotes[Math.floor(Math.random()*quotes.length)];}
 newQuote();
-
-// ===== مشغل الأغاني الجديد - كله جوه الموقع - ديناميت أول واحدة =====
+// ===== الأغاني الجديدة - ديناميت الأولى - كله جوه الموقع - من غير فيديو أجنبي =====
 let songs=[
-{name:"💥 ديناميت - مروان بابلو 🔥🎶",id:"-jy7JQKBdaA"},
-{name:"🔥 الولا حمو راح الولا حمو جه - حمو المرشدي 🎤",id:"dQw4w9WgXcQ"},
-{name:"😂 طب دا كلام يا طيري - حمو المرشدي 🐦",id:"dQw4w9WgXcQ"},
-{name:"🎤 حمو المرشدي - كل الأغاني ✨",id:"dQw4w9WgXcQ"},
-{name:"🔥 مهرجانات - عصام صاصا 🎶",id:"dQw4w9WgXcQ"},
-{name:"🎵 مهرجانات - حمو بيكا 🔥",id:"dQw4w9WgXcQ"},
-{name:"💔 مهرجان حزين - حسن شاكوش 😢",id:"dQw4w9WgXcQ"},
-{name:"❤️ رومانسي - تامر حسني 💕",id:"dQw4w9WgXcQ"},
-{name:"🔥 مهرجانات 2025 - كل الجديد 💥",id:"dQw4w9WgXcQ"},
-{name:"👑 مهرجان الملك - حمو الكارف 👑",id:"dQw4w9WgXcQ"}
+{name:"💥 ديناميت - مروان بابلو 🔥🎶", q:"مروان بابلو ديناميت"},
+{name:"🔥 الولا حمو جه - حمو المرشدي 🎤", q:"الولا حمو راح الولا حمو جه حمو المرشدي"},
+{name:"😂 طب دا كلام يا طيري - حمو المرشدي 🐦", q:"طب دا كلام يا طيري حمو المرشدي"},
+{name:"🎤 غابة - مروان بابلو 🌲", q:"مروان بابلو غابة"},
+{name:"🔥 الجميزة - مروان بابلو 💥", q:"مروان بابلو الجميزة"},
+{name:"🎵 سندباد - مروان بابلو ⚓", q:"مروان بابلو سندباد"},
+{name:"🔥 فري - مروان بابلو ✨", q:"مروان بابلو فري"},
+{name:"👑 المبدأ - مروان بابلو 💎", q:"مروان بابلو المبدأ"},
+{name:"💔 مهرجان حزين - حسن شاكوش 😢", q:"مهرجان حسن شاكوش حزين"},
+{name:"❤️ رومانسي - تامر حسني 💕", q:"تامر حسني رومانسي"}
 ];
-let currentSong=0;let isPlaying=false;
-function renderSongs(){let box=document.getElementById('songsList');box.innerHTML='';songs.forEach((s,i)=>{box.innerHTML+=`<div class="song-row ${i==currentSong?'active':''}" onclick="playSong(${i})"><b>${s.name}</b><button class="btn btn-pink" style="display:inline-block;padding:8px 14px;margin:0;font-size:13px" onclick="event.stopPropagation();playSong(${i})">${i==currentSong&&isPlaying?'⏸️ شغالة':'▶️ شغل'}</button></div>`});}
-function playSong(i){
-currentSong=i;isPlaying=true;
-document.getElementById('nowPlaying').textContent=songs[i].name;
-document.getElementById('mainPlayer').src="https://www.youtube.com/embed/"+songs[i].id+"?autoplay=1&rel=0";
-renderSongs();
-}
-function togglePlay(){
-if(isPlaying){document.getElementById('mainPlayer').src="";isPlaying=false;document.getElementById('nowPlaying').textContent="⏸️ واقف - دوس شغل تاني 🎶";}
-else{playSong(currentSong);}
-renderSongs();
-}
+let currentSong=0;
+function renderSongs(){let box=document.getElementById('songsList');box.innerHTML='';songs.forEach((s,i)=>{box.innerHTML+=`<div class="song-row ${i==currentSong?'active':''}" onclick="playSong(${i})"><b>${s.name}</b><span style="background:#ff0055;color:#fff;padding:8px 14px;border-radius:20px;font-weight:900;font-size:13px">${i==currentSong?'▶️ شغالة':'▶️ شغل'}</span></div>`});}
+function playSong(i){currentSong=i;document.getElementById('nowPlaying').textContent=songs[i].name;document.getElementById('mainPlayer').src="https://www.youtube.com/embed?listType=search&list="+encodeURIComponent(songs[i].q)+"&autoplay=1";renderSongs();}
+function playCurrent(){playSong(currentSong);}
 function nextSong(){playSong((currentSong+1)%songs.length);}
 function prevSong(){playSong((currentSong-1+songs.length)%songs.length);}
 function enterSite(){
 document.getElementById('enterScreen').style.display='none';
-playSong(0);
+currentSong=0;
+document.getElementById('nowPlaying').textContent=songs[0].name;
+document.getElementById('mainPlayer').src="https://www.youtube.com/embed?listType=search&list="+encodeURIComponent(songs[0].q)+"&autoplay=0";
+renderSongs();
+setTimeout(()=>{document.getElementById('mainPlayer').scrollIntoView({behavior:'smooth'});},300);
 }
 renderSongs();
 function showTab(id,btn){['code','quran','azkar','salah','download','whatsapp','chat','ai','games','books','fans','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id=='salah')loadPrayer();if(id=='games'){resetXO();initMem();}}
