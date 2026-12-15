@@ -1,840 +1,236 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hamo ⚡ | 240 خلفية 4K • زخرفة • بايو • قرآن • أذكار • حل كوريو</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #060812;
-      --card: #11162b;
-      --card2: #18203d;
-      --border: rgba(255,255,255,0.12);
-      --p: #8b5cf6;
-      --s: #06b6d4;
-      --g: #10b981;
-      --gold: #f59e0b;
-      --txt: #f8fafc;
-      --mut: #94a3b8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Cairo', sans-serif;
-      background: var(--bg);
-      color: var(--txt);
-      min-height: 100vh;
-      line-height: 1.6;
-    }
-    /* Radio Tabs Fallback (Works even without JS!) */
-    input[name="navtab"] { display: none; }
-    #t1:checked ~ main #sec-walls,
-    #t2:checked ~ main #sec-deco,
-    #t3:checked ~ main #sec-bio,
-    #t4:checked ~ main #sec-quran,
-    #t5:checked ~ main #sec-tasbeeh,
-    #t6:checked ~ main #sec-qureo { display: block; }
-
-    #t1:checked ~ header label[for="t1"],
-    #t2:checked ~ header label[for="t2"],
-    #t3:checked ~ header label[for="t3"],
-    #t4:checked ~ header label[for="t4"],
-    #t5:checked ~ header label[for="t5"],
-    #t6:checked ~ header label[for="t6"] {
-      background: linear-gradient(135deg, var(--p), #4f46e5);
-      color: #fff;
-      border-color: transparent;
-      box-shadow: 0 4px 16px rgba(139,92,246,0.45);
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(6,8,18,0.95);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      padding: 0.75rem 1rem;
-    }
-    .wrap { max-width: 1200px; margin: 0 auto; }
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.7rem;
-      gap: 0.5rem;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.55rem;
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.65rem;
-      font-weight: 900;
-      color: #fff;
-      text-decoration: none;
-    }
-    .brand-icon {
-      width: 40px; height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--p), var(--s));
-      display: flex; align-items: center; justify-content: center;
-    }
-    .wa-btn {
-      background: linear-gradient(135deg, #16a34a, #22c55e);
-      color: #fff;
-      text-decoration: none;
-      padding: 0.48rem 0.9rem;
-      border-radius: 11px;
-      font-weight: 800;
-      font-size: 0.85rem;
-      white-space: nowrap;
-    }
-    .nav-tabs {
-      display: flex;
-      gap: 0.45rem;
-      overflow-x: auto;
-      padding-bottom: 4px;
-    }
-    .tab-lbl {
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--mut);
-      padding: 0.5rem 0.9rem;
-      border-radius: 11px;
-      font-size: 0.85rem;
-      font-weight: 800;
-      cursor: pointer;
-      white-space: nowrap;
-      user-select: none;
-    }
-    .hero {
-      text-align: center;
-      padding: 1.5rem 1rem 1rem;
-    }
-    .hero h1 {
-      font-size: clamp(1.5rem, 4vw, 2.4rem);
-      font-weight: 900;
-      margin-bottom: 0.35rem;
-      background: linear-gradient(90deg, #fff, #c4b5fd, #67e8f9);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero p { color: var(--mut); font-size: 0.94rem; }
-    main { padding: 0.75rem 1rem 3.5rem; }
-    .panel { display: none; }
-
-    /* Filters */
-    .filters {
-      display: flex;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin-bottom: 1.2rem;
-    }
-    .f-pill {
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--mut);
-      padding: 0.42rem 0.9rem;
-      border-radius: 999px;
-      font-family: 'Cairo', sans-serif;
-      font-size: 0.84rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .f-pill.active {
-      background: rgba(6,182,212,0.22);
-      border-color: var(--s);
-      color: #fff;
-    }
-
-    /* Wallpapers Grid */
-    .walls-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-      gap: 0.9rem;
-    }
-    .w-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .w-img-box {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 9/16;
-      background: #0d1224;
-      overflow: hidden;
-    }
-    .w-img-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .w-badge {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      background: rgba(0,0,0,0.65);
-      color: #38bdf8;
-      padding: 0.15rem 0.5rem;
-      border-radius: 7px;
-      font-size: 0.7rem;
-      font-weight: 800;
-    }
-    .w-foot {
-      padding: 0.65rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-    }
-    .w-title {
-      font-size: 0.84rem;
-      font-weight: 800;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .w-btns { display: flex; gap: 0.4rem; }
-    .btn-s {
-      flex: 1;
-      border: none;
-      border-radius: 9px;
-      padding: 0.42rem 0.3rem;
-      font-family: 'Cairo', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 800;
-      cursor: pointer;
-      color: #fff;
-      text-align: center;
-      text-decoration: none;
-    }
-    .b-view { background: rgba(255,255,255,0.14); }
-    .b-dl { background: linear-gradient(135deg, var(--p), var(--s)); }
-
-    .load-more-wrap {
-      text-align: center;
-      margin-top: 1.5rem;
-    }
-    .load-btn {
-      background: linear-gradient(135deg, var(--p), var(--s));
-      color: #fff;
-      border: none;
-      padding: 0.75rem 1.8rem;
-      border-radius: 14px;
-      font-family: 'Cairo', sans-serif;
-      font-size: 0.95rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    /* Cards & Inputs */
-    .box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 1.1rem;
-      margin-bottom: 1rem;
-    }
-    .inp-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-    .inp {
-      flex: 1;
-      min-width: 210px;
-      background: #080b18;
-      border: 1px solid rgba(139,92,246,0.5);
-      border-radius: 12px;
-      padding: 0.75rem 0.95rem;
-      color: #fff;
-      font-family: 'Cairo', sans-serif;
-      font-size: 1rem;
-    }
-    .grid-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 0.85rem;
-    }
-    .row-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 0.9rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem;
-    }
-    .col-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-    }
-    .copy-btn {
-      background: rgba(139,92,246,0.25);
-      border: 1px solid rgba(139,92,246,0.45);
-      color: #fff;
-      padding: 0.4rem 0.75rem;
-      border-radius: 9px;
-      font-family: 'Cairo', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 800;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .copy-btn:hover { background: var(--p); }
-
-    /* Quran */
-    .rec-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 0.7rem;
-      margin-bottom: 1rem;
-    }
-    .rec-item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 0.85rem;
-      cursor: pointer;
-      font-weight: 800;
-    }
-    .rec-item.active {
-      border-color: var(--g);
-      background: rgba(16,185,129,0.18);
-    }
-    .surah-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
-      gap: 0.6rem;
-      margin-top: 0.9rem;
-    }
-    .s-chip {
-      background: var(--card2);
-      border: 1px solid var(--border);
-      color: #fff;
-      padding: 0.65rem 0.75rem;
-      border-radius: 11px;
-      font-family: 'Cairo', sans-serif;
-      font-weight: 700;
-      font-size: 0.86rem;
-      cursor: pointer;
-      text-align: right;
-    }
-    .s-chip.active {
-      background: var(--g);
-      color: #042f2e;
-      border-color: transparent;
-    }
-    audio { width: 100%; margin-top: 0.65rem; }
-
-    /* Tasbeeh */
-    .t-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 1.4rem;
-      text-align: center;
-      margin-bottom: 1rem;
-    }
-    .t-num {
-      font-family: 'Outfit', sans-serif;
-      font-size: 3.3rem;
-      font-weight: 900;
-      color: #6ee7b7;
-      margin: 0.4rem 0;
-    }
-    .t-btn {
-      background: linear-gradient(135deg, var(--g), var(--s));
-      color: #042f2e;
-      border: none;
-      padding: 0.8rem 1.8rem;
-      border-radius: 14px;
-      font-family: 'Cairo', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 900;
-      cursor: pointer;
-      margin: 0.25rem;
-    }
-
-    /* Qureo */
-    .q-badge {
-      display: inline-block;
-      background: rgba(245,158,11,0.18);
-      color: #fcd34d;
-      padding: 0.2rem 0.65rem;
-      border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 800;
-      width: fit-content;
-    }
-    pre {
-      background: #070914;
-      border: 1px solid var(--border);
-      padding: 0.65rem;
-      border-radius: 10px;
-      font-family: monospace;
-      font-size: 0.84rem;
-      color: #7dd3fc;
-      white-space: pre-wrap;
-      direction: ltr;
-      text-align: left;
-    }
-
-    /* Modal */
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.88);
-      align-items: center;
-      justify-content: center;
-      z-index: 999;
-      padding: 1rem;
-    }
-    .modal.open { display: flex; }
-    .modal-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 1rem;
-      width: 100%;
-      max-width: 330px;
-      text-align: center;
-    }
-    .modal-box img {
-      width: 100%;
-      aspect-ratio: 9/16;
-      object-fit: cover;
-      border-radius: 16px;
-      margin-bottom: 0.8rem;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: linear-gradient(135deg, var(--p), var(--s));
-      color: #fff;
-      padding: 0.6rem 1.3rem;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 0.86rem;
-      z-index: 2000;
-      display: none;
-    }
-    .toast.show { display: block; }
-
-    footer {
-      text-align: center;
-      padding: 1.5rem 1rem;
-      border-top: 1px solid var(--border);
-      color: var(--mut);
-      font-size: 0.88rem;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HAMO ELKAREF ⚡ | 300 خلفية 4K • زخرفة • قرآن • أذكار</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Outfit:wght@700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#05070f;--card:#12162b;--card2:#1a2140;--br:rgba(255,255,255,.12);--p:#8b5cf6;--s:#06b6d4;--g:#10b981;--gold:#f59e0b;--txt:#f8fafc;--mut:#94a3b8}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);min-height:100vh}
+input[name="nav"]{display:none}
+#t1:checked~main #sec-walls,#t2:checked~main #sec-deco,#t3:checked~main #sec-bio,#t4:checked~main #sec-quran,#t5:checked~main #sec-tasbeeh,#t6:checked~main #sec-adhkar{display:block}
+#t1:checked~header label[for="t1"],#t2:checked~header label[for="t2"],#t3:checked~header label[for="t3"],#t4:checked~header label[for="t4"],#t5:checked~header label[for="t5"],#t6:checked~header label[for="t6"]{background:linear-gradient(135deg,var(--p),#4f46e5);color:#fff;border-color:transparent}
+header{position:sticky;top:0;z-index:100;background:rgba(5,7,15,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--br);padding:.8rem 1rem}
+.wrap{max-width:1200px;margin:auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.7rem}
+.brand{display:flex;align-items:center;gap:.55rem;font-family:'Outfit';font-size:1.5rem;font-weight:900}
+.brand i{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--p),var(--s));display:flex;align-items:center;justify-content:center;font-style:normal}
+.wa{background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;text-decoration:none;padding:.5rem .9rem;border-radius:11px;font-weight:800;font-size:.85rem;white-space:nowrap}
+.tabs{display:flex;gap:.45rem;overflow-x:auto;padding-bottom:4px}
+.tabs label{background:var(--card);border:1px solid var(--br);color:var(--mut);padding:.5rem .9rem;border-radius:11px;font-size:.84rem;font-weight:800;cursor:pointer;white-space:nowrap}
+.hero{text-align:center;padding:1.4rem 1rem .5rem}
+.hero h1{font-size:clamp(1.6rem,4vw,2.5rem);font-weight:900;background:linear-gradient(90deg,#fff,#c4b5fd,#67e8f9,#fcd34d);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:var(--mut);font-size:.93rem}
+main{padding:.8rem 1rem 3rem}
+.panel{display:none}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:center;margin-bottom:1.1rem}
+.fp{background:var(--card);border:1px solid var(--br);color:var(--mut);padding:.42rem .9rem;border-radius:999px;font-family:'Cairo';font-weight:700;cursor:pointer}
+.fp.active{background:rgba(6,182,212,.25);border-color:var(--s);color:#fff}
+.grid-w{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:.9rem}
+.wc{background:var(--card);border:1px solid var(--br);border-radius:18px;overflow:hidden}
+.wc .img{position:relative;aspect-ratio:9/16;background:#0d1224}
+.wc img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.7);color:#38bdf8;padding:.15rem .5rem;border-radius:7px;font-size:.7rem;font-weight:800}
+.wf{padding:.6rem;display:flex;flex-direction:column;gap:.45rem}
+.wt{font-size:.82rem;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btns{display:flex;gap:.4rem}
+.bs{flex:1;border:none;border-radius:9px;padding:.42rem .2rem;font-family:'Cairo';font-size:.78rem;font-weight:800;cursor:pointer;color:#fff;text-align:center;text-decoration:none}
+.bv{background:rgba(255,255,255,.15)}
+.bd{background:linear-gradient(135deg,var(--p),var(--s))}
+.more{text-align:center;margin-top:1.4rem}
+.more button{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;border:none;padding:.75rem 1.8rem;border-radius:14px;font-family:'Cairo';font-weight:800;cursor:pointer}
+.box{background:var(--card);border:1px solid var(--br);border-radius:18px;padding:1.1rem;margin-bottom:1rem}
+.inp{flex:1;min-width:200px;background:#080b18;border:1px solid rgba(139,92,246,.5);border-radius:12px;padding:.75rem .95rem;color:#fff;font-family:'Cairo';font-size:1rem}
+.row{display:flex;gap:.6rem;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.85rem}
+.card{background:var(--card);border:1px solid var(--br);border-radius:15px;padding:.9rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.cp{background:rgba(139,92,246,.25);border:1px solid rgba(139,92,246,.5);color:#fff;padding:.4rem .75rem;border-radius:9px;font-family:'Cairo';font-weight:800;cursor:pointer;white-space:nowrap}
+.rec{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem;margin-bottom:1rem}
+.rec div{background:var(--card);border:1px solid var(--br);border-radius:14px;padding:.85rem;cursor:pointer;font-weight:800}
+.rec div.active{border-color:var(--g);background:rgba(16,185,129,.18)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.6rem;margin-top:.9rem}
+.sgrid button{background:var(--card2);border:1px solid var(--br);color:#fff;padding:.65rem .7rem;border-radius:11px;font-family:'Cairo';font-weight:700;cursor:pointer;text-align:right}
+.sgrid button.active{background:var(--g);color:#042f2e}
+audio{width:100%;margin-top:.6rem}
+.tbox{background:var(--card);border:1px solid var(--br);border-radius:20px;padding:1.4rem;text-align:center;margin-bottom:1rem}
+.tnum{font-family:'Outfit';font-size:3.4rem;font-weight:900;color:#6ee7b7;margin:.3rem 0}
+.tb{background:linear-gradient(135deg,var(--g),var(--s));color:#042f2e;border:none;padding:.8rem 1.8rem;border-radius:14px;font-family:'Cairo';font-size:1.05rem;font-weight:900;cursor:pointer;margin:.25rem}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);align-items:center;justify-content:center;z-index:999;padding:1rem}
+.modal.open{display:flex}
+.mbox{background:var(--card);border:1px solid var(--br);border-radius:22px;padding:1rem;width:100%;max-width:330px;text-align:center}
+.mbox img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;margin-bottom:.8rem}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--p),var(--s));color:#fff;padding:.6rem 1.3rem;border-radius:999px;font-weight:800;z-index:2000;display:none}
+.toast.show{display:block}
+footer{text-align:center;padding:1.5rem 1rem;border-top:1px solid var(--br);color:var(--mut);font-size:.88rem}
+.qtext{font-family:'Amiri',serif;font-size:1.35rem;line-height:2;text-align:center}
+</style>
 </head>
 <body>
+<input type="radio" name="nav" id="t1" checked>
+<input type="radio" name="nav" id="t2">
+<input type="radio" name="nav" id="t3">
+<input type="radio" name="nav" id="t4">
+<input type="radio" name="nav" id="t5">
+<input type="radio" name="nav" id="t6">
+<header><div class="wrap">
+<div class="top"><div class="brand"><i>⚡</i> HAMO ELKAREF</div>
+<a class="wa" href="https://wa.me/201096275050?text=اهلا%20يا%20حمو%20⚡" target="_blank">📱 واتساب 01096275050</a></div>
+<div class="tabs">
+<label for="t1">🖼️ خلفيات 4K (300)</label>
+<label for="t2">✨ زخرفة 60 شكل</label>
+<label for="t3">💬 بايو فخم</label>
+<label for="t4">🕌 قرآن + 12 شيخ</label>
+<label for="t5">📿 سبحة إلكترونية</label>
+<label for="t6">🌙 أذكار الصباح والمساء</label>
+</div></div></header>
 
-  <!-- Radio controls for 100% reliable tab switching -->
-  <input type="radio" name="navtab" id="t1" checked>
-  <input type="radio" name="navtab" id="t2">
-  <input type="radio" name="navtab" id="t3">
-  <input type="radio" name="navtab" id="t4">
-  <input type="radio" name="navtab" id="t5">
-  <input type="radio" name="navtab" id="t6">
+<section class="hero wrap"><h1>HAMO ELKAREF ⚡🔥</h1><p>300 خلفية 4K 📱 • 60 زخرفة عربي وانجليزي ✨ • قرآن كريم بأصوات 12 شيخ 🕌 • سبحة وأذكار 🌙 • ابعتلي على واتساب واطلب اللي انت عايزه 💬</p></section>
 
-  <header>
-    <div class="wrap">
-      <div class="top-bar">
-        <a href="#top" class="brand">
-          <span class="brand-icon">⚡</span>
-          <span>Hamo</span>
-        </a>
-        <a class="wa-btn" href="https://wa.me/201096275050?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AD%D9%85%D9%88%20%E2%9A%A1" target="_blank">
-          📱 واتساب 01096275050
-        </a>
-      </div>
+<main class="wrap">
+<!-- WALLS -->
+<section id="sec-walls" class="panel">
+<div class="filters" id="filters">
+<button class="fp active" data-cat="all">🔥 الكل (300)</button>
+<button class="fp" data-cat="neon">🌈 نيون (50)</button>
+<button class="fp" data-cat="space">🌌 فضاء (50)</button>
+<button class="fp" data-cat="dark">🖤 داكن فخم (50)</button>
+<button class="fp" data-cat="nature">🏔️ طبيعة (50)</button>
+<button class="fp" data-cat="cars">🏎️ سيارات (50)</button>
+<button class="fp" data-cat="art">🎨 فن وأنمي (50)</button>
+</div>
+<div class="grid-w" id="wallsGrid"></div>
+<div class="more"><button id="loadMore">⬇️ عرض المزيد - 300 خلفية</button></div>
+</section>
 
-      <div class="nav-tabs">
-        <label for="t1" class="tab-lbl">🖼️ خلفيات 4K (240)</label>
-        <label for="t2" class="tab-lbl">✨ زخرفة الأسماء</label>
-        <label for="t3" class="tab-lbl">💬 عبارات بايو</label>
-        <label for="t4" class="tab-lbl">🕌 القرآن الكريم</label>
-        <label for="t5" class="tab-lbl">📿 أذكار وسبحة</label>
-        <label for="t6" class="tab-lbl">🎓 حل منصة كوريو</label>
-      </div>
-    </div>
-  </header>
+<!-- DECO -->
+<section id="sec-deco" class="panel">
+<div class="box"><div class="row"><input id="nameInp" class="inp" placeholder="✍️ اكتب اسمك هنا... مثال: Hamo ElKaref أو حمو الكارف"><button class="cp" id="randBtn" style="padding:.75rem 1rem">🎲 اسم عشوائي</button></div><p style="color:var(--mut);font-size:.85rem;margin-top:.6rem">💡 اكتب اسمك فوق وهيتولد 60 شكل لوحده - عربي وانجليزي - دوس نسخ وابعته واتساب 📱</p></div>
+<div class="grid" id="decoGrid"></div>
+</section>
 
-  <section class="hero wrap">
-    <h1>منصة Hamo الشاملة ⚡</h1>
-    <p>240 خلفية 4K للموبايل • زخرفة أسماء • عبارات بايو • قرآن كريم • سبحة إلكترونية • حل منصة كوريو 🚀</p>
-  </section>
+<!-- BIO -->
+<section id="sec-bio" class="panel"><div class="grid" id="bioGrid"></div></section>
 
-  <main class="wrap">
+<!-- QURAN -->
+<section id="sec-quran" class="panel">
+<div class="rec" id="recGrid"></div>
+<div class="box"><h3 id="nowTitle">🎧 سورة الفاتحة - مشاري العفاسي</h3><audio id="audioEl" controls preload="none"></audio><div class="sgrid" id="surahGrid"></div></div>
+<div class="box"><a class="wa" href="https://wa.me/201096275050?text=عايز%20سورة%20معينة%20يا%20حمو">📩 اطلب سورة معينة على واتساب</a></div>
+</section>
 
-    <!-- 1. WALLPAPERS (240) -->
-    <section id="sec-walls" class="panel">
-      <div class="filters" id="wallFilters">
-        <button type="button" class="f-pill active" data-cat="all">🔥 الكل (240)</button>
-        <button type="button" class="f-pill" data-cat="neon">🌈 نيون (40)</button>
-        <button type="button" class="f-pill" data-cat="space">🌌 فضاء (40)</button>
-        <button type="button" class="f-pill" data-cat="dark">🖤 داكن (40)</button>
-        <button type="button" class="f-pill" data-cat="nature">🏔️ طبيعة (40)</button>
-        <button type="button" class="f-pill" data-cat="cars">🏎️ سيارات (40)</button>
-        <button type="button" class="f-pill" data-cat="art">🎨 فني (40)</button>
-      </div>
-      <div class="walls-grid" id="wallsGrid"></div>
-      <div class="load-more-wrap">
-        <button type="button" class="load-btn" id="loadMoreBtn">⬇️ عرض المزيد من خلفيات 4K</button>
-      </div>
-    </section>
+<!-- TASBEEH -->
+<section id="sec-tasbeeh" class="panel">
+<div class="tbox"><div id="dhikrText" style="font-size:1.35rem;font-weight:900">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ 🌿</div><div class="tnum" id="countNum">0</div><button class="tb" id="incBtn">📿 سبّح +1</button><br><button class="cp" id="rstBtn" style="padding:.7rem 1rem;margin-top:.5rem">🔄 تصفير</button> <button class="cp" id="nxtBtn" style="padding:.7rem 1rem">✨ ذكر آخر</button></div>
+<div class="grid" id="tasbeehGrid"></div>
+</section>
 
-    <!-- 2. DECORATION -->
-    <section id="sec-deco" class="panel">
-      <div class="box">
-        <div class="inp-row">
-          <input type="text" id="nameInp" class="inp" placeholder="✍️ اكتب اسمك بالعربي أو الإنجليزي... (مثال: Hamo أو حمو)" />
-          <button type="button" class="copy-btn" id="randNameBtn" style="padding:0.75rem 1rem;">🎲 اسم عشوائي</button>
-        </div>
-      </div>
-      <div class="grid-cards" id="decoGrid"></div>
-    </section>
+<!-- ADHKAR -->
+<section id="sec-adhkar" class="panel">
+<div class="box"><h3>🌅 أذكار الصباح</h3><p class="qtext">أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ 🤲<br>اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ 🌞</p></div>
+<div class="box"><h3>🌙 أذكار المساء</h3><p class="qtext">أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ 🌙<br>اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ 🤍</p></div>
+<div class="box"><h3>🛌 أذكار النوم</h3><p class="qtext">بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا 🌙✨<br>اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ 🤲</p></div>
+<div class="grid" id="adhkarGrid"></div>
+<div class="box" style="text-align:center"><a class="wa" href="https://wa.me/201096275050?text=عايز%20دعاء%20معين%20يا%20حمو">💬 اطلب دعاء معين على واتساب</a></div>
+</section>
+</main>
 
-    <!-- 3. BIO -->
-    <section id="sec-bio" class="panel">
-      <div class="grid-cards" id="bioGrid"></div>
-    </section>
+<div class="modal" id="modal"><div class="mbox"><img id="modalImg" src=""><div style="display:flex;gap:.5rem"><button class="bs bv" id="closeModal">❌ إغلاق</button><a class="bs bd" id="modalDl" href="#" download target="_blank">⬇️ تحميل 4K</a></div></div></div>
+<div class="toast" id="toast">✅ تم النسخ!</div>
+<footer>HAMO ELKAREF ⚡🔥 | واتساب: <b>01096275050</b> 📱 | معمول بحب ❤️</footer>
 
-    <!-- 4. QURAN -->
-    <section id="sec-quran" class="panel">
-      <div class="rec-grid" id="recGrid"></div>
-      <div class="box">
-        <h3 id="nowTitle">🎧 سورة الفاتحة — الشيخ مشاري العفاسي</h3>
-        <audio id="audioEl" controls preload="none"></audio>
-        <div class="surah-grid" id="surahGrid"></div>
-      </div>
-    </section>
+<script>
+function toast(t){var e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2000)}
+function copyStr(s){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(()=>toast('📋 تم النسخ!'))}else{var t=document.createElement('textarea');t.value=s;document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);toast('📋 تم النسخ!')}}
 
-    <!-- 5. TASBEEH -->
-    <section id="sec-tasbeeh" class="panel">
-      <div class="t-box">
-        <div id="dhikrText" style="font-size:1.3rem; font-weight:900;">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ 🌿</div>
-        <div class="t-num" id="countNum">0</div>
-        <button type="button" class="t-btn" id="incBtn">📿 سبّح (+1)</button>
-        <button type="button" class="copy-btn" id="rstBtn" style="padding:0.7rem 1rem;">🔄 تصفير</button>
-        <button type="button" class="copy-btn" id="nxtBtn" style="padding:0.7rem 1rem;">✨ ذكر آخر</button>
-      </div>
-      <div class="grid-cards" id="adhkarGrid"></div>
-    </section>
+/* 300 WALLS */
+var cats=[{k:'neon',l:'نيون سايبر',e:'🌈'},{k:'space',l:'مجرة وفضاء',e:'🌌'},{k:'dark',l:'فخامة داكنة',e:'🖤'},{k:'nature',l:'طبيعة ساحرة',e:'🏔️'},{k:'cars',l:'سيارات وسرعة',e:'🏎️'},{k:'art',l:'فن وأنمي',e:'🎨'}];
+var walls=[];for(var i=1;i<=300;i++){var c=cats[(i-1)%6];var seed=500+i;walls.push({id:i,cat:c.k,title:c.e+' '+c.l+' #'+i,thumb:'https://picsum.photos/seed/hamoelkaref'+seed+'/540/960',full:'https://picsum.photos/seed/hamoelkaref'+seed+'/1440/2560'})}
+var cur='all',shown=24;
+function renderWalls(){var f=cur==='all'?walls:walls.filter(w=>w.cat===cur);var s=f.slice(0,shown);var g=document.getElementById('wallsGrid');g.innerHTML='';s.forEach(w=>{var d=document.createElement('div');d.className='wc';d.innerHTML='<div class="img"><span class="badge">4K UHD</span><img src="'+w.thumb+'" loading="lazy"></div><div class="wf"><div class="wt">'+w.title+'</div><div class="btns"><button class="bs bv">👁️ عرض</button><a class="bs bd" href="'+w.full+'" download="HAMO-ELKAREF-4K-'+w.id+'.jpg" target="_blank">⬇️ تحميل</a></div></div>';d.querySelector('.bv').onclick=()=>{document.getElementById('modalImg').src=w.thumb;document.getElementById('modalDl').href=w.full;document.getElementById('modal').classList.add('open')};g.appendChild(d)});document.getElementById('loadMore').style.display=shown>=f.length?'none':'inline-block'}
+document.getElementById('loadMore').onclick=()=>{shown+=24;renderWalls()};
+document.querySelectorAll('#filters .fp').forEach(b=>b.onclick=()=>{document.querySelectorAll('#filters .fp').forEach(x=>x.classList.remove('active'));b.classList.add('active');cur=b.dataset.cat;shown=24;renderWalls()});
+document.getElementById('closeModal').onclick=()=>document.getElementById('modal').classList.remove('open');
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')document.getElementById('modal').classList.remove('open')};
 
-    <!-- 6. QUREO -->
-    <section id="sec-qureo" class="panel">
-      <div class="box">
-        <h3 style="margin-bottom:0.4rem;">🎓 حل وشرح منصة كوريو (Qureo)</h3>
-        <p style="color:var(--mut); font-size:0.92rem; margin-bottom:0.8rem;">
-          أهم القواعد والأكواد الجاهزة لحل أسئلة البرمجة على منصة كوريو، ولو وقف معاك أي سؤال ابعتهولي على واتساب فوراً 👇
-        </p>
-        <a class="wa-btn" href="https://wa.me/201096275050?text=%D9%85%D8%B9%D8%A7%D9%8A%D8%A7%20%D8%B3%D8%A4%D8%A7%D9%84%20%D9%81%D9%8A%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%83%D9%88%D8%B1%D9%8A%D9%88%20%F0%9F%8E%93" target="_blank">
-          📩 ابعت سؤال كوريو على واتساب
-        </a>
-      </div>
-      <div class="grid-cards" id="qureoGrid"></div>
-    </section>
+/* 60 DECO */
+function stretch(s){var skip=['ا','أ','إ','آ','د','ذ','ر','ز','و','ؤ','ة','ى','ء',' '];return s.split('').map((c,idx)=>{if(/[\u0621-\u064A]/.test(c)&&skip.indexOf(c)===-1&&idx<s.length-1&&/[\u0621-\u064A]/.test(s[idx+1]))return c+'ـ';return c}).join('')}
+var maps=[
+{a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝖜',x:'𝖝',y:'𝖞',z:'𝖟'},
+{a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻',s:'𝓼',t:'𝓽',u:'𝓾',v:'𝓿',w:'𝔀',x:'𝔁',y:'𝔂',z:'𝔃'},
+{a:'🅰',b:'🅱',c:'🅲',d:'🅳',e:'🅴',f:'🅵',g:'🅶',h:'🅷',i:'🅸',j:'🅹',k:'🅺',l:'🅻',m:'🅼',n:'🅽',o:'🅾',p:'🅿',q:'🆀',r:'🆁',s:'🆂',t:'🆃',u:'🆄',v:'🆅',w:'🆆',x:'🆇',y:'🆈',z:'🆉'},
+{a:'𝐚',b:'𝐛',c:'𝐜',d:'𝐝',e:'𝐞',f:'𝐟',g:'𝐠',h:'𝐡',i:'𝐢',j:'𝐣',k:'𝐤',l:'𝐥',m:'𝐦',n:'𝐧',o:'𝐨',p:'𝐩',q:'𝐪',r:'𝐫',s:'𝐬',t:'𝐭',u:'𝐮',v:'𝐯',w:'𝐰',x:'𝐱',y:'𝐲',z:'𝐳'},
+{a:'ａ',b:'ｂ',c:'ｃ',d:'ｄ',e:'ｅ',f:'ｆ',g:'ｇ',h:'ｈ',i:'ｉ',j:'ｊ',k:'ｋ',l:'ｌ',m:'ｍ',n:'ｎ',o:'ｏ',p:'ｐ',q:'ｑ',r:'ｒ',s:'ｓ',t:'ｔ',u:'ｕ',v:'ｖ',w:'ｗ',x:'ｘ',y:'ｙ',z:'ｚ'}
+];
+function mapCh(s,m){return s.split('').map(c=>m[c.toLowerCase()]||c).join('')}
+function renderDeco(){
+var v=document.getElementById('nameInp').value.trim()||'Hamo ElKaref ⚡ حمو';
+var st=stretch(v);
+var frames=[
+['꧁༒☬ '+st+' ☬༒꧂'],['⚡★彡[ '+v+' ]彡★⚡'],['♛『 '+st+' 』♛'],['父ツ '+st+' ツ父'],['▄︻デ'+v+'══━一'],['★·.·´¯`·.·★ '+v+' ★·.·´¯`·.·★'],['ʚĭɞೃ '+v+' ೃʚĭɞ'],['۞ '+v+' ۞'],['•°•°• '+st+' •°•°•'],['【﻿『 '+v+' 』】'],['『✦』 '+st+' 『✦』'],['░▒▓█ '+v+' █▓▒░'],['✧･ﾟ: *✧･ﾟ:* '+v+' *:･ﾟ✧*:･ﾟ✧'],['꧁ '+st+' ꧂'],['༺ '+v+' ༻'],['【﻿★】 '+st+' 【﻿★】'],['░『 '+v+' 』░'],['✿ '+st+' ✿'],['♕ '+v+' ♕'],['◥꧁ '+st+' ꧂◤'],['《 '+v+' 》'],['❖ '+st+' ❖'],['➳ '+v+' ➳'],['✪ '+st+' ✪'],['❥ '+v+' ❥'],
+['𝕳𝕬𝕸𝕺 '+v],['H A M O  •  '+v],['『 H A M O 』 '+v],['⚡ H A M O ⚡ '+v],['☠️ '+v+' ☠️'],['👑 '+v+' 👑'],['🔥 '+v+' 🔥'],['💎 '+v+' 💎'],['🖤 '+v+' 🖤'],['🌙 '+v+' 🌙'],['🦅 '+v+' 🦅'],['⚔️ '+v+' ⚔️'],['🏆 '+v+' 🏆'],['🎭 '+v+' 🎭'],['🎧 '+v+' 🎧']
+];
+maps.forEach(m=>frames.push([mapCh(v,m)]));
+frames.push(['『 '+v.split('').join(' ') + ' 』']);
+frames.push(['『 '+v.split('').join(' ✦ ') + ' 』']);
+frames.push(['✧ '+stretch(v)+' ✧']);
+frames.push(['『 '+stretch(v)+' 』']);
+frames.push(['🕌 '+v+' 🕌']);
+frames.push(['💚 '+v+' 💚']);
+frames.push(['⭐ '+v+' ⭐']);
+frames.push(['🌹 '+v+' 🌹']);
+frames.push(['🦁 '+v+' 🦁']);
+frames.push(['👑『 '+v+' 』👑']);
+frames.push(['【﻿⚡】 '+v+' 【﻿⚡】']);
+frames.push(['« '+v+' »']);
+frames.push(['《⚡ '+v+' ⚡》']);
+frames.push(['❤ '+v+' ❤']);
+frames.push(['💀 '+v+' 💀']);
+frames.push(['✨ '+v+' ✨']);
+frames.push(['🔥⚡ '+v+' ⚡🔥']);
+frames.push(['👑⚡ '+v+' ⚡👑']);
+var box=document.getElementById('decoGrid');box.innerHTML='';
+frames.slice(0,60).forEach(s=>{
+var row=document.createElement('div');row.className='card';row.innerHTML='<span style="font-weight:800;word-break:break-word">'+s[0]+'</span><button class="cp">📋 نسخ</button>';row.querySelector('button').onclick=()=>copyStr(s[0]);box.appendChild(row)});
+}
+document.getElementById('nameInp').addEventListener('input',renderDeco);
+document.getElementById('randBtn').onclick=()=>{var l=['Hamo ElKaref','حمو الكارف','الأسطورة','Hamo','فخامة','Legend','Shadow'];document.getElementById('nameInp').value=l[Math.floor(Math.random()*l.length)];renderDeco()};
 
-  </main>
+/* BIO */
+var bios=['لا أُنافس أحداً.. أنا في سباقٍ مع نسختي القديمة فقط 👑🔥','هادئٌ كالليل، وواثقٌ كخطوات الملوك 🖤⚡','﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ﴾ 🤍🌿','Dream big • Work hard • Stay humble ✨🚀','نختار الصمت أحياناً، ليس ضعفاً، بل لأن بعض الأشياء لا تستحق الكلام ☕🌙','لستُ الأفضل، لكنني أملك أسلوباً لا يُقلَّد 💎👑','اللهم اجعل القادم أجمل مما نتمنى 🤲✨','Focused on growth and peace of mind 🌊⚡','HAMO ELKAREF ⚡ - فخامة مش بتتشرح 👑','عايش بدماغي وماشي بمزاجي 😎🔥','الثقة مش غرور.. دي خبرة حياة 👑💪','اللي يعرفني يعرف قيمتي ✨👑'];
+var bb=document.getElementById('bioGrid');bios.forEach(b=>{var r=document.createElement('div');r.className='card';r.innerHTML='<span>'+b+'</span><button class="cp">📋 نسخ</button>';r.querySelector('button').onclick=()=>copyStr(b);bb.appendChild(r)});
 
-  <!-- Preview Modal -->
-  <div class="modal" id="previewModal">
-    <div class="modal-box">
-      <img id="modalImg" src="" alt="4K Wallpaper" />
-      <div style="display:flex; gap:0.5rem;">
-        <button type="button" class="btn-s b-view" id="closeModalBtn">❌ إغلاق</button>
-        <a class="btn-s b-dl" id="modalDlLink" href="#" download="Hamo-4K.jpg" target="_blank">⬇️ تحميل 4K</a>
-      </div>
-    </div>
-  </div>
+/* QURAN - 12 SHEIKHS */
+var reciters=[
+{n:'مشاري العفاسي',u:'https://server8.mp3quran.net/afs/'},
+{n:'محمد صديق المنشاوي',u:'https://server10.mp3quran.net/minsh/'},
+{n:'ياسر الدوسري',u:'https://server11.mp3quran.net/yasser/'},
+{n:'عبدالباسط عبدالصمد',u:'https://server7.mp3quran.net/basit/'},
+{n:'سعد الغامدي',u:'https://server7.mp3quran.net/s_gmd/'},
+{n:'ماهر المعيقلي',u:'https://server12.mp3quran.net/maher/'},
+{n:'عبدالرحمن السديس',u:'https://server11.mp3quran.net/sudais/'},
+{n:'إسلام صبحي',u:'https://server14.mp3quran.net/islam/'},
+{n:'أحمد بن علي العجمي',u:'https://server10.mp3quran.net/ajm/'},
+{n:'خالد الجليل',u:'https://server10.mp3quran.net/jleel/'},
+{n:'ناصر القطامي',u:'https://server6.mp3quran.net/qtm/'},
+{n:'فارس عباد',u:'https://server8.mp3quran.net/frs/'}
+];
+var surahs=[{n:'001',t:'الفاتحة'},{n:'002',t:'البقرة'},{n:'018',t:'الكهف'},{n:'036',t:'يس'},{n:'055',t:'الرحمن'},{n:'056',t:'الواقعة'},{n:'067',t:'الملك'},{n:'078',t:'النبأ'},{n:'112',t:'الإخلاص'},{n:'113',t:'الفلق'},{n:'114',t:'الناس'},{n:'093',t:'الضحى'}];
+var ri=0,si=0;
+function renderQuran(play){var rg=document.getElementById('recGrid');rg.innerHTML='';reciters.forEach((r,idx)=>{var d=document.createElement('div');d.className=idx===ri?'active':'';d.textContent='🎙️ '+r.n;d.onclick=()=>{ri=idx;renderQuran(true)};rg.appendChild(d)});var sg=document.getElementById('surahGrid');sg.innerHTML='';surahs.forEach((s,idx)=>{var b=document.createElement('button');b.className=idx===si?'active':'';b.textContent='📖 سورة '+s.t;b.onclick=()=>{si=idx;renderQuran(true)};sg.appendChild(b)});var a=document.getElementById('audioEl');a.src=reciters[ri].u+surahs[si].n+'.mp3';document.getElementById('nowTitle').textContent='🎧 سورة '+surahs[si].t+' - الشيخ '+reciters[ri].n;if(play)a.play().catch(()=>{})}
 
-  <div class="toast" id="toastMsg">✅ تم النسخ بنجاح!</div>
+/* TASBEEH + ADHKAR */
+var adhkar=['سُبْحَانَ اللَّهِ وَبِحَمْدِهِ 🌿','أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ 🤲','لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ 🌙','اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ 🌸','الْحَمْدُ لِلَّهِ 🤍','اللَّهُ أَكْبَرُ ✨','لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ 💪','سُبْحَانَ اللَّهِ الْعَظِيمِ 🌿'];
+var cnt=0,di=0;
+document.getElementById('incBtn').onclick=()=>{cnt++;document.getElementById('countNum').textContent=cnt};
+document.getElementById('rstBtn').onclick=()=>{cnt=0;document.getElementById('countNum').textContent=0};
+document.getElementById('nxtBtn').onclick=()=>{di=(di+1)%adhkar.length;document.getElementById('dhikrText').textContent=adhkar[di];cnt=0;document.getElementById('countNum').textContent=0};
+var tg=document.getElementById('tasbeehGrid');adhkar.forEach(a=>{var r=document.createElement('div');r.className='card';r.innerHTML='<span>'+a+'</span><button class="cp">📋 نسخ</button>';r.querySelector('button').onclick=()=>copyStr(a);tg.appendChild(r)});
+var ag=document.getElementById('adhkarGrid');adhkar.forEach(a=>{var r=document.createElement('div');r.className='card';r.innerHTML='<span>'+a+'</span><button class="cp">📋 نسخ</button>';r.querySelector('button').onclick=()=>copyStr(a);ag.appendChild(r)});
 
-  <footer>
-    منصة <strong>Hamo</strong> ⚡ | للتواصل المباشر: <strong>01096275050</strong> 📱
-  </footer>
-
-  <script>
-    (function () {
-      function showToast(txt) {
-        var el = document.getElementById('toastMsg');
-        el.textContent = txt;
-        el.classList.add('show');
-        setTimeout(function () { el.classList.remove('show'); }, 2200);
-      }
-
-      function copyStr(str) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(str).then(function () {
-            showToast('📋 تم النسخ بنجاح!');
-          }).catch(function () { fallbackCopy(str); });
-        } else {
-          fallbackCopy(str);
-        }
-      }
-
-      function fallbackCopy(str) {
-        var t = document.createElement('textarea');
-        t.value = str;
-        document.body.appendChild(t);
-        t.select();
-        try { document.execCommand('copy'); showToast('📋 تم النسخ بنجاح!'); } catch (e) {}
-        document.body.removeChild(t);
-      }
-
-      /* ================= 1. 240 WALLPAPERS ================= */
-      var categories = [
-        { key: 'neon', label: 'نيون سايبر', emoji: '🌈' },
-        { key: 'space', label: 'مجرة وفضاء', emoji: '🌌' },
-        { key: 'dark', label: 'فخامة داكنة', emoji: '🖤' },
-        { key: 'nature', label: 'طبيعة ساحرة', emoji: '🏔️' },
-        { key: 'cars', label: 'سيارات وسرعة', emoji: '🏎️' },
-        { key: 'art', label: 'فن تجريدي', emoji: '🎨' }
-      ];
-
-      var allWalls = [];
-      for (var i = 1; i <= 240; i++) {
-        var cObj = categories[(i - 1) % categories.length];
-        var seed = 100 + i;
-        allWalls.push({
-          id: i,
-          cat: cObj.key,
-          title: cObj.emoji + ' ' + cObj.label + ' #' + i,
-          thumb: 'https://picsum.photos/seed/hamo' + seed + '/540/960',
-          full: 'https://picsum.photos/seed/hamo' + seed + '/1440/2560'
-        });
-      }
-
-      var curCat = 'all';
-      var shownCount = 24;
-
-      function renderWalls() {
-        var filtered = curCat === 'all' ? allWalls : allWalls.filter(function (w) { return w.cat === curCat; });
-        var slice = filtered.slice(0, shownCount);
-        var grid = document.getElementById('wallsGrid');
-        grid.innerHTML = '';
-
-        slice.forEach(function (w) {
-          var card = document.createElement('div');
-          card.className = 'w-card';
-          card.innerHTML =
-            '<div class="w-img-box">' +
-              '<span class="w-badge">4K UHD</span>' +
-              '<img src="' + w.thumb + '" alt="' + w.title + '" loading="lazy">' +
-            '</div>' +
-            '<div class="w-foot">' +
-              '<div class="w-title">' + w.title + '</div>' +
-              '<div class="w-btns">' +
-                '<button type="button" class="btn-s b-view">👁️ عرض</button>' +
-                '<a class="btn-s b-dl" href="' + w.full + '" download="Hamo-4K-' + w.id + '.jpg" target="_blank">⬇️ 4K</a>' +
-              '</div>' +
-            '</div>';
-
-          card.querySelector('.b-view').addEventListener('click', function () {
-            document.getElementById('modalImg').src = w.thumb;
-            document.getElementById('modalDlLink').href = w.full;
-            document.getElementById('previewModal').classList.add('open');
-          });
-          grid.appendChild(card);
-        });
-
-        var moreBtn = document.getElementById('loadMoreBtn');
-        moreBtn.style.display = shownCount >= filtered.length ? 'none' : 'inline-block';
-      }
-
-      document.getElementById('loadMoreBtn').addEventListener('click', function () {
-        shownCount += 24;
-        renderWalls();
-      });
-
-      var filterBtns = document.querySelectorAll('#wallFilters .f-pill');
-      filterBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          filterBtns.forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          curCat = btn.getAttribute('data-cat');
-          shownCount = 24;
-          renderWalls();
-        });
-      });
-
-      document.getElementById('closeModalBtn').addEventListener('click', function () {
-        document.getElementById('previewModal').classList.remove('open');
-      });
-      document.getElementById('previewModal').addEventListener('click', function (e) {
-        if (e.target.id === 'previewModal') {
-          document.getElementById('previewModal').classList.remove('open');
-        }
-      });
-
-      /* ================= 2. DECORATION ================= */
-      var gMap = { a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝒘',x:'𝖝',y:'𝖞',z:'𝖟',A:'𝕬',B:'𝕭',C:'𝕮',D:'𝕯',E:'𝕰',F:'𝕱',G:'𝕲',H:'𝕳',I:'𝕴',J:'𝕵',K:'𝕶',L:'𝕷',M:'𝕸',N:'𝕹',O:'𝕺',P:'𝕻',Q:'𝕼',R:'𝕽',S:'𝕾',T:'𝕿',U:'𝖀',V:'𝖁',W:'𝖂',X:'𝖃',Y:'𝖄',Z:'𝖅' };
-      var sMap = { a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻',s:'𝓼',t:'𝓽',u:'𝓾',v:'𝓿',w:'𝔀',x:'𝔁',y:'𝔂',z:'𝔃',A:'𝓐',B:'𝓑',C:'𝓒',D:'𝓓',E:'𝓔',F:'𝓕',G:'𝓖',H:'𝓗',I:'𝓘',J:'𝓙',K:'𝓚',L:'𝓛',M:'𝓜',N:'𝓝',O:'𝓞',P:'𝓟',Q:'𝓠',R:'𝓡',S:'𝓢',T:'𝓣',U:'𝓤',V:'𝓥',W:'𝓦',X:'𝓧',Y:'𝓨',Z:'𝓩' };
-
-      function mapChars(s, m) {
-        return s.split('').map(function (c) { return m[c] || c; }).join('');
-      }
-      function stretchArabic(s) {
-        var skip = ['ا','أ','إ','آ','د','ذ','ر','ز','و','ؤ','ة','ى','ء',' '];
-        return s.split('').map(function (c, idx) {
-          if (/[\u0621-\u064A]/.test(c) && skip.indexOf(c) === -1 && idx < s.length - 1 && /[\u0621-\u064A]/.test(s[idx + 1])) {
-            return c + 'ـ';
-          }
-          return c;
-        }).join('');
-      }
-
-      function renderDeco() {
-        var val = document.getElementById('nameInp').value.trim() || 'Hamo ⚡ حمو';
-        var styles = [
-          '꧁༒☬ ' + stretchArabic(val) + ' ☬༒꧂',
-          mapChars(val, gMap),
-          mapChars(val, sMap),
-          '⚡★彡[ ' + val + ' ]彡★⚡',
-          '♛『 ' + stretchArabic(val) + ' 』♛',
-          '父ツ ' + stretchArabic(val) + ' ツ父',
-          '▄︻デ' + val + '══━一',
-          '★·.·´¯`·.·★ ' + val + ' ★·.·´¯`·.·★',
-          'ʚĭɞೃ ' + val + ' ೃʚĭɞ',
-          '۞ ' + val + ' ۞'
-        ];
-        var box = document.getElementById('decoGrid');
-        box.innerHTML = '';
-        styles.forEach(function (st) {
-          var row = document.createElement('div');
-          row.className = 'row-card';
-          row.innerHTML = '<span style="font-weight:800; word-break:break-word;">' + st + '</span><button type="button" class="copy-btn">📋 نسخ</button>';
-          row.querySelector('button').addEventListener('click', function () { copyStr(st); });
-          box.appendChild(row);
-        });
-      }
-
-      document.getElementById('nameInp').addEventListener('input', renderDeco);
-      document.getElementById('randNameBtn').addEventListener('click', function () {
-        var list = ['Hamo', 'حمو الملك', 'Legend', 'الأسطورة', 'Shadow', 'فخامة'];
-        document.getElementById('nameInp').value = list[Math.floor(Math.random() * list.length)];
-        renderDeco();
-      });
-
-      /* ================= 3. BIO ================= */
-      var bios = [
-        'لا أُنافس أحداً.. أنا في سباقٍ مع نسختي القديمة فقط 👑🔥',
-        'هادئٌ كالليل، وواثقٌ كخطوات الملوك 🖤⚡',
-        '﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ ﴾ 🤍🌿',
-        'Dream big • Work hard • Stay humble ✨🚀',
-        'نختار الصمت أحياناً، ليس ضعفاً، بل لأن بعض الأشياء لا تستحق الكلام ☕🌙',
-        'لستُ الأفضل، لكنني أملك أسلوباً لا يُقلَّد 💎👑',
-        'اللهم اجعل القادم أجمل مما نتمنى 🤲✨',
-        'Focused on growth and peace of mind 🌊⚡'
-      ];
-      var bioBox = document.getElementById('bioGrid');
-      bios.forEach(function (b) {
-        var row = document.createElement('div');
-        row.className = 'row-card';
-        row.innerHTML = '<span>' + b + '</span><button type="button" class="copy-btn">📋 نسخ</button>';
-        row.querySelector('button').addEventListener('click', function () { copyStr(b); });
-        bioBox.appendChild(row);
-      });
-
-      /* ================= 4. QURAN ================= */
-      var reciters = [
-        { name: 'مشاري العفاسي', url: 'https://server8.mp3quran.net/afs/' },
-        { name: 'محمد صديق المنشاوي', url: 'https://server10.mp3quran.net/minsh/' },
-        { name: 'ياسر الدوسري', url: 'https://server11.mp3quran.net/yasser/' },
-        { name: 'عبدالباسط عبدالصمد', url: 'https://server7.mp3quran.net/basit/' }
-      ];
-      var surahs = [
-        { n: '001', t: 'الفاتحة' }, { n: '018', t: 'الكهف' }, { n: '036', t: 'يس' },
-        { n: '055', t: 'الرحمن' }, { n: '056', t: 'الواقعة' }, { n: '067', t: 'الملك' },
-        { n: '112', t: 'الإخلاص' }, { n: '113', t: 'الفلق' }, { n: '114', t: 'الناس' }
-      ];
-      var rIdx = 0, sIdx = 0;
-
-      function renderQuran(playNow) {
-        var rGrid = document.getElementById('recGrid');
-        rGrid.innerHTML = '';
-        reciters.forEach(function (r, idx) {
-          var div = document.createElement('div');
-          div.className = 'rec-item' + (idx === rIdx ? ' active' : '');
-          div.textContent = '🎙️ ' + r.name;
-          div.addEventListener('click', function () { rIdx = idx; renderQuran(true); });
-          rGrid.appendChild(div);
-        });
-
-        var sGrid = document.getElementById('surahGrid');
-        sGrid.innerHTML = '';
-        surahs.forEach(function (s, idx) {
-          var btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 's-chip' + (idx === sIdx ? ' active' : '');
-          btn.textContent = '📖 سورة ' + s.t;
-          btn.addEventListener('click', function () { sIdx = idx; renderQuran(true); });
-          sGrid.appendChild(btn);
-        });
-
-        var audio = document.getElementById('audioEl');
-        audio.src = reciters[rIdx].url + surahs[sIdx].n + '.mp3';
-        document.getElementById('nowTitle').textContent = '🎧 سورة ' + surahs[sIdx].t + ' — الشيخ ' + reciters[rIdx].name;
-        if (playNow) audio.play().catch(function () {});
-      }
-
-      /* ================= 5. TASBEEH ================= */
-      var adhkar = [
-        'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ 🌿✨',
-        'أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبُ إِلَيْهِ 🤲🤍',
-        'لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ 🌙💫',
-        'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ 🌸'
-      ];
-      var count = 0, dIdx = 0;
-
-      document.getElementById('incBtn').addEventListener('click', function () {
-        count++;
-        document.getElementById('countNum').textContent = count;
-      });
-      document.getElementById('rstBtn').addEventListener('click', function () {
-        count = 0;
-        document.getElementById('countNum').textContent = 0;
-      });
-      document.getElementById('nxtBtn').addEventListener('click', function () {
-        dIdx = (dIdx + 1) % adhkar.length;
-        document.getElementById('dhikrText').textContent = adhkar[dIdx];
-        count = 0;
-        document.getElementById('countNum').textContent = 0;
-      });
-
-      var adBox = document.getElementById('adhkarGrid');
-      adhkar.forEach(function (a) {
-        var row = document.createElement('div');
-        row.className = 'row-card';
-        row.innerHTML = '<span>' + a + '</span><button type="button" class="copy-btn">📋 نسخ</button>';
-        row.querySelector('button').addEventListener('click', function () { copyStr(a); });
-        adBox.appendChild(row);
-      });
-
-      /* ================= 6. QUREO ================= */
-      var qureoList = [
-        { tag: 'الشروط If / Else', title: 'حل أسئلة المقارنة والدرجات', desc: 'تأكد من علامة المقارنة (>= أو ==) وترتيب الشروط من الأكبر للأصغر.', code: 'if (score >= 50) {\n  console.log("Pass");\n} else {\n  console.log("Fail");\n}' },
-        { tag: 'التكرار Loops', title: 'حل أسئلة العدادات والتكرار', desc: 'حدد رقم البداية والنهاية ومقدار الزيادة i++ بدقة.', code: 'for (let i = 1; i <= 10; i++) {\n  console.log(i);\n}' },
-        { tag: 'المتغيرات Variables', title: 'تتبع قيمة المتغير', desc: 'احسب قيمة المتغير سطر بسطر من الأعلى للأسفل.', code: 'let total = 10;\ntotal += 5; // 15' },
-        { tag: 'الدوال Functions', title: 'استدعاء الدالة وإرجاع الناتج', desc: 'لا تنسَ كتابة return لإرجاع القيمة من داخل الدالة.', code: 'function add(a, b) {\n  return a + b;\n}' }
-      ];
-      var qBox = document.getElementById('qureoGrid');
-      qureoList.forEach(function (q) {
-        var col = document.createElement('div');
-        col.className = 'col
+/* INIT */
+renderWalls();renderDeco();renderQuran(false);
+</script>
+</body>
+</html>
