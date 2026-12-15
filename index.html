@@ -3,238 +3,235 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hamo ⚡ | خلفيات 4K • زخرفة • بايو • قرآن • أذكار • حل كوريو</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <title>Hamo ⚡ | 240 خلفية 4K • زخرفة • بايو • قرآن • أذكار • حل كوريو</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #070811;
-      --card: #121629;
-      --card-2: #181e38;
-      --border: rgba(255, 255, 255, 0.12);
-      --primary: #8b5cf6;
-      --secondary: #06b6d4;
-      --emerald: #10b981;
+      --bg: #060812;
+      --card: #11162b;
+      --card2: #18203d;
+      --border: rgba(255,255,255,0.12);
+      --p: #8b5cf6;
+      --s: #06b6d4;
+      --g: #10b981;
       --gold: #f59e0b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
+      --txt: #f8fafc;
+      --mut: #94a3b8;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Cairo', sans-serif;
       background: var(--bg);
-      color: var(--text);
+      color: var(--txt);
       min-height: 100vh;
       line-height: 1.6;
+    }
+    /* Radio Tabs Fallback (Works even without JS!) */
+    input[name="navtab"] { display: none; }
+    #t1:checked ~ main #sec-walls,
+    #t2:checked ~ main #sec-deco,
+    #t3:checked ~ main #sec-bio,
+    #t4:checked ~ main #sec-quran,
+    #t5:checked ~ main #sec-tasbeeh,
+    #t6:checked ~ main #sec-qureo { display: block; }
+
+    #t1:checked ~ header label[for="t1"],
+    #t2:checked ~ header label[for="t2"],
+    #t3:checked ~ header label[for="t3"],
+    #t4:checked ~ header label[for="t4"],
+    #t5:checked ~ header label[for="t5"],
+    #t6:checked ~ header label[for="t6"] {
+      background: linear-gradient(135deg, var(--p), #4f46e5);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 16px rgba(139,92,246,0.45);
     }
 
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(7, 8, 17, 0.94);
+      background: rgba(6,8,18,0.95);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       padding: 0.75rem 1rem;
     }
-
-    .wrap {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .top-row {
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    .top-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
       margin-bottom: 0.7rem;
+      gap: 0.5rem;
     }
-
-    .logo {
+    .brand {
       display: flex;
       align-items: center;
       gap: 0.55rem;
-      text-decoration: none;
-      color: #fff;
       font-family: 'Outfit', sans-serif;
-      font-size: 1.6rem;
+      font-size: 1.65rem;
       font-weight: 900;
+      color: #fff;
+      text-decoration: none;
     }
-
-    .logo-badge {
-      width: 40px;
-      height: 40px;
+    .brand-icon {
+      width: 40px; height: 40px;
       border-radius: 12px;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.25rem;
+      background: linear-gradient(135deg, var(--p), var(--s));
+      display: flex; align-items: center; justify-content: center;
     }
-
-    .wa-link {
-      background: #16a34a;
+    .wa-btn {
+      background: linear-gradient(135deg, #16a34a, #22c55e);
       color: #fff;
       text-decoration: none;
       padding: 0.48rem 0.9rem;
-      border-radius: 10px;
+      border-radius: 11px;
       font-weight: 800;
       font-size: 0.85rem;
       white-space: nowrap;
     }
-
-    .nav-row {
+    .nav-tabs {
       display: flex;
       gap: 0.45rem;
       overflow-x: auto;
       padding-bottom: 4px;
     }
-
-    .nav-btn {
+    .tab-lbl {
       background: var(--card);
       border: 1px solid var(--border);
-      color: var(--muted);
+      color: var(--mut);
       padding: 0.5rem 0.9rem;
       border-radius: 11px;
-      font-family: 'Cairo', sans-serif;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
+      user-select: none;
     }
-
-    .nav-btn.active {
-      background: linear-gradient(135deg, var(--primary), #4f46e5);
-      color: #fff;
-      border-color: transparent;
-    }
-
     .hero {
       text-align: center;
       padding: 1.5rem 1rem 1rem;
     }
-
     .hero h1 {
-      font-size: clamp(1.5rem, 4vw, 2.35rem);
+      font-size: clamp(1.5rem, 4vw, 2.4rem);
       font-weight: 900;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.35rem;
+      background: linear-gradient(90deg, #fff, #c4b5fd, #67e8f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
+    .hero p { color: var(--mut); font-size: 0.94rem; }
+    main { padding: 0.75rem 1rem 3.5rem; }
+    .panel { display: none; }
 
-    .hero p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    main {
-      padding: 0.75rem 1rem 3.5rem;
-    }
-
-    .tab-section {
-      display: none;
-    }
-
-    .tab-section.active {
-      display: block;
-    }
-
-    .filter-row {
+    /* Filters */
+    .filters {
       display: flex;
       gap: 0.45rem;
       flex-wrap: wrap;
       justify-content: center;
       margin-bottom: 1.2rem;
     }
-
-    .f-btn {
+    .f-pill {
       background: var(--card);
       border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 0.4rem 0.85rem;
+      color: var(--mut);
+      padding: 0.42rem 0.9rem;
       border-radius: 999px;
       font-family: 'Cairo', sans-serif;
       font-size: 0.84rem;
       font-weight: 700;
       cursor: pointer;
     }
-
-    .f-btn.active {
-      background: rgba(6, 182, 212, 0.22);
-      border-color: var(--secondary);
+    .f-pill.active {
+      background: rgba(6,182,212,0.22);
+      border-color: var(--s);
       color: #fff;
     }
 
-    /* Wallpapers */
+    /* Wallpapers Grid */
     .walls-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
       gap: 0.9rem;
     }
-
-    .wall-item {
+    .w-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
       overflow: hidden;
-    }
-
-    .wall-art {
-      width: 100%;
-      aspect-ratio: 9 / 16;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0.85rem;
-      color: #fff;
-      position: relative;
     }
-
-    .wall-tag {
-      align-self: flex-start;
-      background: rgba(0, 0, 0, 0.45);
-      padding: 0.2rem 0.55rem;
-      border-radius: 8px;
-      font-size: 0.72rem;
+    .w-img-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9/16;
+      background: #0d1224;
+      overflow: hidden;
+    }
+    .w-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .w-badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: rgba(0,0,0,0.65);
+      color: #38bdf8;
+      padding: 0.15rem 0.5rem;
+      border-radius: 7px;
+      font-size: 0.7rem;
       font-weight: 800;
     }
-
-    .wall-emoji {
-      font-size: 2.6rem;
-      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.5));
-    }
-
-    .wall-caption {
-      font-weight: 900;
-      font-size: 0.9rem;
-      text-align: center;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
-    }
-
-    .wall-actions {
+    .w-foot {
       padding: 0.65rem;
       display: flex;
-      gap: 0.4rem;
+      flex-direction: column;
+      gap: 0.45rem;
     }
-
-    .small-btn {
+    .w-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .w-btns { display: flex; gap: 0.4rem; }
+    .btn-s {
       flex: 1;
       border: none;
       border-radius: 9px;
-      padding: 0.45rem 0.3rem;
+      padding: 0.42rem 0.3rem;
       font-family: 'Cairo', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       cursor: pointer;
       color: #fff;
+      text-align: center;
+      text-decoration: none;
     }
+    .b-view { background: rgba(255,255,255,0.14); }
+    .b-dl { background: linear-gradient(135deg, var(--p), var(--s)); }
 
-    .btn-dark { background: rgba(255, 255, 255, 0.14); }
-    .btn-grad { background: linear-gradient(135deg, var(--primary), var(--secondary)); }
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+    .load-btn {
+      background: linear-gradient(135deg, var(--p), var(--s));
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.8rem;
+      border-radius: 14px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
 
     /* Cards & Inputs */
     .box {
@@ -242,34 +239,26 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 1.1rem;
-      margin-bottom: 1.1rem;
+      margin-bottom: 1rem;
     }
-
-    .input-flex {
-      display: flex;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-    }
-
+    .inp-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
     .inp {
       flex: 1;
       min-width: 210px;
-      background: #090b16;
-      border: 1px solid rgba(139, 92, 246, 0.5);
+      background: #080b18;
+      border: 1px solid rgba(139,92,246,0.5);
       border-radius: 12px;
       padding: 0.75rem 0.95rem;
       color: #fff;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.98rem;
+      font-size: 1rem;
     }
-
-    .grid-2 {
+    .grid-cards {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 0.85rem;
     }
-
-    .card-row {
+    .row-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 15px;
@@ -279,20 +268,18 @@
       justify-content: space-between;
       gap: 0.65rem;
     }
-
-    .card-col {
+    .col-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 1rem;
       display: flex;
       flex-direction: column;
-      gap: 0.65rem;
+      gap: 0.6rem;
     }
-
-    .copy-b {
-      background: rgba(139, 92, 246, 0.25);
-      border: 1px solid rgba(139, 92, 246, 0.45);
+    .copy-btn {
+      background: rgba(139,92,246,0.25);
+      border: 1px solid rgba(139,92,246,0.45);
       color: #fff;
       padding: 0.4rem 0.75rem;
       border-radius: 9px;
@@ -302,40 +289,35 @@
       cursor: pointer;
       white-space: nowrap;
     }
-
-    .copy-b:hover { background: var(--primary); }
+    .copy-btn:hover { background: var(--p); }
 
     /* Quran */
     .rec-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
       gap: 0.7rem;
       margin-bottom: 1rem;
     }
-
-    .rec-card {
+    .rec-item {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 0.8rem;
+      padding: 0.85rem;
       cursor: pointer;
       font-weight: 800;
     }
-
-    .rec-card.active {
-      border-color: var(--emerald);
-      background: rgba(16, 185, 129, 0.16);
+    .rec-item.active {
+      border-color: var(--g);
+      background: rgba(16,185,129,0.18);
     }
-
     .surah-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
       gap: 0.6rem;
       margin-top: 0.9rem;
     }
-
-    .s-btn {
-      background: var(--card-2);
+    .s-chip {
+      background: var(--card2);
       border: 1px solid var(--border);
       color: #fff;
       padding: 0.65rem 0.75rem;
@@ -346,38 +328,31 @@
       cursor: pointer;
       text-align: right;
     }
-
-    .s-btn.active {
-      background: var(--emerald);
+    .s-chip.active {
+      background: var(--g);
       color: #042f2e;
       border-color: transparent;
     }
-
-    audio {
-      width: 100%;
-      margin-top: 0.65rem;
-    }
+    audio { width: 100%; margin-top: 0.65rem; }
 
     /* Tasbeeh */
     .t-box {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 1.35rem;
+      padding: 1.4rem;
       text-align: center;
       margin-bottom: 1rem;
     }
-
     .t-num {
       font-family: 'Outfit', sans-serif;
-      font-size: 3.2rem;
+      font-size: 3.3rem;
       font-weight: 900;
       color: #6ee7b7;
       margin: 0.4rem 0;
     }
-
-    .t-main-btn {
-      background: linear-gradient(135deg, var(--emerald), var(--secondary));
+    .t-btn {
+      background: linear-gradient(135deg, var(--g), var(--s));
       color: #042f2e;
       border: none;
       padding: 0.8rem 1.8rem;
@@ -390,9 +365,9 @@
     }
 
     /* Qureo */
-    .qureo-badge {
+    .q-badge {
       display: inline-block;
-      background: rgba(245, 158, 11, 0.18);
+      background: rgba(245,158,11,0.18);
       color: #fcd34d;
       padding: 0.2rem 0.65rem;
       border-radius: 8px;
@@ -400,10 +375,8 @@
       font-weight: 800;
       width: fit-content;
     }
-
-    code {
-      display: block;
-      background: #070913;
+    pre {
+      background: #070914;
       border: 1px solid var(--border);
       padding: 0.65rem;
       border-radius: 10px;
@@ -420,327 +393,448 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.85);
+      background: rgba(0,0,0,0.88);
       align-items: center;
       justify-content: center;
       z-index: 999;
       padding: 1rem;
     }
-
     .modal.open { display: flex; }
-
-    .modal-card {
+    .modal-box {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 22px;
       padding: 1rem;
       width: 100%;
-      max-width: 320px;
+      max-width: 330px;
       text-align: center;
     }
-
-    .modal-preview {
+    .modal-box img {
       width: 100%;
-      aspect-ratio: 9 / 16;
+      aspect-ratio: 9/16;
+      object-fit: cover;
       border-radius: 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1.2rem;
-      color: #fff;
-      margin-bottom: 0.85rem;
+      margin-bottom: 0.8rem;
     }
 
     .toast {
       position: fixed;
-      bottom: 18px;
+      bottom: 20px;
       left: 50%;
       transform: translateX(-50%);
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      background: linear-gradient(135deg, var(--p), var(--s));
       color: #fff;
-      padding: 0.55rem 1.2rem;
+      padding: 0.6rem 1.3rem;
       border-radius: 999px;
       font-weight: 800;
       font-size: 0.86rem;
       z-index: 2000;
       display: none;
     }
-
     .toast.show { display: block; }
 
     footer {
       text-align: center;
       padding: 1.5rem 1rem;
       border-top: 1px solid var(--border);
-      color: var(--muted);
+      color: var(--mut);
       font-size: 0.88rem;
     }
   </style>
 </head>
 <body>
 
+  <!-- Radio controls for 100% reliable tab switching -->
+  <input type="radio" name="navtab" id="t1" checked>
+  <input type="radio" name="navtab" id="t2">
+  <input type="radio" name="navtab" id="t3">
+  <input type="radio" name="navtab" id="t4">
+  <input type="radio" name="navtab" id="t5">
+  <input type="radio" name="navtab" id="t6">
+
   <header>
     <div class="wrap">
-      <div class="top-row">
-        <a href="#top" class="logo" onclick="showTab('wallsTab', document.querySelector('.nav-btn'))">
-          <span class="logo-badge">⚡</span>
+      <div class="top-bar">
+        <a href="#top" class="brand">
+          <span class="brand-icon">⚡</span>
           <span>Hamo</span>
         </a>
-        <a class="wa-link" href="https://wa.me/201096275050?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AD%D9%85%D9%88%20%E2%9A%A1" target="_blank">
+        <a class="wa-btn" href="https://wa.me/201096275050?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AD%D9%85%D9%88%20%E2%9A%A1" target="_blank">
           📱 واتساب 01096275050
         </a>
       </div>
 
-      <div class="nav-row" id="mainNav">
-        <button type="button" class="nav-btn active" onclick="showTab('wallsTab', this)">🖼️ خلفيات 4K (18)</button>
-        <button type="button" class="nav-btn" onclick="showTab('decoTab', this)">✨ زخرفة الأسماء</button>
-        <button type="button" class="nav-btn" onclick="showTab('bioTab', this)">💬 عبارات بايو</button>
-        <button type="button" class="nav-btn" onclick="showTab('quranTab', this)">🕌 القرآن الكريم</button>
-        <button type="button" class="nav-btn" onclick="showTab('tasbeehTab', this)">📿 أذكار وسبحة</button>
-        <button type="button" class="nav-btn" onclick="showTab('qureoTab', this)">🎓 حل منصة كوريو</button>
+      <div class="nav-tabs">
+        <label for="t1" class="tab-lbl">🖼️ خلفيات 4K (240)</label>
+        <label for="t2" class="tab-lbl">✨ زخرفة الأسماء</label>
+        <label for="t3" class="tab-lbl">💬 عبارات بايو</label>
+        <label for="t4" class="tab-lbl">🕌 القرآن الكريم</label>
+        <label for="t5" class="tab-lbl">📿 أذكار وسبحة</label>
+        <label for="t6" class="tab-lbl">🎓 حل منصة كوريو</label>
       </div>
     </div>
   </header>
 
   <section class="hero wrap">
-    <h1>موقع Hamo المتكامل 🔥</h1>
-    <p>خلفيات للموبايل • زخرفة أسماء • عبارات بايو • قرآن كريم • سبحة وأذكار • حلول وأفكار منصة كوريو 🚀</p>
+    <h1>منصة Hamo الشاملة ⚡</h1>
+    <p>240 خلفية 4K للموبايل • زخرفة أسماء • عبارات بايو • قرآن كريم • سبحة إلكترونية • حل منصة كوريو 🚀</p>
   </section>
 
   <main class="wrap">
 
-    <!-- 1. WALLPAPERS -->
-    <section id="wallsTab" class="tab-section active">
-      <div class="filter-row">
-        <button type="button" class="f-btn active" onclick="filterW('all', this)">🔥 الكل</button>
-        <button type="button" class="f-btn" onclick="filterW('neon', this)">🌈 نيون</button>
-        <button type="button" class="f-btn" onclick="filterW('space', this)">🌌 فضاء</button>
-        <button type="button" class="f-btn" onclick="filterW('dark', this)">🖤 داكن</button>
-        <button type="button" class="f-btn" onclick="filterW('vibe', this)">✨ رايق</button>
+    <!-- 1. WALLPAPERS (240) -->
+    <section id="sec-walls" class="panel">
+      <div class="filters" id="wallFilters">
+        <button type="button" class="f-pill active" data-cat="all">🔥 الكل (240)</button>
+        <button type="button" class="f-pill" data-cat="neon">🌈 نيون (40)</button>
+        <button type="button" class="f-pill" data-cat="space">🌌 فضاء (40)</button>
+        <button type="button" class="f-pill" data-cat="dark">🖤 داكن (40)</button>
+        <button type="button" class="f-pill" data-cat="nature">🏔️ طبيعة (40)</button>
+        <button type="button" class="f-pill" data-cat="cars">🏎️ سيارات (40)</button>
+        <button type="button" class="f-pill" data-cat="art">🎨 فني (40)</button>
       </div>
-      <div class="walls-grid" id="wallsContainer"></div>
+      <div class="walls-grid" id="wallsGrid"></div>
+      <div class="load-more-wrap">
+        <button type="button" class="load-btn" id="loadMoreBtn">⬇️ عرض المزيد من خلفيات 4K</button>
+      </div>
     </section>
 
     <!-- 2. DECORATION -->
-    <section id="decoTab" class="tab-section">
+    <section id="sec-deco" class="panel">
       <div class="box">
-        <div class="input-flex">
-          <input type="text" id="nameField" class="inp" placeholder="اكتب اسمك بالعربي أو الإنجليزي... (مثال: Hamo أو حمو)" oninput="drawDeco()" />
-          <button type="button" class="copy-b" style="padding:0.7rem 1rem;" onclick="pickRandomName()">🎲 اسم عشوائي</button>
+        <div class="inp-row">
+          <input type="text" id="nameInp" class="inp" placeholder="✍️ اكتب اسمك بالعربي أو الإنجليزي... (مثال: Hamo أو حمو)" />
+          <button type="button" class="copy-btn" id="randNameBtn" style="padding:0.75rem 1rem;">🎲 اسم عشوائي</button>
         </div>
       </div>
-      <div class="grid-2" id="decoContainer"></div>
+      <div class="grid-cards" id="decoGrid"></div>
     </section>
 
     <!-- 3. BIO -->
-    <section id="bioTab" class="tab-section">
-      <div class="grid-2" id="bioContainer"></div>
+    <section id="sec-bio" class="panel">
+      <div class="grid-cards" id="bioGrid"></div>
     </section>
 
     <!-- 4. QURAN -->
-    <section id="quranTab" class="tab-section">
-      <div class="rec-grid" id="recContainer"></div>
+    <section id="sec-quran" class="panel">
+      <div class="rec-grid" id="recGrid"></div>
       <div class="box">
-        <h3 id="trackTitle">🎧 اختر سورة للاستماع</h3>
-        <audio id="qPlayer" controls preload="none"></audio>
-        <div class="surah-grid" id="surahContainer"></div>
+        <h3 id="nowTitle">🎧 سورة الفاتحة — الشيخ مشاري العفاسي</h3>
+        <audio id="audioEl" controls preload="none"></audio>
+        <div class="surah-grid" id="surahGrid"></div>
       </div>
     </section>
 
     <!-- 5. TASBEEH -->
-    <section id="tasbeehTab" class="tab-section">
+    <section id="sec-tasbeeh" class="panel">
       <div class="t-box">
-        <div id="curDhikr" style="font-size:1.25rem; font-weight:900;">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
-        <div class="t-num" id="tCounter">0</div>
-        <button type="button" class="t-main-btn" onclick="incCounter()">📿 سبّح (+1)</button>
-        <button type="button" class="copy-b" style="padding:0.7rem 0.95rem;" onclick="zeroCounter()">🔄 تصفير</button>
-        <button type="button" class="copy-b" style="padding:0.7rem 0.95rem;" onclick="switchDhikr()">✨ ذكر آخر</button>
+        <div id="dhikrText" style="font-size:1.3rem; font-weight:900;">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ 🌿</div>
+        <div class="t-num" id="countNum">0</div>
+        <button type="button" class="t-btn" id="incBtn">📿 سبّح (+1)</button>
+        <button type="button" class="copy-btn" id="rstBtn" style="padding:0.7rem 1rem;">🔄 تصفير</button>
+        <button type="button" class="copy-btn" id="nxtBtn" style="padding:0.7rem 1rem;">✨ ذكر آخر</button>
       </div>
-      <div class="grid-2" id="adhkarContainer"></div>
+      <div class="grid-cards" id="adhkarGrid"></div>
     </section>
 
     <!-- 6. QUREO -->
-    <section id="qureoTab" class="tab-section">
+    <section id="sec-qureo" class="panel">
       <div class="box">
-        <h3 style="margin-bottom:0.4rem;">🎓 قسم حل وشرح تمارين منصة كوريو (Qureo)</h3>
-        <p style="color:var(--muted); font-size:0.92rem; margin-bottom:0.8rem;">
-          هنا هتلاقي مفاتيح الحل السريعة، قواعد التفكير البرمجي، وأكواد جاهزة لأشهر أنماط أسئلة كوريو، ولو وقف معاك سؤال معين ابعتهولي مباشرة على واتساب وهحلهولك فوراً 👇
+        <h3 style="margin-bottom:0.4rem;">🎓 حل وشرح منصة كوريو (Qureo)</h3>
+        <p style="color:var(--mut); font-size:0.92rem; margin-bottom:0.8rem;">
+          أهم القواعد والأكواد الجاهزة لحل أسئلة البرمجة على منصة كوريو، ولو وقف معاك أي سؤال ابعتهولي على واتساب فوراً 👇
         </p>
-        <a class="wa-link" href="https://wa.me/201096275050?text=%D9%85%D8%B9%D8%A7%D9%8A%D8%A7%20%D8%B3%D8%A4%D8%A7%D9%84%20%D9%81%D9%8A%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%83%D9%88%D8%B1%D9%8A%D9%88%20%F0%9F%8E%93" target="_blank">
+        <a class="wa-btn" href="https://wa.me/201096275050?text=%D9%85%D8%B9%D8%A7%D9%8A%D8%A7%20%D8%B3%D8%A4%D8%A7%D9%84%20%D9%81%D9%8A%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%83%D9%88%D8%B1%D9%8A%D9%88%20%F0%9F%8E%93" target="_blank">
           📩 ابعت سؤال كوريو على واتساب
         </a>
       </div>
-      <div class="grid-2" id="qureoContainer"></div>
+      <div class="grid-cards" id="qureoGrid"></div>
     </section>
 
   </main>
 
   <!-- Preview Modal -->
-  <div class="modal" id="wModal" onclick="closeWModal()">
-    <div class="modal-card" onclick="event.stopPropagation()">
-      <div class="modal-preview" id="mPreview">
-        <span class="wall-tag">4K HAMO</span>
-        <div id="mEmoji" style="font-size:3.5rem;">⚡</div>
-        <div id="mTitle" style="font-size:1.15rem; font-weight:900;">خلفية</div>
-      </div>
+  <div class="modal" id="previewModal">
+    <div class="modal-box">
+      <img id="modalImg" src="" alt="4K Wallpaper" />
       <div style="display:flex; gap:0.5rem;">
-        <button type="button" class="small-btn btn-dark" onclick="closeWModal()">إغلاق</button>
-        <button type="button" class="small-btn btn-grad" id="mDownloadBtn">⬇️ حفظ صورة 4K</button>
+        <button type="button" class="btn-s b-view" id="closeModalBtn">❌ إغلاق</button>
+        <a class="btn-s b-dl" id="modalDlLink" href="#" download="Hamo-4K.jpg" target="_blank">⬇️ تحميل 4K</a>
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toastBox">✅ تم النسخ!</div>
+  <div class="toast" id="toastMsg">✅ تم النسخ بنجاح!</div>
 
   <footer>
-    Hamo ⚡ | للتواصل: <strong>01096275050</strong> 📱
+    منصة <strong>Hamo</strong> ⚡ | للتواصل المباشر: <strong>01096275050</strong> 📱
   </footer>
 
   <script>
-    function showTab(tabId, btn) {
-      var sections = document.querySelectorAll('.tab-section');
-      for (var i = 0; i < sections.length; i++) {
-        sections[i].classList.remove('active');
+    (function () {
+      function showToast(txt) {
+        var el = document.getElementById('toastMsg');
+        el.textContent = txt;
+        el.classList.add('show');
+        setTimeout(function () { el.classList.remove('show'); }, 2200);
       }
-      var btns = document.querySelectorAll('.nav-btn');
-      for (var j = 0; j < btns.length; j++) {
-        btns[j].classList.remove('active');
+
+      function copyStr(str) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(str).then(function () {
+            showToast('📋 تم النسخ بنجاح!');
+          }).catch(function () { fallbackCopy(str); });
+        } else {
+          fallbackCopy(str);
+        }
       }
-      var target = document.getElementById(tabId);
-      if (target) target.classList.add('active');
-      if (btn) btn.classList.add('active');
-    }
 
-    function notify(msg) {
-      var box = document.getElementById('toastBox');
-      box.textContent = msg;
-      box.classList.add('show');
-      setTimeout(function () {
-        box.classList.remove('show');
-      }, 2200);
-    }
+      function fallbackCopy(str) {
+        var t = document.createElement('textarea');
+        t.value = str;
+        document.body.appendChild(t);
+        t.select();
+        try { document.execCommand('copy'); showToast('📋 تم النسخ بنجاح!'); } catch (e) {}
+        document.body.removeChild(t);
+      }
 
-    function copyText(txt) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(function () {
-          notify('📋 تم النسخ بنجاح!');
-        }).catch(function () {
-          fallbackCopy(txt);
+      /* ================= 1. 240 WALLPAPERS ================= */
+      var categories = [
+        { key: 'neon', label: 'نيون سايبر', emoji: '🌈' },
+        { key: 'space', label: 'مجرة وفضاء', emoji: '🌌' },
+        { key: 'dark', label: 'فخامة داكنة', emoji: '🖤' },
+        { key: 'nature', label: 'طبيعة ساحرة', emoji: '🏔️' },
+        { key: 'cars', label: 'سيارات وسرعة', emoji: '🏎️' },
+        { key: 'art', label: 'فن تجريدي', emoji: '🎨' }
+      ];
+
+      var allWalls = [];
+      for (var i = 1; i <= 240; i++) {
+        var cObj = categories[(i - 1) % categories.length];
+        var seed = 100 + i;
+        allWalls.push({
+          id: i,
+          cat: cObj.key,
+          title: cObj.emoji + ' ' + cObj.label + ' #' + i,
+          thumb: 'https://picsum.photos/seed/hamo' + seed + '/540/960',
+          full: 'https://picsum.photos/seed/hamo' + seed + '/1440/2560'
         });
-      } else {
-        fallbackCopy(txt);
       }
-    }
 
-    function fallbackCopy(txt) {
-      var ta = document.createElement('textarea');
-      ta.value = txt;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand('copy'); notify('📋 تم النسخ بنجاح!'); } catch (e) {}
-      document.body.removeChild(ta);
-    }
+      var curCat = 'all';
+      var shownCount = 24;
 
-    /* ================= 1. WALLPAPERS ================= */
-    var wallsData = [
-      { title: 'برق النيون', cat: 'neon', emoji: '⚡', bg: 'linear-gradient(135deg,#3b0764,#7e22ce,#06b6d4)' },
-      { title: 'سايبر بانك', cat: 'neon', emoji: '🌈', bg: 'linear-gradient(135deg,#090d16,#ec4899,#8b5cf6)' },
-      { title: 'ليزر الليل', cat: 'neon', emoji: '🔮', bg: 'linear-gradient(135deg,#1e1b4b,#4f46e5,#22d3ee)' },
-      { title: 'موجة أزرق', cat: 'neon', emoji: '💎', bg: 'linear-gradient(135deg,#042f2e,#0284c7,#38bdf8)' },
-      { title: 'مجرة النجوم', cat: 'space', emoji: '🌌', bg: 'linear-gradient(135deg,#050816,#1e1b4b,#9333ea)' },
-      { title: 'كوكب زحل', cat: 'space', emoji: '🪐', bg: 'linear-gradient(135deg,#090d16,#312e81,#f59e0b)' },
-      { title: 'شهاب السماء', cat: 'space', emoji: '🌠', bg: 'linear-gradient(135deg,#020617,#0f172a,#6366f1)' },
-      { title: 'أفق الفضاء', cat: 'space', emoji: '🚀', bg: 'linear-gradient(135deg,#0c0a09,#4c1d95,#ec4899)' },
-      { title: 'أسود ملكي', cat: 'dark', emoji: '👑', bg: 'linear-gradient(135deg,#050505,#18181b,#3f3f46)' },
-      { title: 'ظل ذهبي', cat: 'dark', emoji: '🖤', bg: 'linear-gradient(135deg,#090704,#292524,#d97706)' },
-      { title: 'لهب داكن', cat: 'dark', emoji: '🔥', bg: 'linear-gradient(135deg,#0c0404,#450a0a,#dc2626)' },
-      { title: 'فولاذ بارد', cat: 'dark', emoji: '⚔️', bg: 'linear-gradient(135deg,#060a12,#1e293b,#64748b)' },
-      { title: 'غروب هادئ', cat: 'vibe', emoji: '🌅', bg: 'linear-gradient(135deg,#4c1d95,#e11d48,#fb923c)' },
-      { title: 'بحر الفجر', cat: 'vibe', emoji: '🌊', bg: 'linear-gradient(135deg,#0f766e,#0284c7,#fde047)' },
-      { title: 'قهوة ومزاج', cat: 'vibe', emoji: '☕', bg: 'linear-gradient(135deg,#27150c,#78350f,#d97706)' },
-      { title: 'شفق وردي', cat: 'vibe', emoji: '🌸', bg: 'linear-gradient(135deg,#4a044e,#be185d,#fda4af)' },
-      { title: 'طاقة حمو', cat: 'neon', emoji: '🔥', bg: 'linear-gradient(135deg,#172554,#7c3aed,#10b981)' },
-      { title: 'سكون الليل', cat: 'dark', emoji: '🌙', bg: 'linear-gradient(135deg,#030712,#111827,#4338ca)' }
-    ];
+      function renderWalls() {
+        var filtered = curCat === 'all' ? allWalls : allWalls.filter(function (w) { return w.cat === curCat; });
+        var slice = filtered.slice(0, shownCount);
+        var grid = document.getElementById('wallsGrid');
+        grid.innerHTML = '';
 
-    var activeWallObj = wallsData[0];
+        slice.forEach(function (w) {
+          var card = document.createElement('div');
+          card.className = 'w-card';
+          card.innerHTML =
+            '<div class="w-img-box">' +
+              '<span class="w-badge">4K UHD</span>' +
+              '<img src="' + w.thumb + '" alt="' + w.title + '" loading="lazy">' +
+            '</div>' +
+            '<div class="w-foot">' +
+              '<div class="w-title">' + w.title + '</div>' +
+              '<div class="w-btns">' +
+                '<button type="button" class="btn-s b-view">👁️ عرض</button>' +
+                '<a class="btn-s b-dl" href="' + w.full + '" download="Hamo-4K-' + w.id + '.jpg" target="_blank">⬇️ 4K</a>' +
+              '</div>' +
+            '</div>';
 
-    function renderWalls(cat) {
-      var list = (cat === 'all') ? wallsData : wallsData.filter(function (w) { return w.cat === cat; });
-      var html = '';
-      for (var i = 0; i < list.length; i++) {
-        var w = list[i];
-        var realIndex = wallsData.indexOf(w);
-        html += '<div class="wall-item">' +
-          '<div class="wall-art" style="background:' + w.bg + ';">' +
-            '<span class="wall-tag">4K</span>' +
-            '<span class="wall-emoji">' + w.emoji + '</span>' +
-            '<span class="wall-caption">' + w.title + '</span>' +
-          '</div>' +
-          '<div class="wall-actions">' +
-            '<button type="button" class="small-btn btn-dark" onclick="openWallModal(' + realIndex + ')">👁️ عرض</button>' +
-            '<button type="button" class="small-btn btn-grad" onclick="downloadCanvasWall(' + realIndex + ')">⬇️ حفظ</button>' +
-          '</div>' +
-        '</div>';
+          card.querySelector('.b-view').addEventListener('click', function () {
+            document.getElementById('modalImg').src = w.thumb;
+            document.getElementById('modalDlLink').href = w.full;
+            document.getElementById('previewModal').classList.add('open');
+          });
+          grid.appendChild(card);
+        });
+
+        var moreBtn = document.getElementById('loadMoreBtn');
+        moreBtn.style.display = shownCount >= filtered.length ? 'none' : 'inline-block';
       }
-      document.getElementById('wallsContainer').innerHTML = html;
-    }
 
-    function filterW(cat, btn) {
-      var fs = document.querySelectorAll('.f-btn');
-      for (var i = 0; i < fs.length; i++) fs[i].classList.remove('active');
-      if (btn) btn.classList.add('active');
-      renderWalls(cat);
-    }
+      document.getElementById('loadMoreBtn').addEventListener('click', function () {
+        shownCount += 24;
+        renderWalls();
+      });
 
-    function openWallModal(idx) {
-      var w = wallsData[idx];
-      activeWallObj = w;
-      var mp = document.getElementById('mPreview');
-      mp.style.background = w.bg;
-      document.getElementById('mEmoji').textContent = w.emoji;
-      document.getElementById('mTitle').textContent = w.title;
-      document.getElementById('mDownloadBtn').onclick = function () { downloadCanvasWall(idx); };
-      document.getElementById('wModal').classList.add('open');
-    }
+      var filterBtns = document.querySelectorAll('#wallFilters .f-pill');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          curCat = btn.getAttribute('data-cat');
+          shownCount = 24;
+          renderWalls();
+        });
+      });
 
-    function closeWModal() {
-      document.getElementById('wModal').classList.remove('open');
-    }
+      document.getElementById('closeModalBtn').addEventListener('click', function () {
+        document.getElementById('previewModal').classList.remove('open');
+      });
+      document.getElementById('previewModal').addEventListener('click', function (e) {
+        if (e.target.id === 'previewModal') {
+          document.getElementById('previewModal').classList.remove('open');
+        }
+      });
 
-    function downloadCanvasWall(idx) {
-      var w = wallsData[idx];
-      var c = document.createElement('canvas');
-      c.width = 1080;
-      c.height = 1920;
-      var ctx = c.getContext('2d');
-      var g = ctx.createLinearGradient(0, 0, 1080, 1920);
-      g.addColorStop(0, '#1e1b4b');
-      g.addColorStop(0.5, '#7c3aed');
-      g.addColorStop(1, '#06b6d4');
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, 1080, 1920);
+      /* ================= 2. DECORATION ================= */
+      var gMap = { a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝒘',x:'𝖝',y:'𝖞',z:'𝖟',A:'𝕬',B:'𝕭',C:'𝕮',D:'𝕯',E:'𝕰',F:'𝕱',G:'𝕲',H:'𝕳',I:'𝕴',J:'𝕵',K:'𝕶',L:'𝕷',M:'𝕸',N:'𝕹',O:'𝕺',P:'𝕻',Q:'𝕼',R:'𝕽',S:'𝕾',T:'𝕿',U:'𝖀',V:'𝖁',W:'𝖂',X:'𝖃',Y:'𝖄',Z:'𝖅' };
+      var sMap = { a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻',s:'𝓼',t:'𝓽',u:'𝓾',v:'𝓿',w:'𝔀',x:'𝔁',y:'𝔂',z:'𝔃',A:'𝓐',B:'𝓑',C:'𝓒',D:'𝓓',E:'𝓔',F:'𝓕',G:'𝓖',H:'𝓗',I:'𝓘',J:'𝓙',K:'𝓚',L:'𝓛',M:'𝓜',N:'𝓝',O:'𝓞',P:'𝓟',Q:'𝓠',R:'𝓡',S:'𝓢',T:'𝓣',U:'𝓤',V:'𝓥',W:'𝓦',X:'𝓧',Y:'𝓨',Z:'𝓩' };
 
-      ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 180px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(w.emoji, 540, 880);
+      function mapChars(s, m) {
+        return s.split('').map(function (c) { return m[c] || c; }).join('');
+      }
+      function stretchArabic(s) {
+        var skip = ['ا','أ','إ','آ','د','ذ','ر','ز','و','ؤ','ة','ى','ء',' '];
+        return s.split('').map(function (c, idx) {
+          if (/[\u0621-\u064A]/.test(c) && skip.indexOf(c) === -1 && idx < s.length - 1 && /[\u0621-\u064A]/.test(s[idx + 1])) {
+            return c + 'ـ';
+          }
+          return c;
+        }).join('');
+      }
 
-      ctx.font = 'bold 64px sans-serif';
-      ctx.fillText(w.title, 540, 1060);
+      function renderDeco() {
+        var val = document.getElementById('nameInp').value.trim() || 'Hamo ⚡ حمو';
+        var styles = [
+          '꧁༒☬ ' + stretchArabic(val) + ' ☬༒꧂',
+          mapChars(val, gMap),
+          mapChars(val, sMap),
+          '⚡★彡[ ' + val + ' ]彡★⚡',
+          '♛『 ' + stretchArabic(val) + ' 』♛',
+          '父ツ ' + stretchArabic(val) + ' ツ父',
+          '▄︻デ' + val + '══━一',
+          '★·.·´¯`·.·★ ' + val + ' ★·.·´¯`·.·★',
+          'ʚĭɞೃ ' + val + ' ೃʚĭɞ',
+          '۞ ' + val + ' ۞'
+        ];
+        var box = document.getElementById('decoGrid');
+        box.innerHTML = '';
+        styles.forEach(function (st) {
+          var row = document.createElement('div');
+          row.className = 'row-card';
+          row.innerHTML = '<span style="font-weight:800; word-break:break-word;">' + st + '</span><button type="button" class="copy-btn">📋 نسخ</button>';
+          row.querySelector('button').addEventListener('click', function () { copyStr(st); });
+          box.appendChild(row);
+        });
+      }
 
-      ctx.font = 'bold 34px sans-serif';
-      ctx.fillStyle = 'rgba(255,255,255,0.75)';
-      ctx.fillText('HAMO 4K WALLPAPER', 540, 1820);
+      document.getElementById('nameInp').addEventListener('input', renderDeco);
+      document.getElementById('randNameBtn').addEventListener('click', function () {
+        var list = ['Hamo', 'حمو الملك', 'Legend', 'الأسطورة', 'Shadow', 'فخامة'];
+        document.getElementById('nameInp').value = list[Math.floor(Math.random() * list.length)];
+        renderDeco();
+      });
 
-      var link = document.createElement('a');
-      link.download = 'Hamo-' + w.title + '.png';
-      link.href = c.toDataURL('image/png');
-      link.click();
-      notify('⬇️ تم حفظ الخلفية!');
-    }
+      /* ================= 3. BIO ================= */
+      var bios = [
+        'لا أُنافس أحداً.. أنا في سباقٍ مع نسختي القديمة فقط 👑🔥',
+        'هادئٌ كالليل، وواثقٌ كخطوات الملوك 🖤⚡',
+        '﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ ﴾ 🤍🌿',
+        'Dream big • Work hard • Stay humble ✨🚀',
+        'نختار الصمت أحياناً، ليس ضعفاً، بل لأن بعض الأشياء لا تستحق الكلام ☕🌙',
+        'لستُ الأفضل، لكنني أملك أسلوباً لا يُقلَّد 💎👑',
+        'اللهم اجعل القادم أجمل مما نتمنى 🤲✨',
+        'Focused on growth and peace of mind 🌊⚡'
+      ];
+      var bioBox = document.getElementById('bioGrid');
+      bios.forEach(function (b) {
+        var row = document.createElement('div');
+        row.className = 'row-card';
+        row.innerHTML = '<span>' + b + '</span><button type="button" class="copy-btn">📋 نسخ</button>';
+        row.querySelector('button').addEventListener('click', function () { copyStr(b); });
+        bioBox.appendChild(row);
+      });
 
-    /* ================= 2. DECORATION ================= */
-    var mGothic = { a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝒘',x:'𝖝',y:'𝖞',z:'𝖟',A:'𝕬',B:'𝕭',C:'𝕮',D:'𝕯',E:'𝕰',F:'𝕱',G:'𝕲',H:'𝕳',I:'𝕴',J:'𝕵',K:'𝕶',L:'𝕷',M:'𝕸',N:'𝕹',O:'𝕺',P:'𝕻',Q:'𝕼',R:'𝕽',S:'𝕾',T:'𝕿',U:'𝖀',V:'𝖁',W:'𝖂',X:'𝖃',Y:'𝖄',Z:'𝖅' };
-    var mScript = { a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻
+      /* ================= 4. QURAN ================= */
+      var reciters = [
+        { name: 'مشاري العفاسي', url: 'https://server8.mp3quran.net/afs/' },
+        { name: 'محمد صديق المنشاوي', url: 'https://server10.mp3quran.net/minsh/' },
+        { name: 'ياسر الدوسري', url: 'https://server11.mp3quran.net/yasser/' },
+        { name: 'عبدالباسط عبدالصمد', url: 'https://server7.mp3quran.net/basit/' }
+      ];
+      var surahs = [
+        { n: '001', t: 'الفاتحة' }, { n: '018', t: 'الكهف' }, { n: '036', t: 'يس' },
+        { n: '055', t: 'الرحمن' }, { n: '056', t: 'الواقعة' }, { n: '067', t: 'الملك' },
+        { n: '112', t: 'الإخلاص' }, { n: '113', t: 'الفلق' }, { n: '114', t: 'الناس' }
+      ];
+      var rIdx = 0, sIdx = 0;
+
+      function renderQuran(playNow) {
+        var rGrid = document.getElementById('recGrid');
+        rGrid.innerHTML = '';
+        reciters.forEach(function (r, idx) {
+          var div = document.createElement('div');
+          div.className = 'rec-item' + (idx === rIdx ? ' active' : '');
+          div.textContent = '🎙️ ' + r.name;
+          div.addEventListener('click', function () { rIdx = idx; renderQuran(true); });
+          rGrid.appendChild(div);
+        });
+
+        var sGrid = document.getElementById('surahGrid');
+        sGrid.innerHTML = '';
+        surahs.forEach(function (s, idx) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 's-chip' + (idx === sIdx ? ' active' : '');
+          btn.textContent = '📖 سورة ' + s.t;
+          btn.addEventListener('click', function () { sIdx = idx; renderQuran(true); });
+          sGrid.appendChild(btn);
+        });
+
+        var audio = document.getElementById('audioEl');
+        audio.src = reciters[rIdx].url + surahs[sIdx].n + '.mp3';
+        document.getElementById('nowTitle').textContent = '🎧 سورة ' + surahs[sIdx].t + ' — الشيخ ' + reciters[rIdx].name;
+        if (playNow) audio.play().catch(function () {});
+      }
+
+      /* ================= 5. TASBEEH ================= */
+      var adhkar = [
+        'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ 🌿✨',
+        'أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبُ إِلَيْهِ 🤲🤍',
+        'لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ 🌙💫',
+        'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ 🌸'
+      ];
+      var count = 0, dIdx = 0;
+
+      document.getElementById('incBtn').addEventListener('click', function () {
+        count++;
+        document.getElementById('countNum').textContent = count;
+      });
+      document.getElementById('rstBtn').addEventListener('click', function () {
+        count = 0;
+        document.getElementById('countNum').textContent = 0;
+      });
+      document.getElementById('nxtBtn').addEventListener('click', function () {
+        dIdx = (dIdx + 1) % adhkar.length;
+        document.getElementById('dhikrText').textContent = adhkar[dIdx];
+        count = 0;
+        document.getElementById('countNum').textContent = 0;
+      });
+
+      var adBox = document.getElementById('adhkarGrid');
+      adhkar.forEach(function (a) {
+        var row = document.createElement('div');
+        row.className = 'row-card';
+        row.innerHTML = '<span>' + a + '</span><button type="button" class="copy-btn">📋 نسخ</button>';
+        row.querySelector('button').addEventListener('click', function () { copyStr(a); });
+        adBox.appendChild(row);
+      });
+
+      /* ================= 6. QUREO ================= */
+      var qureoList = [
+        { tag: 'الشروط If / Else', title: 'حل أسئلة المقارنة والدرجات', desc: 'تأكد من علامة المقارنة (>= أو ==) وترتيب الشروط من الأكبر للأصغر.', code: 'if (score >= 50) {\n  console.log("Pass");\n} else {\n  console.log("Fail");\n}' },
+        { tag: 'التكرار Loops', title: 'حل أسئلة العدادات والتكرار', desc: 'حدد رقم البداية والنهاية ومقدار الزيادة i++ بدقة.', code: 'for (let i = 1; i <= 10; i++) {\n  console.log(i);\n}' },
+        { tag: 'المتغيرات Variables', title: 'تتبع قيمة المتغير', desc: 'احسب قيمة المتغير سطر بسطر من الأعلى للأسفل.', code: 'let total = 10;\ntotal += 5; // 15' },
+        { tag: 'الدوال Functions', title: 'استدعاء الدالة وإرجاع الناتج', desc: 'لا تنسَ كتابة return لإرجاع القيمة من داخل الدالة.', code: 'function add(a, b) {\n  return a + b;\n}' }
+      ];
+      var qBox = document.getElementById('qureoGrid');
+      qureoList.forEach(function (q) {
+        var col = document.createElement('div');
+        col.className = 'col
