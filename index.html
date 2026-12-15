@@ -1,253 +1,945 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAMO ELKAREF 👑💥 - الشهداء</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,sans-serif}
-body{background:#08080f;color:#fff;padding-bottom:120px;overflow-x:hidden}
-.top{background:linear-gradient(135deg,#ff0055,#7c3aed,#ff9900,#FFD700);background-size:300% 300%;animation:grad 6s infinite;text-align:center;padding:32px 15px 26px;border-radius:0 0 35px 35px}
-@keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-.top h1{font-size:50px;line-height:1;text-shadow:0 0 25px rgba(255,215,0,.9)}
-.top p{margin-top:12px;font-size:16px;line-height:1.9;font-weight:800}
-.pill{background:#fff;color:#ff0055;padding:9px 18px;border-radius:50px;display:inline-block;margin-top:12px;font-weight:900}
-.vip-badge{background:#FFD700;color:#000;padding:6px 14px;border-radius:20px;font-weight:900;font-size:13px;display:inline-block;margin-top:8px}
-.card{background:#15151f;margin:14px;border-radius:26px;overflow:hidden;border:1px solid #2a2a3a}
-.card img{width:100%;height:165px;object-fit:cover}
-.card-body{padding:17px}.card-body h3{font-size:22px;margin-bottom:8px}.card-body p{color:#aaa;line-height:1.9;font-size:14.5px}
-.btn{display:block;text-align:center;padding:14px;border-radius:50px;font-weight:900;margin:8px 0;text-decoration:none;font-size:16px;border:0;cursor:pointer;color:#fff}
-.btn-pink{background:#ff0055}.btn-green{background:#25D366}.btn-yellow{background:#FFD700;color:#000}.btn-black{background:#000;border:1px solid #444}.btn-white{background:#fff;color:#111}.btn-blue{background:#0095ff}.btn-purple{background:#7c3aed}.btn-orange{background:#ff6b00}.btn-red{background:#e11d48}
-iframe{width:100%;border-radius:16px;margin-top:10px;aspect-ratio:16/9;border:0}
-input,select{width:100%;padding:13px;border-radius:14px;border:2px solid #333;background:#1a1a26;color:#fff;margin:8px 0;font-size:16px;outline:none}
-input::placeholder{color:#777}input:focus{border-color:#ff0055}
-.ayah{background:#1a1a26;border:1px solid #333;padding:12px;border-radius:14px;margin-bottom:8px;line-height:2.1;font-size:19px}.ayah b{color:#FFD700}
-.zekr{background:#1a1a26;border:1px solid #333;padding:14px;border-radius:16px;margin-bottom:10px;line-height:2.1;color:#ddd}.zekr b{color:#FFD700;display:block}.zekr span{font-size:12px;background:#FFD700;color:#000;padding:3px 9px;border-radius:20px}
-.prayer-row{display:flex;justify-content:space-between;background:#1a1a26;border:1px solid #333;padding:12px 14px;border-radius:14px;margin-bottom:8px;font-weight:900}.prayer-row span:last-child{color:#FFD700}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px}
-.item{background:#1a1a26;border:1px solid #333;border-radius:14px;padding:12px 4px;text-align:center;cursor:pointer}.item:hover{background:#ff0055}.item b{display:block;color:#FFD700}.item span{font-size:11px;color:#888}
-.nav{position:fixed;bottom:10px;left:8px;right:8px;background:#0f0f18;display:flex;gap:4px;padding:7px;border-radius:50px;z-index:999;overflow-x:auto;border:1px solid #333}
-.nav button{flex:1;min-width:56px;padding:10px 2px;border-radius:30px;border:0;background:transparent;color:#fff;font-weight:900;font-size:11px;cursor:pointer;white-space:nowrap}.nav button.active{background:#FFD700;color:#000}
-.bot{background:linear-gradient(135deg,#FFD700,#ff0055);color:#fff;border-radius:24px;padding:20px;margin:13px;text-align:center}
-.download-box{background:#111;border-radius:20px;padding:16px;margin:13px;text-align:center;border:1px solid #333}.download-box h3{color:#FFD700}
-.counter{display:inline-block;background:#FFD700;color:#000;padding:5px 12px;border-radius:20px;font-weight:900}
-.chat-box{height:280px;overflow-y:auto;background:#0f0f18;border:1px solid #333;border-radius:14px;padding:10px}
-.chat-msg{background:#1a1a26;padding:10px 12px;border-radius:14px;margin-bottom:8px;line-height:1.7}.chat-msg.me{background:#ff0055}
-.xo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.xo-grid button{height:70px;font-size:30px;font-weight:900;border-radius:14px;border:1px solid #333;background:#1a1a26;color:#fff;cursor:pointer}
-.mem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem-grid button{height:55px;font-size:22px;border-radius:12px;border:1px solid #333;background:#1a1a26;color:#fff;cursor:pointer}
-.book-row,.cmd-row{display:flex;justify-content:space-between;align-items:center;background:#1a1a26;border:1px solid #333;padding:11px;border-radius:14px;margin-bottom:8px;gap:8px}
-.book-row b{font-size:14px}.cmd-row b{color:#FFD700}.cmd-row span{font-size:12px;color:#aaa}
-.section-title{text-align:center;margin:18px 10px 4px;font-size:22px;font-weight:900}.section-title span{color:#FFD700}
-.ai-header{background:linear-gradient(135deg,#ff0055,#7c3aed);padding:18px;border-radius:18px;text-align:center;margin-bottom:10px}
-.vip-card{background:#111;border:2px solid #FFD700;border-radius:24px;padding:20px;margin:13px;text-align:center;box-shadow:0 0 25px rgba(255,215,0,.3)}.vip-card h3{color:#FFD700}
-.wheel{width:170px;height:170px;border-radius:50%;background:conic-gradient(#ff0055 0 60deg,#FFD700 60deg 120deg,#0095ff 120deg 180deg,#25D366 180deg 240deg,#7c3aed 240deg 300deg,#ff9900 300deg 360deg);margin:14px auto;display:flex;align-items:center;justify-content:center;transition:transform 3s cubic-bezier(.1,.8,.2,1);border:6px solid #fff}.wheel span{background:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}
-.leader-row{display:flex;justify-content:space-between;align-items:center;background:#1a1a26;border:1px solid #333;padding:11px;border-radius:14px;margin-bottom:8px}.leader-row .rank{width:34px;height:34px;border-radius:50%;background:#FFD700;color:#000;display:flex;align-items:center;justify-content:center;font-weight:900}
-.quote-box{background:#1a1a26;border:2px dashed #ff0055;padding:16px;border-radius:16px;text-align:center;line-height:2;font-weight:700}
-.timer-big{font-size:48px;font-weight:900;text-align:center;color:#FFD700}
-.calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.calc-grid button{padding:15px;font-size:18px;font-weight:900;border-radius:14px;border:1px solid #333;background:#1a1a26;color:#fff;cursor:pointer}.calc-grid button.op{background:#ff0055}
-.poll-bar{height:20px;border-radius:20px;background:#222;overflow:hidden;margin:6px 0 10px}.poll-bar div{height:100%}
-.music-bar{position:fixed;top:0;left:0;right:0;background:#111;border-bottom:2px solid #FFD700;padding:8px 12px;display:flex;align-items:center;gap:8px;z-index:9999;font-size:13px;font-weight:900}
-.music-bar button{border:0;padding:8px 14px;border-radius:50px;font-weight:900;cursor:pointer;background:#FFD700}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamo ✨ | خلفيات 4K • زخرفة • بايو • قرآن كريم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07080f;
+      --bg-card: rgba(20, 23, 38, 0.72);
+      --border-glass: rgba(255, 255, 255, 0.09);
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.45);
+      --secondary: #06b6d4;
+      --accent: #f43f5e;
+      --gold: #f59e0b;
+      --emerald: #10b981;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.18), transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(6, 182, 212, 0.15), transparent 35%),
+        radial-gradient(circle at 50% 85%, rgba(244, 63, 94, 0.12), transparent 40%);
+      background-attachment: fixed;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #07080f; }
+    ::-webkit-scrollbar-thumb { background: #262b45; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(7, 8, 15, 0.8);
+      border-bottom: 1px solid var(--border-glass);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    .brand-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 900;
+      background: linear-gradient(to right, #fff, #c4b5fd, #67e8f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+
+    .nav-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-glass);
+      color: var(--text-muted);
+      padding: 0.55rem 1rem;
+      border-radius: 12px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.09);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    .nav-btn.active {
+      background: linear-gradient(135deg, var(--primary), #6366f1);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 18px var(--primary-glow);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1100px;
+      margin: 2rem auto 1.5rem;
+      padding: 0 1.25rem;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(139, 92, 246, 0.14);
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      color: #ddd6fe;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 0.65rem;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1200px;
+      margin: 0 auto 4rem;
+      padding: 0 1.25rem;
+    }
+
+    .section-panel {
+      display: none;
+      animation: fadeUp 0.35s ease;
+    }
+
+    .section-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 1.75rem;
+    }
+
+    .pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      color: var(--text-muted);
+      padding: 0.45rem 1.05rem;
+      border-radius: 999px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .pill:hover, .pill.active {
+      background: rgba(6, 182, 212, 0.18);
+      border-color: var(--secondary);
+      color: #fff;
+    }
+
+    /* ================= 1. WALLPAPERS 4K ================= */
+    .wallpapers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .wall-card {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border-glass);
+      background: #111424;
+      cursor: pointer;
+      group: wall;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .wall-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    .wall-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .wall-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .wall-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(7, 8, 15, 0.75);
+      backdrop-filter: blur(8px);
+      padding: 0.2rem 0.65rem;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .wall-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(7, 8, 15, 0.92) 0%, transparent 55%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1rem;
+    }
+
+    .wall-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 0.55rem;
+    }
+
+    .wall-actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn-sm {
+      flex: 1;
+      padding: 0.45rem 0.6rem;
+      border-radius: 10px;
+      border: none;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      transition: 0.2s;
+    }
+
+    .btn-preview {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-preview:hover { background: rgba(255, 255, 255, 0.24); }
+
+    .btn-dl {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+    }
+
+    .btn-dl:hover { opacity: 0.9; }
+
+    /* ================= 2. DECORATION ================= */
+    .deco-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 24px;
+      padding: 1.5rem;
+      margin-bottom: 1.75rem;
+      backdrop-filter: blur(14px);
+    }
+
+    .deco-input-wrap {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .deco-input {
+      flex: 1;
+      min-width: 240px;
+      background: rgba(7, 8, 15, 0.75);
+      border: 1px solid rgba(139, 92, 246, 0.4);
+      border-radius: 14px;
+      padding: 0.9rem 1.2rem;
+      color: #fff;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.05rem;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    .deco-input:focus {
+      border-color: var(--secondary);
+      box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.2);
+    }
+
+    .deco-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+
+    .deco-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 16px;
+      padding: 1rem 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      transition: 0.2s;
+    }
+
+    .deco-card:hover {
+      border-color: rgba(139, 92, 246, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .deco-text {
+      font-size: 1.05rem;
+      font-weight: 700;
+      word-break: break-word;
+      color: #f1f5f9;
+    }
+
+    .deco-tag {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* ================= 3. BIO PHRASES ================= */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 18px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: 0.25s;
+    }
+
+    .bio-card:hover {
+      border-color: rgba(244, 63, 94, 0.45);
+      transform: translateY(-3px);
+    }
+
+    .bio-content {
+      font-size: 1.02rem;
+      line-height: 1.75;
+      white-space: pre-line;
+      color: #f8fafc;
+    }
+
+    .bio-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border-glass);
+      padding-top: 0.75rem;
+    }
+
+    .bio-cat {
+      font-size: 0.78rem;
+      color: #fda4af;
+      background: rgba(244, 63, 94, 0.14);
+      padding: 0.2rem 0.65rem;
+      border-radius: 8px;
+    }
+
+    /* ================= 4. QURAN PLAYER ================= */
+    .quran-wrapper {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .reciters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .reciter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 18px;
+      padding: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    .reciter-card:hover {
+      border-color: rgba(16, 185, 129, 0.5);
+    }
+
+    .reciter-card.active {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(6, 182, 212, 0.15));
+      border-color: var(--emerald);
+      box-shadow: 0 0 22px rgba(16, 185, 129, 0.22);
+    }
+
+    .reciter-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 15px;
+      background: rgba(16, 185, 129, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .player-card {
+      background: linear-gradient(145deg, rgba(16, 24, 39, 0.9), rgba(11, 15, 28, 0.95));
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 24px;
+      padding: 1.5rem;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    }
+
+    .now-playing {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .surahs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.25rem;
+    }
+
+    .surah-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 0.85rem 1rem;
+      color: #fff;
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: 0.2s;
+    }
+
+    .surah-btn:hover {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: var(--emerald);
+    }
+
+    .surah-btn.playing {
+      background: var(--emerald);
+      color: #042f2e;
+      border-color: transparent;
+    }
+
+    audio {
+      width: 100%;
+      height: 44px;
+      border-radius: 12px;
+      margin-top: 0.5rem;
+    }
+
+    /* Copy Button */
+    .copy-btn {
+      background: rgba(139, 92, 246, 0.18);
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      color: #ddd6fe;
+      padding: 0.42rem 0.85rem;
+      border-radius: 10px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.2s;
+    }
+
+    .copy-btn:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Modal Phone Preview */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 4, 10, 0.85);
+      backdrop-filter: blur(12px);
+      z-index: 999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .phone-frame {
+      width: 295px;
+      aspect-ratio: 9 / 18.5;
+      border-radius: 38px;
+      border: 6px solid #1e243b;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+      background: #000;
+    }
+
+    .phone-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lockscreen-ui {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.35), transparent 40%, rgba(0,0,0,0.65));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 2rem 1rem 1.25rem;
+      color: #fff;
+    }
+
+    .lock-time {
+      font-family: 'Outfit', sans-serif;
+      font-size: 3.4rem;
+      font-weight: 700;
+      line-height: 1;
+      text-shadow: 0 4px 16px rgba(0,0,0,0.45);
+    }
+
+    .lock-date {
+      font-size: 0.88rem;
+      opacity: 0.9;
+      margin-top: 0.3rem;
+    }
+
+    .modal-controls {
+      display: flex;
+      gap: 0.65rem;
+      width: 100%;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.45);
+      z-index: 1200;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      border-top: 1px solid var(--border-glass);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
 
-<!-- ===== على بالي بتشتغل لوحدها - بالاسم ده بالظبط ===== -->
-<audio id="bgMusic" src="Albumaty.Com_ramy_sbri_aly_baly.mp3" autoplay loop preload="auto"></audio>
-<div class="music-bar"><span>🎶 ❤️ على بالي - رامي صبري شغالة لوحدها</span><button onclick="toggleMusic()" id="musicBtn">⏸️ وقف</button></div>
-<div style="height:44px"></div>
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-icon">⚡</div>
+        <span class="brand-name">Hamo</span>
+      </a>
 
-<div class="top">
-<h1>👑 HAMO<br>ELKAREF 🔥💥</h1>
-<p>💻 برمجة • 📖 قرآن • 🕌 أذكار • 🎮 ألعاب<br>🎵 أغاني • 📚 كتب ثانوي • 💬 شات • 🤖 HAMO AI<br>👑 VIP • 🎁 عجلة الحظ • 🛡️ واتساب</p>
-<span class="pill">✨ ❤️ على بالي لو عدت علينا سنين ✨</span><br><span class="vip-badge">👑 📍 الشهداء - المنوفية ❤️ أجدع ناس 🇪🇬</span>
-</div>
+      <nav class="nav-tabs">
+        <button class="nav-btn active" onclick="switchTab('wallpapers', this)">🖼️ خلفيات 4K</button>
+        <button class="nav-btn" onclick="switchTab('decoration', this)">✨ زخرفة الأسماء</button>
+        <button class="nav-btn" onclick="switchTab('bio', this)">💬 عبارات بايو</button>
+        <button class="nav-btn" onclick="switchTab('quran', this)">🕌 القرآن الكريم</button>
+      </nav>
+    </div>
+  </header>
 
-<div class="vip-card"><h3>👑✨ قسم VIP - حمو الكارف 💎</h3><p style="color:#ddd">🎉 انت دلوقتي في الموقع الرسمي للملك 👑<br>❤️ من الشهداء - المنوفية، لكل الدنيا 🌍<br>🔥 كل حاجة هنا معمولة ليك انت يا نجم 😎</p><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز ابقى VIP يا حمو 👑">👑💎 ابقى VIP دلوقتي ✨</a></div>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-badge">🚀 منصة Hamo المتكاملة للموبايل والسوشيال ميديا</div>
+    <h1>كل اللي محتاجه لموبايلك وحساباتك في مكان واحد ✨</h1>
+    <p>حمل أجمل خلفيات 4K، زخرف اسمك باحترافية، انسخ أفخم عبارات البايو، واستمع للقرآن الكريم بصوت كبار القراء 🎧📱</p>
+  </section>
 
-<div class="card"><div class="card-body"><h3>💬✨ حكمة اليوم - من حمو ليك ❤️</h3><div class="quote-box" id="quoteBox">جاري التحميل... ✨</div><button class="btn btn-pink" onclick="newQuote()">💬✨ حكمة جديدة 🔥</button></div></div>
+  <!-- Main -->
+  <main>
 
-<div class="card"><div class="card-body">
-<h3>🎵🔥 أغنية الموقع - على بالي ❤️🎧</h3>
-<p>الأغنية شغالة لوحدها فوق، لو وقفت دوس شغل، من غير يوتيوب ومن غير أي دوسة.</p>
-<div style="background:#111;border:2px solid #FFD700;border-radius:16px;padding:16px;text-align:center">
-<h3 style="font-size:20px">❤️ على بالي لو عدت علينا سنين 🎶</h3>
-<p style="color:#FFD700">يا واحشني طولت في غيابك فين 😎💥</p>
-<button class="btn btn-yellow" onclick="playMusic()">▶️ ❤️ شغل على بالي</button>
-<button class="btn btn-black" onclick="pauseMusic()">⏸️ وقف الأغنية</button>
-</div>
-<button class="btn btn-pink" onclick="openSong('الولا حمو راح الولا حمو جه حمو المرشدي')">▶️ 🔥 شغل الولا حمو جه 🎶</button>
-<button class="btn btn-purple" onclick="openSong('طب دا كلام يا طيري حمو المرشدي')">▶️ 😂 شغل طب دا كلام يا طيري 🐦</button>
-<button class="btn btn-blue" onclick="openSong('مروان بابلو غابة')">▶️ 🌲 شغل غابة - مروان بابلو 🔥</button>
-<button class="btn btn-green" onclick="openSong('مروان بابلو الجميزة')">▶️ 💥 شغل الجميزة - مروان بابلو 🎶</button>
-</div></div>
+    <!-- ================= TAB 1: WALLPAPERS ================= -->
+    <section id="wallpapers" class="section-panel active">
+      <div class="filter-bar">
+        <button class="pill active" onclick="filterWalls('all', this)">🔥 الكل</button>
+        <button class="pill" onclick="filterWalls('amoled', this)">🖤 داكنة AMOLED</button>
+        <button class="pill" onclick="filterWalls('neon', this)">🌈 نيون وسايبر</button>
+        <button class="pill" onclick="filterWalls('nature', this)">🌌 طبيعة وفضاء</button>
+        <button class="pill" onclick="filterWalls('cars', this)">🏎️ سيارات وفخامة</button>
+      </div>
+      <div class="wallpapers-grid" id="wallpapersGrid"></div>
+    </section>
 
-<div style="padding:0 13px"><a class="btn btn-green" href="https://wa.me/201096275050?text=سلامو عليكو يا حمو 🔥">💬📱 واتساب 01096275050 ✨</a><a class="btn btn-black" href="tel:01096275050">📞 اتصل بيا 01096275050 🔥</a></div>
+    <!-- ================= TAB 2: DECORATION ================= -->
+    <section id="decoration" class="section-panel">
+      <div class="deco-box">
+        <div class="deco-input-wrap">
+          <input type="text" id="nameInput" class="deco-input" placeholder="✍️ اكتب اسمك بالعربي أو الإنجليزي هنا... (مثال: Hamo أو حمو)" oninput="renderDecorations()" />
+          <button class="copy-btn" style="padding: 0.85rem 1.25rem; font-size: 0.95rem;" onclick="setSampleName()">🎲 اسم عشوائي</button>
+        </div>
+      </div>
+      <div class="deco-grid" id="decoGrid"></div>
+    </section>
 
-<div id="code">
-<h2 class="section-title">💻✨ <span>كورسات برمجة</span> - ابقى مبرمج زي حمو 😎🔥</h2>
-<div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"><div class="card-body"><h3>🐍✨ بايثون من الصفر 😍🔥</h3><p>🎮 ألعاب وبوتات وذكاء اصطناعي، شرح سهل بالعامية المصرية 😎</p><iframe src="https://www.youtube.com/embed/mvZHDpCHphk" allowfullscreen></iframe><a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس بايثون 🔥">💖 احجز بايثون 🐍</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=900&q=80"><div class="card-body"><h3>💛✨ جافا سكريبت - اعمل موقع زي ده 😎🌐</h3><p>هتعمل موقعك بنفسك بعد الكورس ده 🔥</p><iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احجز كورس جافا ✨">✨ احجز JS 💛</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=80"><div class="card-body"><h3>🤖✨ ذكاء اصطناعي 🔥🧠</h3><p>اعمل صور وبوتات بالذكاء الاصطناعي 🤖</p><iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe><a class="btn btn-purple" href="https://wa.me/201096275050?text=عايز احجز كورس ذكاء اصطناعي 🤖">🤖 احجز AI 🔥</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=900&q=80"><div class="card-body"><h3>🌐✨ HTML + CSS 🎨</h3><p>لو لسه أول مرة تعمل موقع، ابدأ من هنا 😍</p><a class="btn btn-blue" href="https://www.youtube.com/results?search_query=تعلم+HTML+CSS+من+الصفر+بالعربي">🎥 شوف الشرح مجاني ✨</a></div></div>
-</div>
+    <!-- ================= TAB 3: BIO PHRASES ================= -->
+    <section id="bio" class="section-panel">
+      <div class="filter-bar">
+        <button class="pill active" onclick="filterBio('all', this)">✨ الكل</button>
+        <button class="pill" onclick="filterBio('luxury', this)">👑 فخامة وثقة</button>
+        <button class="pill" onclick="filterBio('islamic', this)">🤲 دينية وهادئة</button>
+        <button class="pill" onclick="filterBio('english', this)">🌍 English Bio</button>
+        <button class="pill" onclick="filterBio('mood', this)">💫 عميقة ومزاج</button>
+      </div>
+      <div class="bio-grid" id="bioGrid"></div>
+    </section>
 
-<div id="quran" style="display:none">
-<h2 class="section-title">📖✨ <span>القرآن الكريم</span> - 114 سورة 🕌❤️</h2>
-<div class="card"><div class="card-body"><h3>📖🎧 القرآن كله - دور وشغل ✨</h3><input id="searchInput" placeholder="🔍 دور... يس، الكهف، الفاتحة" oninput="filterSurahs()"><div style="text-align:center"><button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('عم')">جزء عم 🌸</button><button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('تبارك')">تبارك ✨</button><button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('all')">الكل 📖</button><button class="btn btn-white" style="display:inline-block;padding:8px 14px" onclick="showJuz('fav')">❤️ المفضلة</button></div><select id="sheikhSelect"><option value="ar.alafasy">مشاري العفاسي 🎧</option><option value="ar.ahmedajamy">أحمد العجمي 🎧</option><option value="ar.azizalili">عبد الباسط 🎧</option><option value="ar.husary">الحصري 🎧</option><option value="ar.mahermuaiqly">ماهر المعيقلي 🎧</option><option value="ar.minshawi">المنشاوي 🎧</option></select></div></div>
-<div class="card"><div class="card-body"><h3 id="surahTitle">دوس على أي سورة من تحت 👇😍</h3><audio id="player" controls style="width:100%"></audio><div id="ayahs"></div></div></div>
-<div class="card"><div class="card-body"><h3>📚 كل السور</h3></div><div class="grid" id="surahGrid"></div></div>
-</div>
+    <!-- ================= TAB 4: QURAN ================= -->
+    <section id="quran" class="section-panel">
+      <div class="quran-wrapper">
+        <!-- Reciters -->
+        <div>
+          <h3 style="margin-bottom: 0.85rem; font-size: 1.15rem;">🎙️ اختر القارئ المفضل:</h3>
+          <div class="reciters-grid" id="recitersGrid"></div>
+        </div>
 
-<div id="azkar" style="display:none">
-<h2 class="section-title">🕌✨ <span>أذكارك</span> - حصنك اليومي ❤️🤲</h2>
-<div class="card"><div class="card-body" style="text-align:center"><h3>🌅🕌 أذكار الصباح والمساء ✨</h3><button class="btn btn-yellow" onclick="showAzkar('sabah')">🌅 أذكار الصباح ✨</button><button class="btn btn-black" onclick="showAzkar('masaa')">🌙 أذكار المساء 🌌</button><button class="btn btn-pink" onclick="showAzkar('nom')">😴 أذكار النوم 💤</button><button class="btn btn-blue" onclick="showAzkar('salah')">🕌 بعد الصلاة ✨</button><button class="btn btn-purple" onclick="showAzkar('istighfar')">🤲 استغفار ❤️</button></div></div>
-<div class="card"><div class="card-body"><h3 id="azkarTitle">اختار فوق 👆✨</h3><div id="azkarList"></div><p style="text-align:center">📿 العداد: <span class="counter" id="tasbehCount">0</span></p><button class="btn btn-green" onclick="tasbeh()">📿 سبحان الله ✨</button><button class="btn btn-white" onclick="resetTasbeh()">🔄 تصفير</button></div></div>
-</div>
+        <!-- Audio Player & Surahs -->
+        <div class="player-card">
+          <div class="now-playing">
+            <div>
+              <span style="font-size: 0.82rem; color: #6ee7b7;">🎧 جاري التشغيل الآن</span>
+              <h2 id="currentSurahTitle" style="font-size: 1.35rem; margin-top: 2px;">سورة الفاتحة - الشيخ مشاري راشد العفاسي</h2>
+            </div>
+            <span style="background: rgba(16,185,129,0.18); color: #6ee7b7; padding: 0.35rem 0.85rem; border-radius: 10px; font-size: 0.85rem; font-weight: 700;">MP3 جودة عالية 🕌</span>
+          </div>
 
-<div id="salah" style="display:none">
-<h2 class="section-title">⏰🕌 <span>مواعيد الصلاة</span> - الشهداء 📍❤️</h2>
-<div class="card"><div class="card-body"><h3>🕌 مواعيد الصلاة - الشهداء - المنوفية 📍</h3><p id="dateNow">جاري التحميل... ⏳</p><div id="prayerTimes"></div><button class="btn btn-blue" onclick="loadPrayer()">🔄 حدث المواعيد ✨</button></div></div>
-</div>
+          <audio id="quranAudio" controls preload="none"></audio>
 
-<div id="download" style="display:none">
-<h2 class="section-title">📥✨ <span>تنزيل</span> فيديوهات وأغاني 🔥🎵</h2>
-<div class="download-box"><h3>📥🔥 تنزيل فيديوهات وأغاني 🎶</h3><p>📱 تيك توك بدون علامة 💧❌<br>🎵 يوتيوب MP3 و MP4 🎬</p></div>
-<div class="card"><div class="card-body"><h3>🔗 الصق اللينك هنا 👇✨</h3><input id="dlLink" placeholder="الصق اللينك هنا... 📋"><button class="btn btn-black" onclick="openDownloader('tiktok')">📱 تنزيل تيك توك ✨</button><button class="btn btn-pink" onclick="openDownloader('youtube')">▶️ تنزيل يوتيوب MP4 🎬</button><button class="btn btn-yellow" onclick="openDownloader('mp3')">🎵 تنزيل MP3 🎧</button></div></div>
-</div>
+          <h4 style="margin-top: 1.35rem; color: var(--text-muted); font-size: 0.95rem;">📖 اختر السورة للاستماع:</h4>
+          <div class="surahs-grid" id="surahsGrid"></div>
+        </div>
+      </div>
+    </section>
 
-<div id="bot" style="display:none">
-<div class="bot"><h2>🤖✨ بوت حمو ELKAREF 🔥</h2><p>💬 بيرد تلقائي • 📖 قرآن • 😂 ستيكرات • ⏰ شغال 24 ساعة ✨</p></div>
-<div class="card"><div class="card-body"><h3>⚡ عايز تنصب البوت؟ 😎🔥</h3><a class="btn btn-green" href="https://wa.me/201096275050?text=عايز انصب بوت حمو ELKAREF 🔥">📥 نصب البوت من هنا 💬✨</a></div></div>
-<div class="card"><div class="card-body"><h3>📋✨ أوامر البوت 🔥</h3><div id="commandsList"></div></div></div>
-</div>
+  </main>
 
-<div id="whatsapp" style="display:none">
-<h2 class="section-title">🛡️✨ <span>حماية واتساب</span> - رجع رقمك 🔥📱</h2>
-<div class="card"><div class="card-body"><h3>📩 لو رقمك اتعمله بان 😢</h3><p>1 - افتح واتساب ودوس "طلب مراجعة" 📝<br>2 - اكتب: "مرحبا، تم حظر رقمي بالخطأ" ❤️<br>3 - استنى 24 ساعة ⏰</p><a class="btn btn-green" href="mailto:support@whatsapp.com?subject=طلب مراجعة حظر رقمي">📩 ابعت للدعم الرسمي ✨</a></div></div>
-<div class="card"><div class="card-body"><h3>🔒 احمي رقمك ✨</h3><p>✅ شغل التحقق بخطوتين 🔐<br>✅ متستخدمش نسخ معدلة ❌<br>✅ متبعتش رسايل كتير لناس مش مسجلاك 🚫</p></div></div>
-</div>
+  <!-- Modal Phone Preview -->
+  <div class="modal" id="previewModal" onclick="closePreview(event)">
+    <div class="phone-frame" onclick="event.stopPropagation()">
+      <img id="modalImg" src="" alt="Wallpaper Preview" />
+      <div class="lockscreen-ui">
+        <div style="text-align: center;">
+          <div class="lock-time">09:41</div>
+          <div class="lock-date">الثلاثاء، 15 ديسمبر ✨</div>
+        </div>
+        <div class="modal-controls">
+          <button class="btn-sm btn-preview" onclick="closePreview()">❌ إغلاق</button>
+          <button class="btn-sm btn-dl" id="modalDlBtn">⬇️ تحميل 4K</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<div id="chat" style="display:none">
-<h2 class="section-title">💬✨ <span>شات حمو</span> 🔥😎</h2>
-<div class="card"><div class="card-body"><h3>💬 شات حمو 🔥</h3><div class="chat-box" id="chatBox"><div class="chat-msg">أهلا يا نجم 😎🔥 اكتب سلام أو قرآن أو نكتة ✨</div></div><input id="chatInput" placeholder="اكتب رسالتك... 💬" onkeypress="if(event.key==='Enter') sendChat()"><button class="btn btn-pink" onclick="sendChat()">📩 ابعت ✨</button></div></div>
-</div>
+  <!-- Toast -->
+  <div class="toast" id="toast">✅ تم النسخ بنجاح!</div>
 
-<div id="ai" style="display:none">
-<h2 class="section-title">🤖✨ <span>HAMO ELKAREF AI</span> 🔥🧠</h2>
-<div class="card"><div class="card-body"><div class="ai-header"><h3>🤖 HAMO ELKAREF AI ✨</h3><p>اسألني أي حاجة يا وحش 😎<br>💻 برمجة • 📚 مذاكرة • 📖 قرآن • 😂 نكت</p></div><div class="chat-box" id="aiBox" style="height:340px"><div class="chat-msg">🤖 <b>HAMO ELKAREF AI:</b><br>أهلا يا نجم 🔥 أنا من صنع حمو الكارف من الشهداء ❤️<br>اسألني: بايثون، فيزياء، نكتة، مين حمو؟ ✨</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"><button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px;color:#111" onclick="askAI('اشرحلي بايثون')">🐍 بايثون</button><button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px;color:#111" onclick="askAI('قولي نكتة')">😂 نكتة</button><button class="btn btn-white" style="display:inline-block;padding:8px 12px;margin:0;font-size:13px;color:#111" onclick="askAI('مين حمو؟')">🔥 مين حمو؟</button></div><input id="aiInput" placeholder="اسأل HAMO AI... 🤖✨" onkeypress="if(event.key==='Enter') sendAI()"><button class="btn btn-pink" onclick="sendAI()">🤖 ابعت لـ HAMO AI ✨</button><button class="btn btn-black" onclick="clearAI()">🗑️ امسح الشات</button></div></div>
-</div>
+  <footer>
+    تم التصميم والتطوير بكل حب ❤️ بواسطة منصة <strong>Hamo</strong> ⚡ | 2026
+  </footer>
 
-<div id="games" style="display:none">
-<h2 class="section-title">🎮✨ <span>ألعاب حمو</span> 🔥🎲</h2>
-<div class="card"><div class="card-body"><h3>❌⭕ XO 🎮</h3><p id="xoStatus">دورك انت ❌✨</p><div class="xo-grid" id="xoGrid"></div><button class="btn btn-black" onclick="resetXO()">🔄 العب تاني 🎮</button></div></div>
-<div class="card"><div class="card-body"><h3>🧠✨ الذاكرة 🎴</h3><p>محاولاتك: <span id="memTries">0</span> 🔥</p><div class="mem-grid" id="memGrid"></div><button class="btn btn-yellow" onclick="initMem()">🔄 جديدة ✨</button></div></div>
-<div class="card"><div class="card-body"><h3>🔢✨ خمن الرقم 🎯</h3><input id="guessInput" type="number" placeholder="من 1 لـ 100 🔢"><button class="btn btn-purple" onclick="checkGuess()">🎯 خمن 🔥</button><p id="guessResult">لسه مفيش تخمين 😅</p></div></div>
-<div class="card"><div class="card-body"><h3>✂️🎮 حجرة - ورقة - مقص 🪨📄✂️</h3><p id="rpsResult">اختار 👇✨</p><div style="display:flex;gap:8px"><button class="btn btn-blue" style="flex:1" onclick="playRPS('🪨')">🪨</button><button class="btn btn-yellow" style="flex:1" onclick="playRPS('📄')">📄</button><button class="btn btn-pink" style="flex:1" onclick="playRPS('✂️')">✂️</button></div><p>انت: <span id="rpsScore">0</span> 🔥 | البوت: <span id="rpsBot">0</span> 🤖</p></div></div>
-<div class="card"><div class="card-body"><h3>🎨✨ لعبة الألوان 🌈</h3><h2 id="colorWord" style="text-align:center;font-size:34px;color:#FFD700">أحمر ❤️</h2><div style="display:flex;gap:8px"><button class="btn btn-red" style="flex:1" onclick="checkColor('red')">أحمر ❤️</button><button class="btn btn-blue" style="flex:1" onclick="checkColor('blue')">أزرق 💙</button><button class="btn btn-green" style="flex:1" onclick="checkColor('green')">أخضر 💚</button><button class="btn btn-yellow" style="flex:1" onclick="checkColor('gold')">أصفر 💛</button></div><p id="colorResult">نقطتك: <span id="colorScore">0</span> 🔥</p></div></div>
-<div class="card"><div class="card-body"><h3>🎁✨ عجلة الحظ 🎡🍀</h3><div class="wheel" id="wheel"><span>🎁</span></div><p id="wheelResult" style="text-align:center;font-weight:900">دوس لف 👇🍀</p><button class="btn btn-yellow" onclick="spinWheel()">🎡 لف يا وحش 🔥</button></div></div>
-</div>
+  <script>
+    /* ================= NAVIGATION ================= */
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.section-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      btn.classList.add('active');
+    }
 
-<div id="books" style="display:none">
-<h2 class="section-title">📚✨ <span>كتب ثانوي</span> 🔥📖</h2>
-<div class="card"><div class="card-body"><h3>📚 كتب ثانوي ✨</h3><button class="btn btn-yellow" onclick="showBooks('1')">1 ثانوي 📗✨</button><button class="btn btn-pink" onclick="showBooks('2')">2 ثانوي 📘✨</button><button class="btn btn-black" onclick="showBooks('3sci')">3 ثانوي علمي 📙🔬</button><button class="btn btn-purple" onclick="showBooks('3lit')">3 ثانوي أدبي 📕🌍</button></div></div>
-<div class="card"><div class="card-body"><h3 id="booksTitle">اختار سنتك 👆✨</h3><div id="booksList"></div></div></div>
-<div class="card"><div class="card-body"><h3>⏱️🍅 مؤقت المذاكرة ✨</h3><div class="timer-big" id="pomTimer">25:00 ⏰</div><p id="pomStatus" style="text-align:center">جاهز؟ 🔥💪</p><div style="display:flex;gap:8px"><button class="btn btn-green" style="flex:1" onclick="startPom()">▶️ ابدأ 📚</button><button class="btn btn-black" style="flex:1" onclick="resetPom()">🔄 تصفير</button></div></div></div>
-<div class="card"><div class="card-body"><h3>🧮✨ آلة حاسبة 🔢</h3><input id="calcInput" placeholder="5+5 = ? 🧮" readonly><div class="calc-grid"><button onclick="calcAdd('7')">7</button><button onclick="calcAdd('8')">8</button><button onclick="calcAdd('9')">9</button><button class="op" onclick="calcAdd('/')">÷</button><button onclick="calcAdd('4')">4</button><button onclick="calcAdd('5')">5</button><button onclick="calcAdd('6')">6</button><button class="op" onclick="calcAdd('*')">×</button><button onclick="calcAdd('1')">1</button><button onclick="calcAdd('2')">2</button><button onclick="calcAdd('3')">3</button><button class="op" onclick="calcAdd('-')">-</button><button onclick="calcAdd('0')">0</button><button onclick="calcAdd('.')">.</button><button onclick="calcClear()">C</button><button class="op" onclick="calcAdd('+')">+</button></div><button class="btn btn-pink" onclick="calcEqual()">= احسب ✅✨</button><p id="calcResult" style="text-align:center;color:#FFD700;font-weight:900;font-size:20px"></p></div></div>
-</div>
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2400);
+    }
 
-<div id="fans" style="display:none">
-<h2 class="section-title">🏆✨ <span>لوحة شرف</span> 👑🔥</h2>
-<div class="card"><div class="card-body"><h3>🏆 توب فانز حمو - الشهداء ❤️</h3><div class="leader-row"><span><span class="rank">1</span> 👑 أحمد - صاحب حمو 😎</span><span>🔥 9999</span></div><div class="leader-row"><span><span class="rank" style="background:#ccc">2</span> 😎 يوسف - الوحش 💪</span><span>🔥 8500</span></div><div class="leader-row"><span><span class="rank" style="background:#ff9900">3</span> 💎 مريم - الملكة 👸</span><span>🔥 7200</span></div></div></div>
-<div class="card"><div class="card-body"><h3>📊✨ استفتاء 🗳️</h3><p>أحسن أغنية؟ 🎵🔥</p><button class="btn btn-pink" onclick="vote('a')">❤️ على بالي 🎶</button><div class="poll-bar"><div id="pollA" style="width:65%;background:#ff0055"></div></div><button class="btn btn-yellow" onclick="vote('b')">🔥 الولا حمو جه 💥</button><div class="poll-bar"><div id="pollB" style="width:35%;background:#FFD700"></div></div><p id="voteResult" style="text-align:center">65% على بالي ❤️</p></div></div>
-</div>
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast('📋 تم النسخ للحافظة بنجاح! ✨');
+      });
+    }
 
-<div id="contact" style="display:none">
-<h2 class="section-title">📞✨ <span>كلمني</span> 😎🔥</h2>
-<div class="card"><div class="card-body" style="text-align:center"><h3>📞 كلمني يا نجم 😎❤️</h3><p>من الشهداء لكل الدنيا 🌍❤️</p><a class="btn btn-green" href="https://wa.me/201096275050">💬 واتساب 01096275050 ✨</a><a class="btn btn-black" href="tel:01096275050">📞 فون 01096275050 🔥</a><a class="btn btn-pink" href="https://wa.me/201096275050?text=عايز احجز كورس برمجة">💻 احجز برمجة ✨</a><a class="btn btn-yellow" href="https://wa.me/201096275050?text=عايز احفظ قرآن">📖 احجز قرآن 🕌</a></div></div>
-</div>
+    /* ================= 1. WALLPAPERS DATA ================= */
+    const wallpapers = [
+      { title: '🌑 ظلام السديم الملكي', cat: 'amoled', url: 'https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=85' },
+      { title: '🌈 أضواء السايبر بانك', cat: 'neon', url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85' },
+      { title: '🌌 مجرة درب التبانة', cat: 'nature', url: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=85' },
+      { title: '🏎️ وحش الأسفلت الليلي', cat: 'cars', url: 'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=900&q=85' },
+      { title: '🖤 أمواج الكربون الأسود', cat: 'amoled', url: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=85' },
+      { title: '⚡ برق النيون البنفسجي', cat: 'neon', url: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=900&q=85' },
+      { title: '🏔️ قمم الجبال تحت النجوم', cat: 'nature', url: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85' },
+      { title: '🔥 سيارة رياضية فاخرة', cat: 'cars', url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85' },
+      { title: '🪐 كوكب زحل الساحر', cat: 'amoled', url: 'https://images.unsplash.com/photo-1614732414444-096e5f1122d5?auto=format&fit=crop&w=900&q=85' },
+      { title: '🌊 شاطئ الغروب الهادئ', cat: 'nature', url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85' },
+      { title: '🔮 طاقة الهولوجرام', cat: 'neon', url: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=900&q=85' },
+      { title: '🏁 أضواء السرعة الليلية', cat: 'cars', url: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85' }
+    ];
 
-<div class="nav">
-<button class="active" onclick="showTab('code',this)">💻<br>برمجة</button>
-<button onclick="showTab('quran',this)">📖<br>قرآن</button>
-<button onclick="showTab('azkar',this)">🕌<br>أذكار</button>
-<button onclick="showTab('salah',this)">⏰<br>صلاة</button>
-<button onclick="showTab('download',this)">📥<br>تنزيل</button>
-<button onclick="showTab('whatsapp',this)">🛡️<br>واتساب</button>
-<button onclick="showTab('chat',this)">💬<br>شات</button>
-<button onclick="showTab('ai',this)">🤖<br>HAMO AI</button>
-<button onclick="showTab('games',this)">🎮<br>ألعاب</button>
-<button onclick="showTab('books',this)">📚<br>كتب</button>
-<button onclick="showTab('fans',this)">🏆<br>فانز</button>
-<button onclick="showTab('bot',this)">🤖<br>البوت</button>
-<button onclick="showTab('contact',this)">📞<br>كلمني</button>
-</div>
+    function renderWallpapers(filter = 'all') {
+      const grid = document.getElementById('wallpapersGrid');
+      const items = filter === 'all' ? wallpapers : wallpapers.filter(w => w.cat === filter);
+      grid.innerHTML = items.map(w => `
+        <div class="wall-card" onclick="openPreview('${w.url}', '${w.title}')">
+          <span class="wall-badge">4K UHD</span>
+          <img src="${w.url}" alt="${w.title}" loading="lazy" />
+          <div class="wall-overlay">
+            <div class="wall-title">${w.title}</div>
+            <div class="wall-actions" onclick="event.stopPropagation()">
+              <button class="btn-sm btn-preview" onclick="openPreview('${w.url}', '${w.title}')">📱 معاينة</button>
+              <button class="btn-sm btn-dl" onclick="downloadWall('${w.url}', '${w.title}')">⬇️ تحميل</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
 
-<script>
-let quotes=["❤️ على بالي لو عدت علينا سنين 🎶","❤️ صلاتك أهم حاجة يا نجم 🕌✨","💻 اللي بيذاكر النهارده هيتنطط بكرة 😎🔥","📚 ذاكر وانت ساكت وخلي نجاحك يتكلم 🔥","👑 انت ملك يا نجم - الشهداء كلها معاك ❤️","💪 الفشل مش عيب، العيب تبطل تحاول 🔥"];
-function newQuote(){document.getElementById('quoteBox').textContent=quotes[Math.floor(Math.random()*quotes.length)];}
-newQuote();
-let bgMusic=document.getElementById('bgMusic');
-function playMusic(){bgMusic.play();}
-function pauseMusic(){bgMusic.pause();document.getElementById('musicBtn').textContent='▶️ شغل';}
-function toggleMusic(){if(bgMusic.paused){bgMusic.play();document.getElementById('musicBtn').textContent='⏸️ وقف';}else{bgMusic.pause();document.getElementById('musicBtn').textContent='▶️ شغل';}}
-window.addEventListener('load',()=>{bgMusic.play().catch(()=>{});});
-document.addEventListener('touchstart',()=>{if(bgMusic.paused) bgMusic.play();},{once:true});
-document.addEventListener('click',()=>{if(bgMusic.paused) bgMusic.play();},{once:true});
-setInterval(()=>{if(bgMusic.paused && !document.hidden){bgMusic.play().catch(()=>{});}},2000);
-function openSong(q){window.open("https://www.youtube.com/results?search_query="+encodeURIComponent(q),'_blank');}
-function showTab(id,btn){['code','quran','azkar','salah','download','whatsapp','chat','ai','games','books','fans','bot','contact'].forEach(t=>document.getElementById(t).style.display=t==id?'block':'none');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id=='salah')loadPrayer();if(id=='games'){resetXO();initMem();}}
-function vote(t){if(t=='a'){document.getElementById('pollA').style.width='70%';document.getElementById('pollB').style.width='30%';document.getElementById('voteResult').textContent='70% على بالي ❤️';}else{document.getElementById('pollA').style.width='50%';document.getElementById('pollB').style.width='50%';document.getElementById('voteResult').textContent='50% - 50% تعادل 😂';}}
-function spinWheel(){let w=document.getElementById('wheel');let deg=Math.floor(Math.random()*360)+1440;w.style.transform='rotate('+deg+'deg)';document.getElementById('wheelResult').textContent='بتلف... 🎡';setTimeout(()=>{let prizes=['🔥 كسبت كورس مجاني! 🎉','🎵 كسبت أغنية باسمك 🎶','📚 كسبت ملخص مجاني 📖','🤖 كسبت بوت مجاني 🤖','❤️ دعوة حلوة من حمو 🤲','👑 كسبت VIP ليوم 💎'];document.getElementById('wheelResult').textContent=prizes[Math.floor(Math.random()*prizes.length)];},3100);}
-let commands=[[".قرآن","سورة عشوائية 📖"],[".اذكار","أذكار 🕌"],[".صلاة","مواعيد الصلاة - الشهداء ⏰"],[".نكتة","نكتة 😂"],[".خمن","تخمين 🔢"],[".xo","XO ❌"],[".ستيكر","ستيكر 😎"],[".اغنية","أغنية حمو 🎵"],[".حمو","الولا حمو جه 🔥"],[".كورس","كورسات 💻"],[".بوت","نصب بوت 🤖"],[".مساعدة","كل الأوامر 📋"],[".دعاء","دعاء ❤️"],[".حب","نسبة الحب ❤️"],[".طرد","طرد من الجروب 🚫"],[".منشن","منشن 📣"],[".قفل","قفل الجروب 🔒"],[".فتح","فتح الجروب 🔓"],[".وقت","الساعة 🕐"],[".بحث","بحث 🔍"]];
-function renderCommands(){let box=document.getElementById('commandsList');box.innerHTML='';commands.forEach(c=>{box.innerHTML+=`<div class="cmd-row"><div><b>${c[0]}</b><br><span>${c[1]}</span></div><a class="btn btn-green" style="display:inline-block;padding:8px 14px;margin:0;font-size:13px" href="https://wa.me/201096275050?text=${encodeURIComponent(c[0])}">جرب ▶️</a></div>`});}
-renderCommands();
-let allSurahs=[];fetch('https://api.alquran.cloud/v1/surah').then(r=>r.json()).then(d=>{allSurahs=d.data;renderSurahs(allSurahs);});
-function renderSurahs(list){let g=document.getElementById('surahGrid');g.innerHTML='';list.forEach(s=>{let div=document.createElement('div');div.className='item';div.innerHTML='<b>'+s.name+'</b><span>'+s.number+' - '+s.numberOfAyahs+' آية</span>';div.onclick=()=>loadSurahByNum(s.number);g.appendChild(div);});}
-function filterSurahs(){let q=document.getElementById('searchInput').value;renderSurahs(allSurahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())));}
-function showJuz(t){if(t=='all')renderSurahs(allSurahs);if(t=='عم')renderSurahs(allSurahs.filter(s=>s.number>=78));if(t=='تبارك')renderSurahs(allSurahs.filter(s=>s.number>=67&&s.number<=77));if(t=='fav')renderSurahs(allSurahs.filter(s=>[1,18,36,55,67,78,112,113,114].includes(s.number)));}
-let audios=[];let cur=0;
-async function loadSurahByNum(num){let sh=document.getElementById('sheikhSelect').value;let res=await fetch(`https://api.alquran.cloud/v1/surah/${num}/${sh}`);let d=await res.json();let s=d.data;document.getElementById('surahTitle').textContent=s.name+' - '+s.numberOfAyahs+' آية';let box=document.getElementById('ayahs');box.innerHTML='';audios=s.ayahs.map(a=>a.audio);cur=0;s.ayahs.forEach(a=>{let div=document.createElement('div');div.className='ayah';div.innerHTML='<b>'+a.numberInSurah+' - </b>'+a.text;box.appendChild(div);});let p=document.getElementById('player');p.src=audios[0];p.play();p.onended=()=>{cur++;if(cur<audios.length){p.src=audios[cur];p.play();}};window.scrollTo({top:0,behavior:'smooth'});}
-let azkarData={sabah:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],["المعوذتين","قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","3"],["أصبحنا وأصبح الملك لله","أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ","1"],["سبحان الله وبحمده","سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","100"]],masaa:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["الإخلاص","قُلْ هُوَ اللَّهُ أَحَدٌ","3"],["أمسينا وأمسى الملك لله","أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ","1"]],nom:[["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["باسمك اللهم أموت وأحيا","بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا","1"],["سبحان الله","سُبْحَانَ اللَّهِ","33"],["الحمد لله","الْحَمْدُ لِلَّهِ","33"],["الله أكبر","اللَّهُ أَكْبَرُ","34"]],salah:[["استغفر الله","أَسْتَغْفِرُ اللَّهَ","3"],["آية الكرسي","اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ","1"],["سبحان الله","سُبْحَانَ اللَّهِ","33"]],istighfar:[["استغفر الله العظيم","أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ","100"],["اللهم إنك عفو","اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي","10"]]};
-function showAzkar(type){let titles={sabah:'🌅 أذكار الصباح',masaa:'🌙 أذكار المساء',nom:'😴 أذكار النوم',salah:'🕌 بعد الصلاة',istighfar:'🤲 استغفار'};document.getElementById('azkarTitle').textContent=titles[type];let box=document.getElementById('azkarList');box.innerHTML='';azkarData[type].forEach(z=>{box.innerHTML+=`<div class="zekr"><b>${z[0]} <span>× ${z[2]}</span></b>${z[1]}</div>`});}
-let tasbehCount=0;function tasbeh(){tasbehCount++;document.getElementById('tasbehCount').textContent=tasbehCount;}
-function resetTasbeh(){tasbehCount=0;document.getElementById('tasbehCount').textContent=0;}
-async function loadPrayer(){try{let res=await fetch('https://api.aladhan.com/v1/timingsByCity?city=El%20Shohada&country=Egypt&method=5');let d=await res.json();let t=d.data.timings;document.getElementById('dateNow').textContent='📅 '+d.data.date.readable+' - الشهداء';let map={Fajr:'🌅 الفجر',Sunrise:'☀️ الشروق',Dhuhr:'☀️ الظهر',Asr:'🌤️ العصر',Maghrib:'🌇 المغرب',Isha:'🌙 العشاء'};let html='';for(let k in map){html+=`<div class="prayer-row"><span>${map[k]}</span><span>${t[k].slice(0,5)}</span></div>`;}document.getElementById('prayerTimes').innerHTML=html;}catch(e){document.getElementById('prayerTimes').innerHTML='مش راضي يحمل، دوس تحديث';}}
-function openDownloader(type){let link=document.getElementById('dlLink').value;if(!link){alert('الصق اللينك الأول 😅');return;}navigator.clipboard.writeText(link);if(type=='tiktok')window.open('https://ssstik.io/en','_blank');if(type=='youtube')window.open('https://savefrom.net/','_blank');if(type=='mp3')window.open('https://ytmp3.nu/','_blank');alert('تم نسخ اللينك ✅');}
-loadPrayer();
-function sendChat(){let inp=document.getElementById('chatInput');let txt=inp.value.trim();if(!txt) return;let box=document.getElementById('chatBox');box.innerHTML+=`<div class="chat-msg me">انت: ${txt}</div>`;inp.value='';let reply='تمام يا نجم 😎';if(txt.includes('سلام')||txt.includes('اهلا')) reply='سلامو عليكو يا نجم 🔥 من الشهداء أجدع ناس ❤️';else if(txt.includes('قرآن')||txt.includes('قران')) reply='📖 دوس قرآن فوق، 114 سورة ❤️';else if(txt.includes('نكتة')) reply='😂 مرة واحد محشش قال للدكتور كل ما اشرب شاي ادوخ، قاله بطل تحط المعلقة في عينك 😂';else if(txt.includes('حمو')) reply='الولا حمو جه 🔥🔥';setTimeout(()=>{box.innerHTML+=`<div class="chat-msg">🤖 بوت حمو: ${reply}</div>`;box.scrollTop=box.scrollHeight;},500);}
-function askAI(q){document.getElementById('aiInput').value=q;sendAI();}
-function clearAI(){document.getElementById('aiBox').innerHTML='<div class="chat-msg">🤖 <b>HAMO ELKAREF AI:</b><br>مسحت الشات 😎 اسألني تاني 🔥</div>';}
-function sendAI(){let inp=document.getElementById('aiInput');let txt=inp.value.trim();if(!txt) return;let box=document.getElementById('aiBox');box.innerHTML+=`<div class="chat-msg me">انت: ${txt}</div>`;inp.value='';box.innerHTML+=`<div class="chat-msg" id="aiTyping">🤖 HAMO AI بيكتب... ✍️</div>`;setTimeout(()=>{document.getElementById('aiTyping')?.remove();let r=getAIReply(txt);box.innerHTML+=`<div class="chat-msg">🤖 <b>HAMO ELKAREF AI:</b><br>${r}</div>`;box.scrollTop=box.scrollHeight;},800);}
-function getAIReply(t){let x=t.toLowerCase();if(x.includes('مين حمو')) return 'حمو الكارف 🔥 أجدع واحد في الشهداء - المنوفية! مبرمج وبيعمل بوتات ومواقع 😎 واتساب 01096275050';if(x.includes('بايثون')) return '🐍 بايثون أسهل لغة، جرب: print("سلامو عليكو يا حمو 🔥")';if(x.includes('نكتة')) return '😂 مرة واحد بخيل اتصل بالمطافي قالهم بيتي بيولع، قالوله ابعت العنوان، قالهم هتلاقوه في الدليل 😂';if(x.includes('قرآن')||x.includes('قران')) return '📖 دوس قرآن فوق، 114 سورة بالصوت ❤️';if(x.includes('سلام')) return 'سلامو عليكو يا نجم 🔥 عامل ايه؟';return `فهمتك يا وحش 😎 بتسأل عن: "<b>${t}</b>" - جرب تكتب: بايثون، نكتة، مين حمو؟، قرآن`;}
-let xoBoard=['','','','','','','','',''];let xoOver=false;
-function resetXO(){xoBoard=['','','','','','','','',''];xoOver=false;document.getElementById('xoStatus').textContent='دورك ❌';renderXO();}
-function renderXO(){let g=document.getElementById('xoGrid');g.innerHTML='';xoBoard.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v;b.onclick=()=>playXO(i);g.appendChild(b);});}
-function playXO(i){if(xoBoard[i]||xoOver) return;xoBoard[i]='❌';renderXO();let w=checkXO();if(w){document.getElementById('xoStatus').textContent=w=='❌'?'كسبت 🔥':'البوت كسب 😅';xoOver=true;return;}if(!xoBoard.includes('')){document.getElementById('xoStatus').textContent='تعادل';xoOver=true;return;}let empty=xoBoard.map((v,idx)=>v==''?idx:-1).filter(v=>v!=-1);xoBoard[empty[Math.floor(Math.random()*empty.length)]]='⭕';renderXO();w=checkXO();if(w){document.getElementById('xoStatus').textContent=w=='❌'?'كسبت 🔥':'البوت كسب 😅';xoOver=true;}}
-function checkXO(){let L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];for(let l of L){if(xoBoard[l[0]]&&xoBoard[l[0]]==xoBoard[l[1]]&&xoBoard[l[1]]==xoBoard[l[2]]) return xoBoard[l[0]];}return null;}
-resetXO();
-let memCards=[],memFirst=-1,memLock=false,memTries=0;
-function initMem(){let e=['🔥','🔥','😎','😎','🎮','🎮','📚','📚','⚽','⚽','🍕','🍕','🚀','🚀','💎','💎'];e.sort(()=>Math.random()-0.5);memCards=e.map(v=>({e:v,open:false,done:false}));memFirst=-1;memTries=0;document.getElementById('memTries').textContent='0';renderMem();}
-function renderMem(){let g=document.getElementById('memGrid');g.innerHTML='';memCards.forEach((c,i)=>{let b=document.createElement('button');b.textContent=(c.open||c.done)?c.e:'❓';b.onclick=()=>flipMem(i);g.appendChild(b);});}
-function flipMem(i){if(memLock||memCards[i].open||memCards[i].done) return;memCards[i].open=true;renderMem();if(memFirst==-1){memFirst=i;}else{memTries++;document.getElementById('memTries').textContent=memTries;let a=memFirst,b=i;memFirst=-1;if(memCards[a].e==memCards[b].e){memCards[a].done=true;memCards[b].done=true;renderMem();}else{memLock=true;setTimeout(()=>{memCards[a].open=false;memCards[b].open=false;memLock=false;renderMem();},700);}}}
-initMem();
-let secret=Math.floor(Math.random()*100)+1;let tries=0;
-function checkGuess(){let v=parseInt(document.getElementById('guessInput').value);if(!v) return;tries++;if(v==secret){document.getElementById('guessResult').textContent='صح 🔥 في '+tries+' محاولة';secret=Math.floor(Math.random()*100)+1;tries=0;}else if(v<secret) document.getElementById('guessResult').textContent='أكبر ⬆️';else document.getElementById('guessResult').textContent='أصغر ⬇️';}
-let rpsS=0,rpsB=0;
-function playRPS(me){let o=['🪨','📄','✂️'];let bot=o[Math.floor(Math.random()*3)];let r='تعادل 😅';if(me==bot) r='تعادل 😅';else if((me=='🪨'&&bot=='✂️')||(me=='📄'&&bot=='🪨')||(me=='✂️'&&bot=='📄')){r='كسبت 🔥';rpsS++;}else{r='البوت كسب 😅';rpsB++;}document.getElementById('rpsResult').textContent='انت '+me+' | البوت '+bot+' - '+r;document.getElementById('rpsScore').textContent=rpsS;document.getElementById('rpsBot').textContent=rpsB;}
-let colorScore=0,colorCurrent='red';let colorMap={red:'أحمر',blue:'أزرق',green:'أخضر',gold:'أصفر'};let colorHex={red:'#ff3366',blue:'#0095ff',green:'#25D366',gold:'#FFD700'};
-function newColor(){let k=Object.keys(colorMap);let w=k[Math.floor(Math.random()*k.length)];colorCurrent=k[Math.floor(Math.random()*k.length)];let el=document.getElementById('colorWord');el.textContent=colorMap[w];el.style.color=colorHex[colorCurrent];}
-function checkColor(c){if(c==colorCurrent){colorScore++;document.getElementById('colorResult').textContent='صح 🔥 '+colorScore;}else{document.getElementById('colorResult').textContent='غلط، كان '+colorMap[colorCurrent];}newColor();}
-newColor();
-let pomSec=25*60,pomTimer=null;
-function updatePom(){let m=Math.floor(pomSec/60),s=pomSec%60;document.getElementById('pomTimer').textContent=(m<10?'0'+m:m)+':'+(s<10?'0'+s:s);}
-function startPom(){if(pomTimer) return;pomTimer=setInterval(()=>{pomSec--;updatePom();if(pomSec<=0){clearInterval(pomTimer);pomTimer=null;alert('خلصت 🔥');pomSec=25*60;updatePom();}},1000);}
-function resetPom(){clearInterval(pomTimer);pomTimer=null;pomSec=25*60;updatePom();}
-function calcAdd(v){document.getElementById('calcInput').value+=v;}
-function calcClear(){document.getElementById('calcInput').value='';document.getElementById('calcResult').textContent='';}
-function calcEqual(){try{document.getElementById('calcResult').textContent='= '+eval(document.getElementById('calcInput').value);}catch(e){document.getElementById('calcResult').textContent='غلط 😅';}}
-let booksData={'1':[["📗 عربي 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+عربي+اولى+ثانوي"],["📐 رياضة 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+رياضة+اولى+ثانوي"],["🇬🇧 انجليزي 1 ثانوي","https://www.youtube.com/results?search_query=كتاب+انجليزي+اولى+ثانوي"]],'2':[["📗 عربي 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+عربي+تانية+ثانوي"],["⚡ فيزياء 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+فيزياء+تانية+ثانوي"],["🧪 كيمياء 2 ثانوي","https://www.youtube.com/results?search_query=كتاب+كيمياء+تانية+ثانوي"]],'3sci':[["📗 عربي 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+عربي+تالتة+ثانوي"],["⚡ فيزياء 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+فيزياء+تالتة+ثانوي"],["🧪 كيمياء 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+كيمياء+تالتة+ثانوي"]],'3lit':[["📗 عربي 3 ثانوي أدبي","https://www.youtube.com/results?search_query=كتاب+عربي+تالتة+ادبي"],["🌍 جغرافيا 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+جغرافيا+تالتة+ثانوي"],["📜 تاريخ 3 ثانوي","https://www.youtube.com/results?search_query=كتاب+تاريخ+تالتة+ثانوي"]]};
-function showBooks(y){document.getElementById('booksTitle').textContent=y=='1'?'1 ثانوي':y=='2'?'2 ثانوي':y=='3sci'?'3 ثانوي علمي':'3 ثانوي أدبي';let b=document.getElementById('booksList');b.innerHTML='';booksData[y].forEach(x=>{b.innerHTML+=`<div class="book-row"><b>${x[0]}</b><a class="btn btn-blue" style="display:inline-block;padding:8px 14px;margin:0" href="${x[1]}" target="_blank">📥 افتح</a></div>`});}
-</script>
-</body>
-</html>
+    function filterWalls(cat, btn) {
+      document.querySelectorAll('#wallpapers .pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      renderWallpapers(cat);
+    }
+
+    function openPreview(url, title) {
+      document.getElementById('modalImg').src = url;
+      document.getElementById('modalDlBtn').onclick = () => downloadWall(url, title);
+      document.getElementById('previewModal').classList.add('open');
+    }
+
+    function closePreview() {
+      document.getElementById('previewModal').classList.remove('open');
+    }
+
+    async function downloadWall(url, title) {
+      showToast('⏳ جاري تجهيز الخلفية بجودة 4K...');
+      try {
+        const res = await fetch(url);
+        const blob = await res.blob();
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `Hamo-4K-${title.replace(/\s+/g, '-')}.jpg`;
+        a.click();
+        showToast('✅ تم بدء تحميل الخلفية بنجاح! 🎉');
+      } catch {
+        window.open(url, '_blank');
+      }
+    }
+
+    /* ================= 2. NAME DECORATION ================= */
+    const fontMaps = {
+      boldFraktur: { a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝒘',x:'𝖝',y:'𝖞',z:'𝖟', A:'𝕬',B:'𝕭',C:'𝕮',D:'𝕯',E:'𝕰',F:'𝕱',G:'𝕲',H:'𝕳',I:'𝕴',J:'𝕵',K:'𝕶',L:'𝕷',M:'𝕸',N:'𝕹',O:'𝕺',P:'𝕻',Q:'𝕼',R:'𝕽',S:'𝕾',T:'𝕿',U:'𝖀',V:'𝖁',W:'𝖂',X:'𝖃',Y:'𝖄',Z:'𝖅' },
+      script: { a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻',s:'𝓼',t:'𝓽',u:'𝓾',v:'𝓿',w:'𝔀',x:'𝔁',y:'𝔂',z:'𝔃', A:'𝓐',B:'𝓑',C:'𝓒',D:'𝓓',E:'𝓔',F:'𝓕',G:'𝓖',H:'𝓗',I:'𝓘',J:'𝓙',K:'𝓚',L:'𝓛',M:'𝓜',N:'𝓝',O:'𝓞',P:'𝓟',Q:'𝓠',R:'𝓡',S:'𝓢',T:'𝓣',U:'𝓤',V:'𝓥',W:'𝓦',X:'𝓧',Y:'𝓨',Z:'𝓩' },
+      doubleStruck: { a:'𝕒',b:'𝕓',c:'𝕔',d:'𝕕',e:'𝕖',f:'𝕗',g:'𝕘',h:'𝕙',i:'𝕚',j:'𝕛',k:'𝕜',l:'𝕝',m:'𝕞',n:'𝕟',o:'𝕠',p:'𝕡',q:'𝕢',r:'𝕣',s:'𝕤',t:'𝕥',u:'𝕦',v:'𝕧',w:'𝕨',x:'𝕩',y:'𝕪',z:'𝕫', A:'𝔸',B:'𝔹',C:'ℂ',D:'𝔻',E:'𝔼',F:'𝔽',G:'𝔾',H:'ℍ',I:'𝕀',J:'𝕁',K:'𝕂',L:'𝕃',M:'𝕄',N:'ℕ',O:'𝕆',P:'ℙ',Q:'ℚ',R:'ℝ',S:'𝕊',T:'𝕋',U:'𝕌',V:'𝕍',W:'𝕎',X:'𝕏',Y:'𝕐',Z:'ℤ' },
+      smallCaps: { a:'ᴀ',b:'ʙ',c:'ᴄ',d:'ᴅ',e:'ᴇ',f:'ꜰ',g:'ɢ',h:'ʜ',i:'ɪ',j:'ᴊ',k:'ᴋ',l:'ʟ',m:'ᴍ',n:'ɴ',o:'ᴏ',p:'ᴘ',q:'ǫ',r:'ʀ',s:'s',t:'ᴛ',u:'ᴜ',v:'ᴠ',w:'ᴡ',x:'x',y:'ʏ',z:'ᴢ' },
+      bubble: { a:'ⓐ',b:'ⓑ',c:'ⓒ',d:'ⓓ',e:'ⓔ',f:'ⓕ',g:'ⓖ',h:'ⓗ',i:'ⓘ',j:'ⓙ',k:'ⓚ',l:'ⓛ',m:'ⓜ',n:'ⓝ',o:'ⓞ',p:'ⓟ',q:'ⓠ',r:'ⓡ',s:'ⓢ',t:'ⓣ',u:'ⓤ',v:'ⓥ',w:'ⓦ',x:'ⓧ',y:'ⓨ',z:'ⓩ', A:'Ⓐ',B:'Ⓑ',C:'Ⓒ',D:'Ⓓ',E:'Ⓔ',F:'Ⓕ',G:'Ⓖ',H:'Ⓗ',I:'Ⓘ',J:'Ⓙ',K:'Ⓚ',L:'Ⓛ',M:'Ⓜ',N:'Ⓝ',O:'Ⓞ',P:'Ⓟ',Q:'Ⓠ',R:'Ⓡ',S:'Ⓢ',T:'Ⓣ',U:'Ⓤ',V:'Ⓥ',W:'Ⓦ',X:'Ⓧ',Y:'Ⓨ',Z:'Ⓩ' }
+    };
+
+    function mapText(text, map) {
+      return text.split('').map(ch => map[ch] || ch).join('');
+    }
+
+    function stretchArabic(text) {
+      const nonConnectors = ['ا','أ','إ','آ','د','ذ','ر','ز','و','ؤ','ة','ى','ء',' '];
+      return text.split('').map((ch, idx) => {
+        if (/[\u0621-\u064A]/.test(ch) && !nonConnectors.includes(ch) && idx < text.length - 1 && /[\u0621-\u064A]/.test(text[idx + 1])) {
+          return ch + 'ـ';
+        }
+        return ch;
+      }).join('');
+    }
+
+    function tashkeelArabic(text) {
+      const marks = ['َ', 'ُ', 'ِ', 'ْ', 'ّ'];
+      return text.split('').map((ch, i) => /[\u0621-\u064A]/.test(ch) ? ch + marks[i % marks.length] : ch).join('');
+    }
+
+    function renderDecorations() {
+      const raw = document.getElementById('nameInput').value.trim() || 'Hamo ⚡ حمو';
+      const styles = [
+        { label: '👑 ملكي ممدود', val: `꧁༒☬ ${stretchArabic(raw)} ☬༒꧂` },
+        { label: '🔥 خط قوطي فخم', val: mapText(raw, fontMaps.boldFraktur) },
+        { label: '✨ خط توقيع ناعم', val: mapText(raw, fontMaps.script) },
+        { label: '💎 خط مفرغ أنيق', val: mapText(raw, fontMaps.doubleStruck) },
+        { label: '⚡ إطار البرق للألعاب', val: `⚡★彡[ ${raw} ]彡★⚡` },
+        { label: '🕌 تشكيل عربي مزخرف', val: `۞ ${tashkeelArabic(raw)} ۞` },
+        { label: '🫧 حروف دائرية', val: mapText(raw, fontMaps.bubble) },
+        { label: '🎯 كلانات وببجي VIP', val: `父ツ ${stretchArabic(raw)} ツ父` },
+        { label: '🦋 فراشات ناعمة', val: `ʚĭɞೃ ${raw} ೃʚĭɞ` },
+        { label: '⚔️ سيوف المحارب', val: `▄︻デ${raw}══━一` },
+        { label: '🌟 نجوم متلألئة', val: `★·.·´¯\`·.·★ ${raw} ★·.·´¯\`·.·★` },
+        { label: '🔤 حروف صغيرة أنيقة', val: mapText(raw.toLowerCase(), fontMaps.smallCaps) },
+        { label: '🖤 تاج الفخامة', val: `♛『 ${stretchArabic(raw)} 』♛` },
+        { label: '💫 موجات جمالية', val: `~*•.¸♡ ${raw} ♡¸.•*~` }
+      ];
+
+      document.getElementById('decoGrid').innerHTML = styles.map(s => `
+        <div class="deco-card">
+          <div>
+            <div class="deco-text">${s.val}</div>
+            <span class="deco-tag">${s.label}</span>
+          </div>
+          <button class="copy-btn" onclick="copyText(\`${s.val.replace(/`/g, '\\`')}\`)">📋 نسخ</button>
+        </div>
+      `).join('');
+    }
+
+    function setSampleName() {
+      const samples = ['Hamo', 'حمو الملك', 'The King', 'أسطورة', 'Shadow', 'فخامة'];
+      document.getElementById('nameInput').value = samples[Math.floor(Math.random() * samples.length)];
+      renderDecorations();
+    }
+
+    /* ================= 3. BIO PHRASES ================= */
+    const bioList = [
+      { cat: 'luxury', tag: '👑 فخامة وثقة', text: 'لا أُنافس أحداً.. أنا في سباقٍ مع نسختي القديمة فقط 👑🔥' },
+      { cat: 'luxury', tag: '👑 فخامة وثقة', text: 'هادئٌ كالليل، وواثقٌ كخطوات الملوك 🖤⚡' },
+      { cat: 'islamic', tag: '🤲 دينية وهادئة', text: '﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ ﴾ 🤍🌿' },
+      { cat: 'islamic', tag: '🤲 دينية وهادئة', text: 'اللهم اجعل القادم أجمل مما نتمنى، وبارك لنا في خطواتنا 🤲✨' },
+      { cat: 'english', tag: '🌍 English Bio', text: 'Building my own empire in silence. Let success make the noise 🚀👑' },
+      { cat: 'english', tag: '🌍 English Bio', text: 'Dream big • Work hard • Stay humble ✨🖤' },
+      { cat: 'mood', tag: '💫 عميقة ومزاج', text: 'نختار الصمت أحياناً، ليس ضعفاً، بل لأن بعض الأشياء لا تستحق الكلام ☕🌙' },
+      { cat: 'mood', tag: '💫 عميقة ومزاج', text: 'أحب التفاصيل البسيطة التي تصنع يوماً سعيداً 🎧🌌' },
+      { cat: 'luxury', tag: '👑 فخامة وثقة', text: 'لستُ الأفضل، لكنني أملك أسلوباً لا يُقلَّد 💎🚀' },
+      { cat: 'islamic', tag: '🤲 دينية وهادئة', text: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ 🕌🤍' },
+      { cat: 'english
