@@ -3,18 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hamo ⚡ | خلفيات 4K • زخرفة • بايو • قرآن • أذكار</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Hamo ⚡ | خلفيات 4K • زخرفة • بايو • قرآن • أذكار • حل كوريو</title>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-dark: #06070d;
-      --bg-card: rgba(20, 24, 42, 0.85);
-      --border: rgba(255, 255, 255, 0.1);
+      --bg: #070811;
+      --card: #121629;
+      --card-2: #181e38;
+      --border: rgba(255, 255, 255, 0.12);
       --primary: #8b5cf6;
       --secondary: #06b6d4;
-      --accent: #f43f5e;
       --emerald: #10b981;
       --gold: #f59e0b;
       --text: #f8fafc;
@@ -25,418 +23,404 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      -webkit-tap-highlight-color: transparent;
     }
 
     body {
       font-family: 'Cairo', sans-serif;
-      background: var(--bg-dark);
+      background: var(--bg);
       color: var(--text);
       min-height: 100vh;
-      overflow-x: hidden;
-      background-image:
-        radial-gradient(circle at 12% 10%, rgba(139, 92, 246, 0.22), transparent 35%),
-        radial-gradient(circle at 88% 20%, rgba(6, 182, 212, 0.18), transparent 35%),
-        radial-gradient(circle at 50% 90%, rgba(244, 63, 94, 0.14), transparent 40%);
-      background-attachment: fixed;
+      line-height: 1.6;
     }
 
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      backdrop-filter: blur(16px);
-      background: rgba(6, 7, 13, 0.88);
+      background: rgba(7, 8, 17, 0.94);
       border-bottom: 1px solid var(--border);
-    }
-
-    .nav-wrap {
-      max-width: 1240px;
-      margin: 0 auto;
       padding: 0.75rem 1rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
     }
 
-    .top-bar {
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .top-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
+      margin-bottom: 0.7rem;
     }
 
-    .brand {
+    .logo {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.55rem;
       text-decoration: none;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 900;
     }
 
-    .brand-logo {
-      width: 42px;
-      height: 42px;
-      border-radius: 13px;
+    .logo-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
       background: linear-gradient(135deg, var(--primary), var(--secondary));
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.35rem;
-      box-shadow: 0 0 18px rgba(139, 92, 246, 0.5);
+      font-size: 1.25rem;
     }
 
-    .brand-title {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.65rem;
-      font-weight: 900;
-      background: linear-gradient(90deg, #fff, #c4b5fd, #67e8f9);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .wa-btn {
-      background: linear-gradient(135deg, #16a34a, #22c55e);
+    .wa-link {
+      background: #16a34a;
       color: #fff;
       text-decoration: none;
-      padding: 0.5rem 0.95rem;
-      border-radius: 12px;
+      padding: 0.48rem 0.9rem;
+      border-radius: 10px;
       font-weight: 800;
-      font-size: 0.88rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      box-shadow: 0 4px 16px rgba(34, 197, 94, 0.35);
-      transition: 0.2s;
+      font-size: 0.85rem;
+      white-space: nowrap;
     }
 
-    .wa-btn:hover { transform: translateY(-2px); }
-
-    .tabs {
+    .nav-row {
       display: flex;
       gap: 0.45rem;
       overflow-x: auto;
       padding-bottom: 4px;
     }
 
-    .tab-btn {
-      background: rgba(255, 255, 255, 0.05);
+    .nav-btn {
+      background: var(--card);
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 0.55rem 0.95rem;
-      border-radius: 12px;
+      padding: 0.5rem 0.9rem;
+      border-radius: 11px;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.88rem;
-      font-weight: 700;
+      font-size: 0.86rem;
+      font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
-      transition: 0.2s;
     }
 
-    .tab-btn.active {
-      background: linear-gradient(135deg, var(--primary), #6366f1);
+    .nav-btn.active {
+      background: linear-gradient(135deg, var(--primary), #4f46e5);
       color: #fff;
       border-color: transparent;
-      box-shadow: 0 4px 15px rgba(139, 92, 246, 0.45);
     }
 
     .hero {
-      max-width: 1100px;
-      margin: 1.5rem auto 1.2rem;
-      padding: 0 1rem;
       text-align: center;
-    }
-
-    .hero-pill {
-      display: inline-block;
-      background: rgba(139, 92, 246, 0.16);
-      border: 1px solid rgba(139, 92, 246, 0.35);
-      color: #ddd6fe;
-      padding: 0.3rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 700;
-      margin-bottom: 0.7rem;
+      padding: 1.5rem 1rem 1rem;
     }
 
     .hero h1 {
-      font-size: clamp(1.55rem, 4vw, 2.5rem);
+      font-size: clamp(1.5rem, 4vw, 2.35rem);
       font-weight: 900;
-      line-height: 1.35;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.4rem;
     }
 
     .hero p {
       color: var(--muted);
-      font-size: 0.96rem;
-      max-width: 680px;
-      margin: 0 auto;
+      font-size: 0.95rem;
     }
 
     main {
-      max-width: 1240px;
-      margin: 0 auto 3.5rem;
-      padding: 0 1rem;
+      padding: 0.75rem 1rem 3.5rem;
     }
 
-    .panel {
+    .tab-section {
       display: none;
     }
 
-    .panel.active {
+    .tab-section.active {
       display: block;
-      animation: fadeIn 0.28s ease;
     }
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .filters {
+    .filter-row {
       display: flex;
       gap: 0.45rem;
       flex-wrap: wrap;
       justify-content: center;
-      margin-bottom: 1.35rem;
+      margin-bottom: 1.2rem;
     }
 
-    .filter-btn {
-      background: var(--bg-card);
+    .f-btn {
+      background: var(--card);
       border: 1px solid var(--border);
       color: var(--muted);
-      padding: 0.42rem 0.95rem;
+      padding: 0.4rem 0.85rem;
       border-radius: 999px;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 700;
       cursor: pointer;
     }
 
-    .filter-btn.active {
-      background: rgba(6, 182, 212, 0.2);
+    .f-btn.active {
+      background: rgba(6, 182, 212, 0.22);
       border-color: var(--secondary);
       color: #fff;
     }
 
     /* Wallpapers */
-    .wall-grid {
+    .walls-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
-      gap: 1rem;
+      grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+      gap: 0.9rem;
     }
 
-    .wall-card {
-      background: var(--bg-card);
+    .wall-item {
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 18px;
       overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.25s ease;
     }
 
-    .wall-card:hover { transform: translateY(-4px); }
-
-    .wall-thumb {
+    .wall-art {
       width: 100%;
       aspect-ratio: 9 / 16;
-      object-fit: cover;
-      display: block;
-      background: #0d1020;
-    }
-
-    .wall-body {
-      padding: 0.75rem;
       display: flex;
       flex-direction: column;
-      gap: 0.55rem;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem;
+      color: #fff;
+      position: relative;
     }
 
-    .wall-name {
-      font-size: 0.88rem;
+    .wall-tag {
+      align-self: flex-start;
+      background: rgba(0, 0, 0, 0.45);
+      padding: 0.2rem 0.55rem;
+      border-radius: 8px;
+      font-size: 0.72rem;
       font-weight: 800;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
-    .wall-btns {
+    .wall-emoji {
+      font-size: 2.6rem;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.5));
+    }
+
+    .wall-caption {
+      font-weight: 900;
+      font-size: 0.9rem;
+      text-align: center;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .wall-actions {
+      padding: 0.65rem;
       display: flex;
       gap: 0.4rem;
     }
 
-    .btn-mini {
+    .small-btn {
       flex: 1;
       border: none;
-      border-radius: 10px;
-      padding: 0.45rem 0.35rem;
+      border-radius: 9px;
+      padding: 0.45rem 0.3rem;
       font-family: 'Cairo', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       cursor: pointer;
-    }
-
-    .btn-view {
-      background: rgba(255, 255, 255, 0.12);
       color: #fff;
     }
 
-    .btn-save {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff;
-    }
+    .btn-dark { background: rgba(255, 255, 255, 0.14); }
+    .btn-grad { background: linear-gradient(135deg, var(--primary), var(--secondary)); }
 
-    /* Decoration */
-    .box-card {
-      background: var(--bg-card);
+    /* Cards & Inputs */
+    .box {
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 1.2rem;
-      margin-bottom: 1.25rem;
+      border-radius: 18px;
+      padding: 1.1rem;
+      margin-bottom: 1.1rem;
     }
 
-    .input-row {
+    .input-flex {
       display: flex;
-      gap: 0.65rem;
+      gap: 0.6rem;
       flex-wrap: wrap;
     }
 
-    .text-input {
+    .inp {
       flex: 1;
-      min-width: 220px;
-      background: rgba(6, 7, 13, 0.8);
-      border: 1px solid rgba(139, 92, 246, 0.45);
-      border-radius: 13px;
-      padding: 0.8rem 1rem;
+      min-width: 210px;
+      background: #090b16;
+      border: 1px solid rgba(139, 92, 246, 0.5);
+      border-radius: 12px;
+      padding: 0.75rem 0.95rem;
       color: #fff;
       font-family: 'Cairo', sans-serif;
-      font-size: 1rem;
-      outline: none;
+      font-size: 0.98rem;
     }
 
-    .cards-grid {
+    .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 0.95rem;
+      gap: 0.85rem;
     }
 
-    .item-card {
-      background: var(--bg-card);
+    .card-row {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .card-col {
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 1rem;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
+      flex-direction: column;
+      gap: 0.65rem;
     }
 
-    .copy-btn {
-      background: rgba(139, 92, 246, 0.22);
-      border: 1px solid rgba(139, 92, 246, 0.4);
-      color: #ede9fe;
-      padding: 0.42rem 0.8rem;
-      border-radius: 10px;
+    .copy-b {
+      background: rgba(139, 92, 246, 0.25);
+      border: 1px solid rgba(139, 92, 246, 0.45);
+      color: #fff;
+      padding: 0.4rem 0.75rem;
+      border-radius: 9px;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
     }
 
-    .copy-btn:hover { background: var(--primary); color: #fff; }
+    .copy-b:hover { background: var(--primary); }
 
     /* Quran */
-    .reciters-list {
+    .rec-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-      gap: 0.8rem;
-      margin-bottom: 1.2rem;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.7rem;
+      margin-bottom: 1rem;
     }
 
-    .reciter-box {
-      background: var(--bg-card);
+    .rec-card {
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 0.9rem;
+      border-radius: 14px;
+      padding: 0.8rem;
       cursor: pointer;
-      font-weight: 700;
+      font-weight: 800;
     }
 
-    .reciter-box.active {
+    .rec-card.active {
       border-color: var(--emerald);
       background: rgba(16, 185, 129, 0.16);
     }
 
-    .surahs-list {
+    .surah-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-      gap: 0.65rem;
-      margin-top: 1rem;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.6rem;
+      margin-top: 0.9rem;
     }
 
-    .surah-chip {
-      background: rgba(255, 255, 255, 0.05);
+    .s-btn {
+      background: var(--card-2);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 0.7rem 0.85rem;
       color: #fff;
+      padding: 0.65rem 0.75rem;
+      border-radius: 11px;
       font-family: 'Cairo', sans-serif;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
       cursor: pointer;
       text-align: right;
     }
 
-    .surah-chip.active {
+    .s-btn.active {
       background: var(--emerald);
-      color: #052e16;
+      color: #042f2e;
       border-color: transparent;
     }
 
     audio {
       width: 100%;
-      margin-top: 0.75rem;
-      border-radius: 12px;
+      margin-top: 0.65rem;
     }
 
     /* Tasbeeh */
-    .tasbeeh-box {
-      text-align: center;
-      padding: 1.5rem;
-      background: var(--bg-card);
+    .t-box {
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 22px;
-      margin-bottom: 1.25rem;
+      border-radius: 20px;
+      padding: 1.35rem;
+      text-align: center;
+      margin-bottom: 1rem;
     }
 
-    .counter-num {
+    .t-num {
       font-family: 'Outfit', sans-serif;
-      font-size: 3.5rem;
+      font-size: 3.2rem;
       font-weight: 900;
       color: #6ee7b7;
-      margin: 0.5rem 0;
+      margin: 0.4rem 0;
     }
 
-    .big-tasbeeh-btn {
+    .t-main-btn {
       background: linear-gradient(135deg, var(--emerald), var(--secondary));
       color: #042f2e;
       border: none;
-      padding: 0.9rem 2rem;
-      border-radius: 16px;
+      padding: 0.8rem 1.8rem;
+      border-radius: 14px;
       font-family: 'Cairo', sans-serif;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       font-weight: 900;
       cursor: pointer;
-      margin: 0.4rem;
+      margin: 0.25rem;
+    }
+
+    /* Qureo */
+    .qureo-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      padding: 0.2rem 0.65rem;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      width: fit-content;
+    }
+
+    code {
+      display: block;
+      background: #070913;
+      border: 1px solid var(--border);
+      padding: 0.65rem;
+      border-radius: 10px;
+      font-family: monospace;
+      font-size: 0.84rem;
+      color: #7dd3fc;
+      white-space: pre-wrap;
+      direction: ltr;
+      text-align: left;
     }
 
     /* Modal */
     .modal {
+      display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.86);
-      display: none;
+      background: rgba(0, 0, 0, 0.85);
       align-items: center;
       justify-content: center;
       z-index: 999;
@@ -445,45 +429,49 @@
 
     .modal.open { display: flex; }
 
-    .modal-box {
-      background: #0f1324;
+    .modal-card {
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 24px;
+      border-radius: 20px;
       padding: 1rem;
-      max-width: 340px;
       width: 100%;
+      max-width: 320px;
       text-align: center;
     }
 
-    .modal-box img {
+    .modal-preview {
       width: 100%;
       aspect-ratio: 9 / 16;
-      object-fit: cover;
       border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem;
+      color: #fff;
       margin-bottom: 0.85rem;
     }
 
-    /* Toast */
     .toast {
       position: fixed;
-      bottom: 20px;
+      bottom: 18px;
       left: 50%;
-      transform: translateX(-50%) translateY(80px);
+      transform: translateX(-50%);
       background: linear-gradient(135deg, var(--primary), var(--secondary));
       color: #fff;
-      padding: 0.65rem 1.3rem;
+      padding: 0.55rem 1.2rem;
       border-radius: 999px;
       font-weight: 800;
-      font-size: 0.88rem;
-      z-index: 1500;
-      transition: transform 0.25s ease;
+      font-size: 0.86rem;
+      z-index: 2000;
+      display: none;
     }
 
-    .toast.show { transform: translateX(-50%) translateY(0); }
+    .toast.show { display: block; }
 
     footer {
       text-align: center;
-      padding: 1.75rem 1rem;
+      padding: 1.5rem 1rem;
       border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 0.88rem;
@@ -493,243 +481,266 @@
 <body>
 
   <header>
-    <div class="nav-wrap">
-      <div class="top-bar">
-        <a href="#" class="brand">
-          <div class="brand-logo">⚡</div>
-          <span class="brand-title">Hamo</span>
+    <div class="wrap">
+      <div class="top-row">
+        <a href="#top" class="logo" onclick="showTab('wallsTab', document.querySelector('.nav-btn'))">
+          <span class="logo-badge">⚡</span>
+          <span>Hamo</span>
         </a>
-        <a class="wa-btn" href="https://wa.me/201096275050?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AD%D9%85%D9%88%20%E2%9A%A1" target="_blank">
-          📱 تواصل واتساب
+        <a class="wa-link" href="https://wa.me/201096275050?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%AD%D9%85%D9%88%20%E2%9A%A1" target="_blank">
+          📱 واتساب 01096275050
         </a>
       </div>
 
-      <div class="tabs">
-        <button class="tab-btn active" onclick="openTab('walls', this)">🖼️ خلفيات 4K (20)</button>
-        <button class="tab-btn" onclick="openTab('deco', this)">✨ زخرفة الأسماء</button>
-        <button class="tab-btn" onclick="openTab('bio', this)">💬 عبارات بايو</button>
-        <button class="tab-btn" onclick="openTab('quran', this)">🕌 القرآن الكريم</button>
-        <button class="tab-btn" onclick="openTab('tasbeeh', this)">📿 أذكار وسبحة</button>
-        <button class="tab-btn" onclick="openTab('messages', this)">💌 رسائل جاهزة</button>
+      <div class="nav-row" id="mainNav">
+        <button type="button" class="nav-btn active" onclick="showTab('wallsTab', this)">🖼️ خلفيات 4K (18)</button>
+        <button type="button" class="nav-btn" onclick="showTab('decoTab', this)">✨ زخرفة الأسماء</button>
+        <button type="button" class="nav-btn" onclick="showTab('bioTab', this)">💬 عبارات بايو</button>
+        <button type="button" class="nav-btn" onclick="showTab('quranTab', this)">🕌 القرآن الكريم</button>
+        <button type="button" class="nav-btn" onclick="showTab('tasbeehTab', this)">📿 أذكار وسبحة</button>
+        <button type="button" class="nav-btn" onclick="showTab('qureoTab', this)">🎓 حل منصة كوريو</button>
       </div>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-pill">🔥 نسخة Hamo المطورة • 2026</div>
-    <h1>أهلاً بك في موقع Hamo المتكامل ✨</h1>
-    <p>خلفيات 4K عالية الدقة، زخرفة أسماء فورية، عبارات بايو، قرآن كريم، أذكار وسبحة إلكترونية، ورسائل جاهزة للواتساب 📱</p>
+  <section class="hero wrap">
+    <h1>موقع Hamo المتكامل 🔥</h1>
+    <p>خلفيات للموبايل • زخرفة أسماء • عبارات بايو • قرآن كريم • سبحة وأذكار • حلول وأفكار منصة كوريو 🚀</p>
   </section>
 
-  <main>
+  <main class="wrap">
+
     <!-- 1. WALLPAPERS -->
-    <section id="walls" class="panel active">
-      <div class="filters">
-        <button class="filter-btn active" onclick="filterWalls('all', this)">🔥 الكل (20)</button>
-        <button class="filter-btn" onclick="filterWalls('neon', this)">🌈 نيون</button>
-        <button class="filter-btn" onclick="filterWalls('space', this)">🌌 فضاء ونجوم</button>
-        <button class="filter-btn" onclick="filterWalls('dark', this)">🖤 داكن وفخم</button>
-        <button class="filter-btn" onclick="filterWalls('sunset', this)">🌅 غروب وأمواج</button>
+    <section id="wallsTab" class="tab-section active">
+      <div class="filter-row">
+        <button type="button" class="f-btn active" onclick="filterW('all', this)">🔥 الكل</button>
+        <button type="button" class="f-btn" onclick="filterW('neon', this)">🌈 نيون</button>
+        <button type="button" class="f-btn" onclick="filterW('space', this)">🌌 فضاء</button>
+        <button type="button" class="f-btn" onclick="filterW('dark', this)">🖤 داكن</button>
+        <button type="button" class="f-btn" onclick="filterW('vibe', this)">✨ رايق</button>
       </div>
-      <div class="wall-grid" id="wallsGrid"></div>
+      <div class="walls-grid" id="wallsContainer"></div>
     </section>
 
     <!-- 2. DECORATION -->
-    <section id="deco" class="panel">
-      <div class="box-card">
-        <div class="input-row">
-          <input type="text" id="decoInput" class="text-input" placeholder="اكتب اسمك هنا بالعربي أو الإنجليزي... (مثال: Hamo أو حمو)" oninput="renderDeco()" />
-          <button class="copy-btn" style="padding:0.75rem 1rem;" onclick="randomName()">🎲 اسم عشوائي</button>
+    <section id="decoTab" class="tab-section">
+      <div class="box">
+        <div class="input-flex">
+          <input type="text" id="nameField" class="inp" placeholder="اكتب اسمك بالعربي أو الإنجليزي... (مثال: Hamo أو حمو)" oninput="drawDeco()" />
+          <button type="button" class="copy-b" style="padding:0.7rem 1rem;" onclick="pickRandomName()">🎲 اسم عشوائي</button>
         </div>
       </div>
-      <div class="cards-grid" id="decoGrid"></div>
+      <div class="grid-2" id="decoContainer"></div>
     </section>
 
     <!-- 3. BIO -->
-    <section id="bio" class="panel">
-      <div class="cards-grid" id="bioGrid"></div>
+    <section id="bioTab" class="tab-section">
+      <div class="grid-2" id="bioContainer"></div>
     </section>
 
     <!-- 4. QURAN -->
-    <section id="quran" class="panel">
-      <div class="reciters-list" id="recitersList"></div>
-      <div class="box-card">
-        <h3 id="nowPlayingText">🎧 اختر سورة للاستماع</h3>
-        <audio id="audioPlayer" controls preload="none"></audio>
-        <div class="surahs-list" id="surahsList"></div>
+    <section id="quranTab" class="tab-section">
+      <div class="rec-grid" id="recContainer"></div>
+      <div class="box">
+        <h3 id="trackTitle">🎧 اختر سورة للاستماع</h3>
+        <audio id="qPlayer" controls preload="none"></audio>
+        <div class="surah-grid" id="surahContainer"></div>
       </div>
     </section>
 
     <!-- 5. TASBEEH -->
-    <section id="tasbeeh" class="panel">
-      <div class="tasbeeh-box">
-        <div id="dhikrPhrase" style="font-size:1.3rem; font-weight:900;">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
-        <div class="counter-num" id="tasbeehCount">0</div>
-        <button class="big-tasbeeh-btn" onclick="addCount()">📿 سبّح (+1)</button>
-        <button class="copy-btn" style="padding:0.7rem 1rem;" onclick="resetCount()">🔄 تصفير</button>
-        <button class="copy-btn" style="padding:0.7rem 1rem;" onclick="nextDhikr()">✨ ذكر آخر</button>
+    <section id="tasbeehTab" class="tab-section">
+      <div class="t-box">
+        <div id="curDhikr" style="font-size:1.25rem; font-weight:900;">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
+        <div class="t-num" id="tCounter">0</div>
+        <button type="button" class="t-main-btn" onclick="incCounter()">📿 سبّح (+1)</button>
+        <button type="button" class="copy-b" style="padding:0.7rem 0.95rem;" onclick="zeroCounter()">🔄 تصفير</button>
+        <button type="button" class="copy-b" style="padding:0.7rem 0.95rem;" onclick="switchDhikr()">✨ ذكر آخر</button>
       </div>
-      <div class="cards-grid" id="adhkarGrid"></div>
+      <div class="grid-2" id="adhkarContainer"></div>
     </section>
 
-    <!-- 6. MESSAGES -->
-    <section id="messages" class="panel">
-      <div class="cards-grid" id="messagesGrid"></div>
+    <!-- 6. QUREO -->
+    <section id="qureoTab" class="tab-section">
+      <div class="box">
+        <h3 style="margin-bottom:0.4rem;">🎓 قسم حل وشرح تمارين منصة كوريو (Qureo)</h3>
+        <p style="color:var(--muted); font-size:0.92rem; margin-bottom:0.8rem;">
+          هنا هتلاقي مفاتيح الحل السريعة، قواعد التفكير البرمجي، وأكواد جاهزة لأشهر أنماط أسئلة كوريو، ولو وقف معاك سؤال معين ابعتهولي مباشرة على واتساب وهحلهولك فوراً 👇
+        </p>
+        <a class="wa-link" href="https://wa.me/201096275050?text=%D9%85%D8%B9%D8%A7%D9%8A%D8%A7%20%D8%B3%D8%A4%D8%A7%D9%84%20%D9%81%D9%8A%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%83%D9%88%D8%B1%D9%8A%D9%88%20%F0%9F%8E%93" target="_blank">
+          📩 ابعت سؤال كوريو على واتساب
+        </a>
+      </div>
+      <div class="grid-2" id="qureoContainer"></div>
     </section>
+
   </main>
 
   <!-- Preview Modal -->
-  <div class="modal" id="wallModal" onclick="closeModal()">
-    <div class="modal-box" onclick="event.stopPropagation()">
-      <img id="modalPreviewImg" src="" alt="Preview" />
+  <div class="modal" id="wModal" onclick="closeWModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-preview" id="mPreview">
+        <span class="wall-tag">4K HAMO</span>
+        <div id="mEmoji" style="font-size:3.5rem;">⚡</div>
+        <div id="mTitle" style="font-size:1.15rem; font-weight:900;">خلفية</div>
+      </div>
       <div style="display:flex; gap:0.5rem;">
-        <button class="btn-mini btn-view" onclick="closeModal()">إغلاق</button>
-        <button class="btn-mini btn-save" id="modalSaveBtn">⬇️ حفظ الخلفية</button>
+        <button type="button" class="small-btn btn-dark" onclick="closeWModal()">إغلاق</button>
+        <button type="button" class="small-btn btn-grad" id="mDownloadBtn">⬇️ حفظ صورة 4K</button>
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toast">✅ تم النسخ!</div>
+  <div class="toast" id="toastBox">✅ تم النسخ!</div>
 
   <footer>
-    موقع <strong>Hamo</strong> ⚡ | للتواصل المباشر: <strong>01096275050</strong> 📱
+    Hamo ⚡ | للتواصل: <strong>01096275050</strong> 📱
   </footer>
 
   <script>
-    function openTab(id, btn) {
-      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById(id).classList.add('active');
-      btn.classList.add('active');
+    function showTab(tabId, btn) {
+      var sections = document.querySelectorAll('.tab-section');
+      for (var i = 0; i < sections.length; i++) {
+        sections[i].classList.remove('active');
+      }
+      var btns = document.querySelectorAll('.nav-btn');
+      for (var j = 0; j < btns.length; j++) {
+        btns[j].classList.remove('active');
+      }
+      var target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
     }
 
-    function showToast(msg) {
-      const t = document.getElementById('toast');
-      t.textContent = msg;
-      t.classList.add('show');
-      setTimeout(() => t.classList.remove('show'), 2200);
+    function notify(msg) {
+      var box = document.getElementById('toastBox');
+      box.textContent = msg;
+      box.classList.add('show');
+      setTimeout(function () {
+        box.classList.remove('show');
+      }, 2200);
     }
 
-    function copyVal(text) {
+    function copyText(txt) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => showToast('📋 تم النسخ بنجاح!'));
+        navigator.clipboard.writeText(txt).then(function () {
+          notify('📋 تم النسخ بنجاح!');
+        }).catch(function () {
+          fallbackCopy(txt);
+        });
       } else {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showToast('📋 تم النسخ بنجاح!');
+        fallbackCopy(txt);
       }
     }
 
-    /* ================= 1. 20 GUARANTEED HD/4K CANVAS WALLPAPERS ================= */
-    const wallSpecs = [
-      { title: 'نيون بنفسجي متوهج', cat: 'neon', c1: '#1a0533', c2: '#7c3aed', c3: '#ec4899', mode: 'orbs' },
-      { title: 'سايبر أزرق كهربائي', cat: 'neon', c1: '#041322', c2: '#0284c7', c3: '#22d3ee', mode: 'waves' },
-      { title: 'أضواء الليزر الوردي', cat: 'neon', c1: '#19061c', c2: '#db2777', c3: '#a855f7', mode: 'rings' },
-      { title: 'شفق النيون الأخضر', cat: 'neon', c1: '#041a14', c2: '#059669', c3: '#34d399', mode: 'waves' },
-      { title: 'سماء النجوم العميقة', cat: 'space', c1: '#050816', c2: '#1e1b4b', c3: '#38bdf8', mode: 'stars' },
-      { title: 'سديم المجرة الذهبي', cat: 'space', c1: '#0d0914', c2: '#581c87', c3: '#f59e0b', mode: 'orbs' },
-      { title: 'كوكب الأفق الأزرق', cat: 'space', c1: '#030712', c2: '#1d4ed8', c3: '#93c5fd', mode: 'planet' },
-      { title: 'غبار الكواكب القرمزي', cat: 'space', c1: '#14050a', c2: '#881337', c3: '#fb7185', mode: 'stars' },
-      { title: 'أسود كربوني ملكي', cat: 'dark', c1: '#050507', c2: '#18181b', c3: '#a1a1aa', mode: 'rings' },
-      { title: 'ظلال الفخامة الذهبية', cat: 'dark', c1: '#090704', c2: '#291d08', c3: '#fbbf24', mode: 'waves' },
-      { title: 'حمم داكنة متقدة', cat: 'dark', c1: '#0c0404', c2: '#450a0a', c3: '#ef4444', mode: 'orbs' },
-      { title: 'فولاذ الليل البارد', cat: 'dark', c1: '#060a12', c2: '#0f172a', c3: '#60a5fa', mode: 'stars' },
-      { title: 'غروب المحيط البرتقالي', cat: 'sunset', c1: '#1f0912', c2: '#ea580c', c3: '#fde047', mode: 'planet' },
-      { title: 'أمواج الشفق البنفسجي', cat: 'sunset', c1: '#190924', c2: '#c026d3', c3: '#fda4af', mode: 'waves' },
-      { title: 'أفق الصحراء الذهبي', cat: 'sunset', c1: '#1c1006', c2: '#d97706', c3: '#fef08a', mode: 'rings' },
-      { title: 'بحر الفجر الهادئ', cat: 'sunset', c1: '#071324', c2: '#0d9488', c3: '#fde68a', mode: 'waves' },
-      { title: 'طاقة النيون المتقاطعة', cat: 'neon', c1: '#090518', c2: '#4f46e5', c3: '#f43f5e', mode: 'rings' },
-      { title: 'بوابة الفضاء السحيق', cat: 'space', c1: '#040612', c2: '#312e81', c3: '#c084fc', mode: 'planet' },
-      { title: 'ليلة الفخامة المظلمة', cat: 'dark', c1: '#040406', c2: '#1e1b4b', c3: '#818cf8', mode: 'orbs' },
-      { title: 'شفق الغروب الوردي', cat: 'sunset', c1: '#1d0718', c2: '#e11d48', c3: '#fDBA74', mode: 'orbs' }
+    function fallbackCopy(txt) {
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); notify('📋 تم النسخ بنجاح!'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    /* ================= 1. WALLPAPERS ================= */
+    var wallsData = [
+      { title: 'برق النيون', cat: 'neon', emoji: '⚡', bg: 'linear-gradient(135deg,#3b0764,#7e22ce,#06b6d4)' },
+      { title: 'سايبر بانك', cat: 'neon', emoji: '🌈', bg: 'linear-gradient(135deg,#090d16,#ec4899,#8b5cf6)' },
+      { title: 'ليزر الليل', cat: 'neon', emoji: '🔮', bg: 'linear-gradient(135deg,#1e1b4b,#4f46e5,#22d3ee)' },
+      { title: 'موجة أزرق', cat: 'neon', emoji: '💎', bg: 'linear-gradient(135deg,#042f2e,#0284c7,#38bdf8)' },
+      { title: 'مجرة النجوم', cat: 'space', emoji: '🌌', bg: 'linear-gradient(135deg,#050816,#1e1b4b,#9333ea)' },
+      { title: 'كوكب زحل', cat: 'space', emoji: '🪐', bg: 'linear-gradient(135deg,#090d16,#312e81,#f59e0b)' },
+      { title: 'شهاب السماء', cat: 'space', emoji: '🌠', bg: 'linear-gradient(135deg,#020617,#0f172a,#6366f1)' },
+      { title: 'أفق الفضاء', cat: 'space', emoji: '🚀', bg: 'linear-gradient(135deg,#0c0a09,#4c1d95,#ec4899)' },
+      { title: 'أسود ملكي', cat: 'dark', emoji: '👑', bg: 'linear-gradient(135deg,#050505,#18181b,#3f3f46)' },
+      { title: 'ظل ذهبي', cat: 'dark', emoji: '🖤', bg: 'linear-gradient(135deg,#090704,#292524,#d97706)' },
+      { title: 'لهب داكن', cat: 'dark', emoji: '🔥', bg: 'linear-gradient(135deg,#0c0404,#450a0a,#dc2626)' },
+      { title: 'فولاذ بارد', cat: 'dark', emoji: '⚔️', bg: 'linear-gradient(135deg,#060a12,#1e293b,#64748b)' },
+      { title: 'غروب هادئ', cat: 'vibe', emoji: '🌅', bg: 'linear-gradient(135deg,#4c1d95,#e11d48,#fb923c)' },
+      { title: 'بحر الفجر', cat: 'vibe', emoji: '🌊', bg: 'linear-gradient(135deg,#0f766e,#0284c7,#fde047)' },
+      { title: 'قهوة ومزاج', cat: 'vibe', emoji: '☕', bg: 'linear-gradient(135deg,#27150c,#78350f,#d97706)' },
+      { title: 'شفق وردي', cat: 'vibe', emoji: '🌸', bg: 'linear-gradient(135deg,#4a044e,#be185d,#fda4af)' },
+      { title: 'طاقة حمو', cat: 'neon', emoji: '🔥', bg: 'linear-gradient(135deg,#172554,#7c3aed,#10b981)' },
+      { title: 'سكون الليل', cat: 'dark', emoji: '🌙', bg: 'linear-gradient(135deg,#030712,#111827,#4338ca)' }
     ];
 
-    const generatedWalls = wallSpecs.map((spec, idx) => {
-      const canvas = document.createElement('canvas');
-      canvas.width = 900;
-      canvas.height = 1600;
-      const ctx = canvas.getContext('2d');
+    var activeWallObj = wallsData[0];
 
-      const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
-      grad.addColorStop(0, spec.c1);
-      grad.addColorStop(0.55, spec.c2);
-      grad.addColorStop(1, spec.c1);
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      if (spec.mode === 'orbs') {
-        for (let i = 0; i < 6; i++) {
-          const x = ((idx * 173 + i * 240) % 820) + 40;
-          const y = ((idx * 290 + i * 310) % 1450) + 70;
-          const r = 140 + (i % 3) * 80;
-          const rg = ctx.createRadialGradient(x, y, 10, x, y, r);
-          rg.addColorStop(0, spec.c3 + 'aa');
-          rg.addColorStop(1, 'transparent');
-          ctx.fillStyle = rg;
-          ctx.beginPath();
-          ctx.arc(x, y, r, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      } else if (spec.mode === 'waves') {
-        for (let w = 0; w < 5; w++) {
-          ctx.strokeStyle = spec.c3 + '66';
-          ctx.lineWidth = 5;
-          ctx.beginPath();
-          for (let x = 0; x <= 900; x += 20) {
-            const y = 300 + w * 230 + Math.sin(x * 0.01 + idx + w) * 75;
-            if (x === 0) ctx.moveTo(x, y);
-            else ctx.lineTo(x, y);
-          }
-          ctx.stroke();
-        }
-      } else if (spec.mode === 'rings') {
-        ctx.strokeStyle = spec.c3 + '55';
-        for (let r = 120; r <= 620; r += 90) {
-          ctx.lineWidth = 4;
-          ctx.beginPath();
-          ctx.arc(450, 760, r, 0, Math.PI * 2);
-          ctx.stroke();
-        }
-      } else if (spec.mode === 'planet') {
-        const pg = ctx.createRadialGradient(450, 650, 30, 450, 650, 240);
-        pg.addColorStop(0, spec.c3);
-        pg.addColorStop(1, spec.c1);
-        ctx.fillStyle = pg;
-        ctx.beginPath();
-        ctx.arc(450, 650, 220, 0, Math.PI * 2);
-        ctx.fill();
-      } else {
-        for (let s = 0; s < 140; s++) {
-          const sx = (s * 97 + idx * 53) % 900;
-          const sy = (s * 151 + idx * 89) % 1600;
-          const sr = (s % 3) + 1.2;
-          ctx.fillStyle = s % 5 === 0 ? spec.c3 : '#ffffff';
-          ctx.beginPath();
-          ctx.arc(sx, sy, sr, 0, Math.PI * 2);
-          ctx.fill();
-        }
+    function renderWalls(cat) {
+      var list = (cat === 'all') ? wallsData : wallsData.filter(function (w) { return w.cat === cat; });
+      var html = '';
+      for (var i = 0; i < list.length; i++) {
+        var w = list[i];
+        var realIndex = wallsData.indexOf(w);
+        html += '<div class="wall-item">' +
+          '<div class="wall-art" style="background:' + w.bg + ';">' +
+            '<span class="wall-tag">4K</span>' +
+            '<span class="wall-emoji">' + w.emoji + '</span>' +
+            '<span class="wall-caption">' + w.title + '</span>' +
+          '</div>' +
+          '<div class="wall-actions">' +
+            '<button type="button" class="small-btn btn-dark" onclick="openWallModal(' + realIndex + ')">👁️ عرض</button>' +
+            '<button type="button" class="small-btn btn-grad" onclick="downloadCanvasWall(' + realIndex + ')">⬇️ حفظ</button>' +
+          '</div>' +
+        '</div>';
       }
+      document.getElementById('wallsContainer').innerHTML = html;
+    }
 
-      // Subtle watermark badge
-      ctx.fillStyle = 'rgba(255,255,255,0.22)';
-      ctx.font = 'bold 28px Outfit, sans-serif';
+    function filterW(cat, btn) {
+      var fs = document.querySelectorAll('.f-btn');
+      for (var i = 0; i < fs.length; i++) fs[i].classList.remove('active');
+      if (btn) btn.classList.add('active');
+      renderWalls(cat);
+    }
+
+    function openWallModal(idx) {
+      var w = wallsData[idx];
+      activeWallObj = w;
+      var mp = document.getElementById('mPreview');
+      mp.style.background = w.bg;
+      document.getElementById('mEmoji').textContent = w.emoji;
+      document.getElementById('mTitle').textContent = w.title;
+      document.getElementById('mDownloadBtn').onclick = function () { downloadCanvasWall(idx); };
+      document.getElementById('wModal').classList.add('open');
+    }
+
+    function closeWModal() {
+      document.getElementById('wModal').classList.remove('open');
+    }
+
+    function downloadCanvasWall(idx) {
+      var w = wallsData[idx];
+      var c = document.createElement('canvas');
+      c.width = 1080;
+      c.height = 1920;
+      var ctx = c.getContext('2d');
+      var g = ctx.createLinearGradient(0, 0, 1080, 1920);
+      g.addColorStop(0, '#1e1b4b');
+      g.addColorStop(0.5, '#7c3aed');
+      g.addColorStop(1, '#06b6d4');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, 1080, 1920);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = 'bold 180px sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('HAMO • 4K WALLPAPER', 450, 1520);
+      ctx.fillText(w.emoji, 540, 880);
 
-      return {
-        title: spec.title,
-        cat: spec.cat,
-        dataUrl: canvas.toDataURL('image/jpeg', 0.92)
-      };
-    });
+      ctx.font = 'bold 64px sans-serif';
+      ctx.fillText(w.title, 540, 1060);
 
-    function renderWalls(cat = 'all') {
-      const list = cat === 'all' ? generatedWalls : generatedWalls.filter(w => w.cat === cat);
-      document.getElementById('wallsGrid').innerHTML = list.map((w, i) => `
-        <div class="wall-card">
-          <img class="wall-thumb" src="${w.dataUrl}" alt="${w.title}" />
-          
+      ctx.font = 'bold 34px sans-serif';
+      ctx.fillStyle = 'rgba(255,255,255,0.75)';
+      ctx.fillText('HAMO 4K WALLPAPER', 540, 1820);
+
+      var link = document.createElement('a');
+      link.download = 'Hamo-' + w.title + '.png';
+      link.href = c.toDataURL('image/png');
+      link.click();
+      notify('⬇️ تم حفظ الخلفية!');
+    }
+
+    /* ================= 2. DECORATION ================= */
+    var mGothic = { a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝒘',x:'𝖝',y:'𝖞',z:'𝖟',A:'𝕬',B:'𝕭',C:'𝕮',D:'𝕯',E:'𝕰',F:'𝕱',G:'𝕲',H:'𝕳',I:'𝕴',J:'𝕵',K:'𝕶',L:'𝕷',M:'𝕸',N:'𝕹',O:'𝕺',P:'𝕻',Q:'𝕼',R:'𝕽',S:'𝕾',T:'𝕿',U:'𝖀',V:'𝖁',W:'𝖂',X:'𝖃',Y:'𝖄',Z:'𝖅' };
+    var mScript = { a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻
